@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<TfrxReport Version="4.13.1" DotMatrixReport="false" IniFile="\Software\Fast Reports" PreviewOptions.Buttons="441" PreviewOptions.Zoom="1,25" PrintOptions.Printer="Default" PrintOptions.PrintOnSheet="0" ReportOptions.Author="Junior Rocha" ReportOptions.CreateDate="41883,400345544" ReportOptions.Description.Text="" ReportOptions.Name="INFOSERVE SISTEMAS - www.infoserve.com.py" ReportOptions.LastChange="42824,3883477315" ScriptLanguage="PascalScript" ScriptText.Text="begin&#13;&#10; TfrxPreviewOptions.Allowedit := false;  &#13;&#10;end." PropData="0844617461736574730101061720446174615365744E616D653D2258434F5049414349220000095661726961626C65730100055374796C650100">
+  <TfrxDataPage Name="Data" Height="1000" Left="0" Top="0" Width="1000"/>
+  <TfrxReportPage Name="Page1" Font.Charset="1" Font.Color="0" Font.Height="-11" Font.Name="Arial" Font.Style="0" PaperWidth="210" PaperHeight="297" PaperSize="9" LeftMargin="10" RightMargin="10" TopMargin="10" BottomMargin="10" ColumnWidth="0" ColumnPositions.Text="" HGuides.Text="" VGuides.Text="">
+    <TfrxPictureView Name="Picture1" Left="37,7953" Top="75,5906" Width="684,09493" Height="415,7483" ShowHint="false" DataField="FOTO1" DataSetName="XCOPIACI" HightQuality="false" Transparent="false" TransparentColor="16777215"/>
+    <TfrxPictureView Name="Picture2" Left="37,7953" Top="532,91373" Width="684,09493" Height="415,7483" ShowHint="false" DataField="FOTO2" DataSetName="XCOPIACI" HightQuality="false" Transparent="false" TransparentColor="16777215"/>
+  </TfrxReportPage>
+</TfrxReport>

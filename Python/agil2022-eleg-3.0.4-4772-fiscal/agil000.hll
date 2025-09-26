@@ -1,0 +1,59 @@
+ ............................................................................
+|                      FDBS - lista de tabelas do sistema                    |
+|............................................................................|
+| file        |  alias        |  descricao da tabela                         |
+|.............|...............|..............................................|
+| fil010.fdb  |  produtos     |  tabela de produtos                          |
+| fil020.fdb  |  vendedor     |  tabela de usuarios                          |
+| fil030.fdb  |  classific    |  tabela de grupos                            |
+| fil031.fdb  |  classincm    |  tabela de grupos Nomeclatura comum Mercosul |
+| fil040.fdb  |  a_subitem    |  tabela de subitem                           |
+| fil050.fdb  |  empresa      |  tabela de empresas configuracoes            |
+| fil060.fdb  |  operacoes    |  tabela de operacoes de caixa                |
+| fil070.fdb  |  cambio       |  tabela de cambio de caixa                   |
+| fil080.fdb  |  pedidos      |  tabela de pedidos cabecalho                 |
+| fil090.fdb  |  relacao      |  tabela de relacao dos pedidos (itens)       |
+| fil100.fdb  |  caixas       |  tabela de caixas abertos                    |
+| fil101.fdb  |  caixames     |  tabela de caixas fechados                   |
+| fil110.fdb  |  mov_cx       |  tabela de lancamentos de caixas fechados    |
+| fil120.fdb  |  configurac   |  tabela de configuracoes do sistema          |
+| fil130.fdb  |  fornececdor  |  tabela de fornecedor                        |
+| fil140.fdb  |  lanc_forne   |  tabela de lancamentos de fornecedores       |
+| fil150.fdb  |  clientes     |  tabela de clientes                          |
+| fil160.fdb  |  cond_pag     |  tabela de condicoes de pagamentos           |
+| fil170.fdb  |  ct_cliente   |  tabela de lancamentos de clientes           |
+| fil180.fdb  |  caddep       |  tabela de cadastro de depositos             |
+| fil190.fdb  |  credclient   |  tabela de lancamentos de creditos clientes  |
+| fil200.fdb  |  credfornec   |  tabela de lancamentos de cred. fornecedores |
+| fil210.fdb  |  saldo_cli    |  tabela de historicos de saldo cliente       |
+| fil220.fdb  |  saldo_for    |  tabela de historicos de saldo fornecedor    |
+| fil230.fdb  |  saldo_est    |  tabela de historicos de saldo estoque prod. |
+| fil240.fdb  |  saldo_dep    |  tabela de historicos de saldo deposito prod.|
+| fil250.fdb  |  marcas       |  tabela de marcas de produtos                |
+| fil260.fdb  |  grupo_dep    |  tabela de grupos de depositos para acesso   |
+| fil270.fdb  |  altcustos    |  tabela de alteracoes de custos por produto  |
+| fil280.fdb  |  recibos      |  tabela de recibos genericos                 |
+| fil290.fdb  |  recibomerc   |  tabela de recibos mercadorias generico      |
+| fil300.fdb  |  moedas       |  tabela de moedas                            |
+| fil310.fdb  |  nseries      |  tabela de series de saidas                  |
+| fil320.fdb  |  defeitos     |  tabela de produtos com defeito              |
+| fil330.fdb  |  lserieentr   |  tabela de series de entradas                |
+| fil340.fdb  |  dispositiv   |  tabela de dispositivos do sistema           |
+| fil380.fdb  |  funciona     |  tabela de funcionarios                      |
+| fil390.fdb  |  fornecprec   |  tabela de precos de fornecedores por prod.  |
+| fil410.fdb  |  nusuario     |  tabela de usuarios conectados ao sistema    |
+| fil420.fdb  |  grafico      |  tabela de graficos                          |
+| fil460.fdb  |  pacote       |  tabela de pacote                            |
+| fil520.fdb  |  prevcompra   |  tabela de previsao de compras               |
+| fil530.fdb  |  descritivo   |  tabela de descritivo de produtos            |
+| fil540.fdb  |  folha        |  tabela de lancamentos da folha              |
+| fil550.fdb  |  cadcaixa     |  tabela de cadastro de caixa                 |
+| fil560.fdb  |  opfolha      |  tabela de operacoes de caixa                |
+| fil570.fdb  |  descrinota   |  tabela de descritivo de notas               |
+| fil580.fdb  |  autodesc     |  tabela de desconto remoto                   |
+| fil600.fdb  |  fdespesas    |  tabela de despesas futuras                  |
+| fil670.fdb  |  confignota   |  tabela de configuracao de notas             |
+| fil680.fdb  |  altpreven    |  tabela de alteracao preco venda             |
+
+ ............................................................................
+

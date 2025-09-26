@@ -1,0 +1,2509 @@
+
+//versao do executavel e data da revisão
+
+x_versao    := "1.177.00.02"
+x_revisao   := "5652"
+x_dtrevisao := "13/02/2023"
+
+agilmaster 1.177.00.02 13/02/2023 rev.5652
+[SOL TINTAS          ] - 1 - [P] - incluido - {3973} - Lancamento/Caixa F3/F2 operacao (2) credito fiscal. Cancelamento de nfe .(cod_057) 
+agilmaster 1.177.00.01 11/02/2023 rev.5650
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} -  revisado f8 no caixa, para reimprimir notafiscal, venda,credito. 
+
+agilmaster 1.177.00.00 11/02/2023 rev.5649
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3969} -  Registro de Cliente no Pedidos Mobilie. (cod_1024)
+[SOL TINTAS          ] - 1 - [P] - revisado - {3967} -  alterar campo modprecobo para modprecbon (cod_010)
+
+agilmaster 1.176.00.10 10/02/2023 rev.5648
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Nota de Credito no more windows to close(cod_548)
+
+agilmaster 1.176.00.09 10/02/2023 rev.5647
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Nota de Credito renvio duplicando cdc(cod_548)
+agilmaster 1.176.00.08 10/02/2023 rev.5646
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Nota de Credito eletronica operacao 2 no caixa(cod_548)
+
+agilmaster 1.176.00.06 09/02/2023 rev.5641
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Nota de Credito eletronica operacao 2 no caixa(cod_548)
+
+agilmaster 1.176.00.04 08/02/2023 rev.5639
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe,3913,3849,3862,3899,}
+
+agilmaster 1.176.00.03 06/02/2023 rev.5636
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe}  - Lancamento/Financeiro/Caixa. F2 quando tiver nota DE quando estiver status pendente(Lote), não deixar cancelar (cod_543)
+agilmaster 1.176.00.02 06/02/2023 rev.5635
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe}  - Lancamento/Financeiro/Caixa. F2 quando tiver nota DE(documento eletronico) valido no Sifen, vai emitir pedido de cancelamento, caso não cancela no Siga e no monitor porém o monitor não vai ter o Documento de cancelacion(cod_543)
+
+agilmaster 1.176.00.01 04/02/2023 rev.5633
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe}  - Monitor Nfe. injetado nova mensagem quando mensagem sifen tiver PKI. (cod_543)
+
+agilmaster 1.176.00.00 04/02/2023 rev.5632
+
+[SOL TINTAS          ] - 3 - [P] - incluido - {3875} - Tabela de Recibo Vale-App (fil1010)
+[DISTRIPET           ] - 2 - [P] - revisado - {3869} - Revisado validação de codigo repetido. (cod_660)
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe}  - Revisado status de log, sql busca e atualização da fil170(jr)(cod_543,cod_544,cod_545,cod_546)
+
+agilmaster 1.175.00.02 03/02/2023 rev.5629
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Consulta/Monitor Nfe. redefindo error code 503 do sifen como status Reenviar. (cod_546)
+
+agilmaster 1.175.00.01 02/02/2023 rev.5628
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Consulta/Monitor Nfe. Renviar nota rechazada de operacao 2. (cod_546,cod_548,cod_543)
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Lancamento/Caixa, f3 , quando for operacao 2 pegar status se nota fiscal ja foi impresso. (cod_057)
+agilmaster 1.175.00.00 01/02/2023 rev.5626
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Lancamento/Caixa, f3/f8 para imprimir nota fiscal da operacao 2. (cod_548,cod_543,cod_544, cod_546)
+
+agilmaster 1.174.01.06 01/02/2023 rev.5624
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Impressão de nota de devolucao quando estava pegando valor errado para do tipo de devolução cuotas. (cod_543)
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Monitor Nfe. (cod_546)
+
+agilmaster 1.174.01.01 31/01/2023 rev.5613
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Monitor Nfe. (cod_546)
+
+agilmaster 1.174.01.00 29/01/2023 rev.5608
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado, impressão de nfe de devolucao, tipo de credito. (cod_544)
+
+agilmaster 1.173.00.04 27/01/2023 rev.5602
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Error log, Pegar Erros Genericos não documentados para que sistema não gere error log e saia abrutamente. (cod_545)
+
+agilmaster 1.173.00.03 26/01/2023 rev.5596
+[JR                  ] - 3 - [R] -          - {}    - Alteraçoes do Jr. só enviar versão.. 
+
+agilmaster 1.173.00.02 25/01/2023 rev.5592
+
+[JR                  ] - 3 - [R] -          - {}    - Alteraçoes do Jr. só enviar versão.. 
+
+agilmaster 1.173.00.01 24/01/2023 rev.5579
+[JR                  ] - 3 - [R] -          - {}    - Alteraçoes do Jr. só enviar versão.. 
+agilmaster 1.173.00.00 23/01/2023 rev.5571
+
+[JR                  ] - 3 - [R] -          - {}    - Alteraçoes do Jr. só enviar versão.. 
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Error log, quando visualiza erro de cancelamento no caixa. (cod_547
+
+agilmaster 1.172.00.05 23/01/2023 rev.5562
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Error log quando imprime Devolucao e Remissão. quando vai mostrar o error log.(cod_545,cod_544)
+agilmaster 1.172.00.04 21/01/2023 rev.5561
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monitor nfe error dispositivo.(cod_546).
+agilmaster 1.172.00.03 20/01/2023 rev.5559
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monitor de Errors. Criar nova nota fiscal gera error quando operacao 8. (cod_544)
+agilmaster 1.172.00.02 20/01/2023 rev.5557
+
+[JR                  ] - 3 - [R] -          - {}    - Alteraçoes do Jr. só enviar versão.. 
+
+agilmaster 1.172.00.01 20/01/2023 rev.5555
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Error Log. Remission e Dev.Credito. foi passado parametro da venda. gerou conflito. (cod_544,cod_545)
+agilmaster 1.172.00.01 20/01/2023 rev.5555
+
+[JR                  ] - 3 - [R] -          - {}    - Alteraçoes do Jr. só enviar versão.. 
+[SOL TINTAS          ] - 2 - [P] - revisado - {nfe} - Incluido validação para retorno 503. sifen off line. (cod_543,cod_544,cod_545,cod_546)
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monitor de Errors. incluido fil088 para monitorar logs nfe quando rechazado. e botão pra copiar o log.(cod_546)
+
+agilmaster 1.171.00.00 16/01/2023 rev.5540
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Lancamento/Caixa quando cancelar nota e tiver habilidadeo nfe, cancela a nfe também. Cancelamento por enquanto só pelo caixa. (cod_057,cod_547,cod_546)
+agilmaster 1.170.00.10 14/01/2023 rev.5539
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Errors com caracteres acentuados e expeciais.(cod_543) 
+agilmaster 1.170.00.09 13/01/2023 rev.5538
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Errors Logs. Quando Criarem cidade,pais,dpto que não existir.(cod_547)
+
+agilmaster 1.170.00.08 12/01/2023 rev.5534
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Errors Logs. (cod_547)
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Consulta/Monitor fiscal. Cancelamento de nota fiscal. (cod_546)
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Registro/Cadastro de Clientes. quando nfe validar estado,cidade e bairro(cod_008)
+
+agilmaster 1.170.00.07 11/01/2023 rev.5522
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Revisado Venda Peso e Devolução status in (cod_543,cod_544)
+
+agilmaster 1.170.00.06 11/01/2023 rev.5521
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Quando salvar dados do cliente e tiver nfe ativadado gravar dados pais,estado,departamento nos campos relativo quando não e nfe. (cod_008)
+
+agilmaster 1.170.00.05 11/01/2023 rev.5520
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Ficou sugeira da varialvel lReEnviar.(cod_543)
+
+agilmaster 1.170.00.04 11/01/2023 rev.5519
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Campo ciudad do cliente  e preciso que seja enviado o Bairro. 
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Consultar Lote pendente de aprovação, Quando tiver expirado o prazo , já consult apor cdc da nota. 
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monitor Nfe, F3 em nota rechazada força enviar novamente. a nota utilizando CDC ja criado. 
+
+agilmaster 1.170.00.03 09/01/2023 rev.5518
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Lancamento/Pedidos Mobile, não estava gravando o endereço quando converte a nota/F5. (cod_1024)
+agilmaster 1.170.00.02 09/01/2023 rev.5517
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monitor pegar error de conexão, e pegar o caixa do pedido quando imprimir pelo monitor.  (cod_546)
+agilmaster 1.170.00.01 07/01/2023 rev.5516
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monior nFe. revisado. remission. (cod_390)
+agilmaster 1.169.00.07 07/01/2023 rev.5512
+
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monitor nFe. consulta por CDC e não por lote(temporario)(cod_546)
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monitor Nfe. Mudado para aba de consulta. 
+
+agilmaster 1.169.00.06 07/01/2023 rev.5511
+
+[SOL TINTAS          ] - 2 - [P] - revisado - {nfe} - Bloqueado para nao cancelar DE. que esteja não esteja no estado de Aprobado ou Rechazado.(cod_546,cod_057)
+[SOL TINTAS          ] - 1 - [P] - revisado - {nfe} - Monitor Nfe. não estava re-imprimindo  nota fiscal. (cod_546)
+
+agilmaster 1.169.00.03 06/01/2023 rev.5509
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3855} -  Removido o campo dtbanco da fil100 estava com erro no UPGRADE de vesão.
+
+agilmaster 1.169.00.00 06/01/2023 rev.5505
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Ajustado por Lote, e botão atualizar no motinor para  alterar status da nota fiscal. 
+[SOL TINTAS          ] - 1 - [P] - revisado - {3876} -   Acesso para eliminar cobrança pendiente 
+[SOL TINTAS          ] - 1 - [P] - revisado - {3855} -   Menu para confirmaciones de cobranzas.
+
+agilmaster 1.167.00.06 02/12/2022 rev.5452
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Lancamento/Financeiro/Monitor de nfe. (cod_546)
+
+agilmaster 1.167.00.06 02/12/2022 rev.5452
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Reapromeitamento de numero fiscal quando der error jogar paga monitor para reaproveitar. (cod_545)
+
+agilmaster 1.167.00.05 30/12/2022 rev.5451
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Error no monitor de Nfe. faltou operacao 15 transf. (cod_546)
+
+
+agilmaster 1.167.00.04 29/12/2022 rev.5450
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Recompilado. 
+
+agilmaster 1.167.00.02 29/12/2022 rev.5449
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Nota de remissão NFE para operacao 15. 
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Imprimir devolucao nfe para venda sem CDC documento relacionado. 
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Cadastro de caixa incluir seguencia fiscal recibo fiscal. 
+
+agilmaster 1.167.00.01 29/12/2022 rev.5447
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Error quando manda imprimir nota fiscal sem janelas pra fechar. (cod_543)
+
+agilmaster 1.167.00.00 28/12/2022 rev.5441
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} - Não esta atualizando a fil170. remission por ajustes. 
+
+agilmaster 1.166.00.02 27/12/2022 rev.5439
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  aleração Jr+ atualizar fil170 sem estar marcado sincroniza notafiscal.(cod_543)
+
+agilmaster 1.166.00.01 26/12/2022 rev.5432
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Nota de Remision por entre lojas, ponto de espedicion. 
+
+agilmaster 1.166.00.00 26/12/2022 rev.5431
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Nota de Remision por entre lojas, ponto de espedicion. 
+
+agilmaster 1.165.00.01 23/12/2022 rev.5427
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Nota de Remision por entre lojas. 
+
+agilmaster 1.165.00.00 23/12/2022 rev.5417
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Varios ajustes para nota fiscal eletronica. 
+
+agilmaster 1.163.00.01 20/12/2022 rev.5395
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Revisado Remision, e cancelamentos. 
+
+agilmaster 1.163.00.00 20/12/2022 rev.5392
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Incluido sequencia fiscal/nro,fecha timbrado.. vindo da API/FEN(cod_543,cod_544,cod_545)
+
+agilmaster 1.162.00.00 14/12/2022 rev.5352
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Incluido Cancelar nota Fiscal no F2 DO Caixa operacao 1 e 8., Monitor de nota fiscal eletronica. (cod_547,cod_546,cod_057)
+agilmaster 1.161.00.01 09/12/2022 rev.5331
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Revisado Iva, tipo contribuyente, (credito,remission)
+
+agilmaster 1.161.00.00 09/12/2022 rev.5329
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Conexão com API/FEN não mais pela lib httpcln,Client, agora pela curl do windows/linux. 
+
+agilmaster 1.160.00.02 06/12/2022 rev.5320
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Nota de Remision/Devolucao/Venta. Campos desconto e tipo de iva Gravado Parcial na venda. 
+
+agilmaster 1.160.00.01 06/12/2022 rev.5319
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Nota de Remision/Devolucao/Venta. pegar Ruc sempre da fil150->ruc, pois a cedula pega do fil080->documento e o API/FEN decide quando usar cada um. (cod_543,sis544,sis545)
+
+agilmaster 1.160.00.00 05/12/2022 rev.5318
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Nota de Remision quando B2f pegar ruc cadastro de cliente(cod_545)
+
+agilmaster 1.159.00.00 03/12/2022 rev.5314
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Revisado Cadastro/Unidade e campos do cliente Nfe venda. (cod_543,cod_545)
+
+agilmaster 1.158.00.01 02/12/2022 rev.5306
+
+[SOL TINTAS          ] - 1 - [P] - incluido - {mnt:nfe} -  Versão Beta eKuatia/FEN  Beta 5
+
+agilmaster 1.157.01.02 01/1/2022 rev.5303
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Error de implementação sistema fiscal. 
+
+agilmaster 1.157.01.00 01/1/2022 rev.5298
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {mnt:nfe} -  Versão Beta eKuatia/FEN Cadastro de Clientes. (cod_008,sis645,dats)
+
+agilmaster 1.157.00.00 30/11/2022 rev.5294
+
+
+[SOL TINTAS          ] - 1 - [P] - incluido - {mnt:nfe} -  Versão Beta eKuatia/FEN (cod_057,cod_543,cod_793)
+
+agilmaster 1.156.00.00 29/11/2022 rev.5290
+
+[SOL TINTAS          ] - 1 - [P] - incluido - {mnt:nfe} - Revisado Error log. e atualizações de tabelas da eKuatia/Api-FEN. 
+
+agilmaster 1.155.00.00 16/11/2022 rev.5241
+
+[SOL TINTAS          ] - 4 - [P] - incluido - {} -  Incluido primeira versão para teste de Impressão da Nfe para teste.. (cod_057,cod_543,cod_793)
+
+agilmaster 1.154.00.00 27/10/2022 rev.5202
+
+[SOL TINTAS          ] - 4 - [P] - revisado - {3850} - Error en Pagos Fracionado ao Imprimir nota fiscal. (cod_343)
+[SOL TINTAS          ] - 3 - [P] - revisado - {3846} - Error Log revisado. (cod_124)
+[SOL TINTAS          ] - 2 - [P] - revisado - {3851} - Lancamento/Pressupuesto, Opcao de não abandonar igual abandonava no rodape da nota. (cod_124)
+[SOL TINTAS          ] - 1 - [P] - revisado - {3847} - Error Log revisado. (cod_008)
+
+agilmaster 1.153.00.06 22/10/2022 rev.5199
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3842} - Revisado cadastro de produto/campo fornecedor.(cod_025)
+
+agilmaster 1.153.00.02 15/10/2022 rev.5192
+[DISTRIPET          ] - 1 - [A] - incluido - {3581} - PEDIDO MOBILE - TR (cod_1024, cod_057)
+
+agilmaster 1.153.00.01 11/10/2022 rev.5181
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3825} - Revisado desbloqueo quando F3importar nota de operacao 15. (cod_050,cod_413)
+
+agilmaster 1.153.00.00 08/10/2022 rev.5181
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3817,3825,3824,3818,3819,3821} -  Revisado e Alterados dados conforme instrução do mantis. (cod_050,cod_057,cod_070,cod_075,cod_1024,cod_124,cod_212,cod_636,cod_644,cod_645,cod_727)
+
+agilmaster 1.152.00.02 03/10/2022 rev.5169
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3809} - Error log, e presupuestos sincronizando com item fiscal. (cod_124)
+
+agilmaster 1.152.00.01 03/10/2022 rev.5168
+[POLPA          ] - 1 - [A] - revisado - {3808} - ERROR LOG INFORME > CLIENTES > VENTAS POR CLIENTE. tamanho do PRECO_FOB na temporaria (cod_323)
+
+agilmaster 1.152.00.00 01/10/2022 rev.5167
+[MASCOTASCIA        ] - 1 - [A] - revisado - {3716} - SALA DE ESPERA. MOD VETERINARIA - VISUALIZAR POR DEPOSITO (xsql,cod_212,cod_783)
+OBS. 
+   XDADOS  << fil020 >>
+
+agilmaster 1.151.01.00 30/09/2022 rev.5166
+[MASCOTASCIA        ] - 1 - [A] - revisado - {3671} - SALA DE ESPERA - DESACTIVA LA FUNCION PARA INGRESAR. (cod_783)
+*DIFINDEXA*
+
+agilmaster 1.151.00.01 28/09/2022 rev.5157
+[SOL TINTAS          ] - 1 - [P] - revisado - {3796,3799} - Faltou mudar nome do campo horario para hora no cadastro do produto,e gravar o usuario logado na fil090(cod_1024,cod_005)
+
+agilmaster 1.151.00.00 28/09/2022 rev.5154
+[INGESA          ] - 1 - [A] - alterado - {3536} -  Venta y Presupuesto PDF - Fast Report(xsql,cod_746,cod_343,cod_144,cod_124,cod_1021,cod_084,cod_075,cod_075,cod_50) 
+OBS.<< XDADOS >>
+
+agilmaster 1.150.00.00 26/09/2022 rev.5140
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3799} - Cadastro/Produtos. quando alterar o peso do produto, registrar na fil681 os valoes anteriores(log).(cod_005,cod_225,cod_524)
+[SOL TINTAS          ] - 1 - [P] - revisado - {3796} - Lancamento/Pedidos/Mobile quando converter venta, gravar o usuario logado na fil080 usuario.(cod_1024)
+
+agilmaster 1.149.00.01 24/09/2022 rev.5137
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3784} - Revisado faltava un unlock(cod_057)
+
+agilmaster 1.149.00.00 23/09/2022 rev.5136
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3791,3789,3792,3777,3784,3776} -  Revisado error de relatorio e caixa. 
+
+agilmaster 1.148.00.01 22/09/2022 rev.5133
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3780} - Lancamento/Financeiro/Reimpressão de nota fiscal. estava validando se a quantidade de itens na nota, sem observar se a opção de sincroniza pedidos fiscal estava marcada.(cod_789)
+
+agilmaster 1.148.00.00 21/09/2022 rev.5129
+
+OBS: XDADOS 
+[SOL TINTAS          ] - 1 - [P] - revisado - {3777} - Lancamento/Financeiro/Caixa. 13 lancamento pedidos mobilile ativado. opcao para agrupar por recibo. (cod_010,cod_893,xsql)
+
+agilmaster 1.144.00.00 16/09/2022 rev.5106
+
+[Mascotas            ] - 1 - [P] - revisado - {3728} -  Revisado... UPGRADE de versao. (agilshop)
+
+agilmaster 1.144.00.00 16/09/2022 rev.5096
+
+[Mascotas            ] - 1 - [P] - revisado - {3728} -  Revisado... quando o campo que esta sendo incluido coicide com uma palavra reservado não estava incluido [`]+campo+[`] no after. oque gera um erro.(xsql)
+
+agilmaster 1.143.00.02 15/09/2022 rev.5095
+
+[Mascotas            ] - 1 - [P] - revisado - {3728} -  Error log. (xhbs) 
+
+agilmaster 1.143.00.02 15/09/2022 rev.5094
+
+[Mascotas            ] - 1 - [P] - revisado - {3728} -  Error log. (cod_786) v2.0
+
+agilmaster 1.142.00.02 12/09/2022 rev.5081
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3737} - Revisado error .. (cod_1024)
+
+agilmaster 1.141.00.01 12/09/2022 rev.5074
+
+[SOL TINTAS          ] - 2 - [P] - incluido - {3744} - Pedidos/Mobile Coluna Observaciones. (cod_1024)
+[SOL TINTAS          ] - 1 - [P] - revisado - {3746,3737} - Revisado error .. (cod_1024)
+
+agilmaster 1.141.00.00 09/09/2022 rev.5071
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3746,3737,3472} - Lancamento/Mobile/Pedidos  revisado error e ordenação.(cod_1024)
+
+agilmaster 1.140.00.06 08/09/2022 rev.5070
+
+[SOL TINTAS          ] - 3 - [P] - revisado - {3738} - Lancamento/Caixa validador operacao 1 para não lancar quando fil090 não tiver itens(cod_050)
+[SOL TINTAS          ] - 2 - [P] - revisado - {3738} - Autorização revisado atualização de tela. (cod_228)
+[SOL TINTAS          ] - 1 - [P] - revisado - {3737} - Lancamento/Mobile Pedidos revisado paginação quando opcao sincroniza fiscal com pedidos habilitado. (cod_1024)
+
+agilmaster 1.140.00.04 05/09/2022 rev.5064
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3729,3709,3727} - Revisado Error logs. (cod_1024)
+
+agilmaster 1.140.00.04 05/09/2022 rev.5059
+
+[SOL TINTAS          ] - 2 - [P] - revisado - {3729} -  Lancamento/Mobile/Pedidos. revisado valor total da nota e descontos. (cod_1024)
+[SOL TINTAS          ] - 1 - [P] - revisado - {3725} -  Lancamento/Mobile/Pedidos. Incluido tecla F7 para ver os pedidos já finalizados. (cod_1024)
+
+agilmaster 1.140.00.02 03/09/2022 rev.5057
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3725} - Lancamento/Pedidos error log. (cod_050)
+
+agilmaster 1.140.00.01 02/09/2022 rev.5056
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3724} - Lancamentos/Pedidos Error Log.(cod_413) V2.0 :-)
+
+agilmaster 1.140.00.01 02/09/2022 rev.5055
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3724} - Lancamentos/Pedidos Error Log.(cod_413)
+
+agilmaster 1.140.00.00 02/09/2022 rev.5053
+
+[GERAL               ] - 1 - [P] - revisado - {    } - Jr. removeu as trasaçoes.. 
+
+agilmaster 1.139.00.02 01/09/2022 rev.5048
+
+[SOL TINTAS          ] - 4 - [P] - revisado - {    } - Revisado mais rotinas pra tentar identificar o bloqueio da venda...
+[SOL TINTAS          ] - 4 - [P] - revisado - {3706} - Informes/Clientes/Clientes por Cobrar quando manda na tela esta escondendo informação do cliente. (cod_040)
+[SOL TINTAS          ] - 3 - [P] - revisado - {3707} - Informes/Clientes/Ventas por Cliente. selecionar impressora corrigido. (cod_323)
+[SOL TINTAS          ] - 2 - [P] - revisado - {3708} - Consulta/Clientes, aumentar o tamanho do campo cliente  (cod_018){3708}
+[SOL TINTAS          ] - 1 - [P] - revisado - {3710} - Incluir obs na consulta nota de ajutes. (cod_075)
+
+agilmaster 1.139.00.01 31/08/2022 rev.5041
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3703} -  Lançamento/Pedidos Mobile/alterar dados da nota. colocado Cor Vermelho quando fil1001->bonifica='S'(cod_1024)
+
+agilmaster 1.139.00.00 30/08/2022 rev.5038
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3703} - incluido campos e configuração para pedidos mobile. (cod_010)
+[GERAL               ] - 1 - [P] - revisado - {} -  Revisado unlock da fil120.. (cod_115,cod_224,cod_257,cod_287,cod_777,cod_778,cod_779)
+
+agilmaster 1.138.00.01 27/08/2022 rev.5032
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3682} -  incluir campo cobrador na fil171. -> obs
+
+agilmaster 1.138.00.00 26/08/2022 rev.5031
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3682} -  incluir campo cobrador na fil171. -> cobrador 
+
+agilmaster 1.137.04.00 25/08/2022 rev.5028
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3675} -  incluir campo datacom na fil173. ->datacomp
+
+agilmaster 1.137.03.02 25/08/2022 rev.5027
+
+OBS: XDADOS. 
+[SOL TINTAS          ] - 1 - [P] - revisado - {3629} - Campo para pedios mobile, CBRCLIXVEN havia sido criado tipo N, deve ser Caracter. (cod_010)
+
+agilmaster 1.137.03.01 24/08/2022 rev.5024
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3647,3665,3664,3663,3662,3661} - Revisado Error logs. (cod_413,cod_354,cod_280,cod_1024,cod_057)
+
+agilmaster 1.137.03.00 19/08/2022 rev.5019
+
+[SOL TINTAS          ] - 1 - [P] - incluido - {3641,3648}  Lancamento/Mobile/Pedidos. incluido Log. e pedegerente quando alterar dados. (cod_1024,cod_228)
+
+agilmaster 1.137.02.00 19/08/2022 rev.5009
+
+Obs: XDADOS
+[SOL TINTAS          ] - 1 - [P] - revisado - {3629,3640,3642,3641} - revisados error e incluido rotinas do siga.asu. (cod_010,cod_075,cod_1024,cod_124,cod_895,xsql )
+
+agilmaster 1.137.01.01 18/08/2022 rev.5006
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3637,3638,3636} - Revisado Error Logs.(cod_1024)
+
+agilmaster 1.137.01.00 18/08/2022 rev.5005
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3630,3629} - Historico de clientes/Enviar dados para App.(cod_010,cod_018)
+
+agilmaster 1.137.00.14 17/08/2022 rev.5003
+
+[Mascotas            ] - 1 - [P] - revisado - {3624} - Lancamento/Veterinaria/Sala Espera. impressão com erro do grupo. (cod_1021,cod_786)
+
+agilmaster 1.137.00.12 12/08/2022 rev.4997
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3586} - Impressão de Ajuste de entrada estava pegando o codigo do produto sem digito. (cod_067)
+
+agilmaster 1.137.00.12 11/08/2022 rev.4997
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3616} - Revisado a transação da transferencia de dinheiro f9 no caixa. (cod_057)
+
+agilmaster 1.137.00.11 11/08/2022 rev.4994
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3589,3623,3622,3621,3620} -  Incluido peso na impressão de presupuesto mobile e error logs.(cod_029,cod_057,cod_1024,cod_895)
+
+agilmaster 1.137.00.10 11/08/2022 rev.4994
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3586} - Lancamento/Ajuste/Entrada F4 para importar nota. ficou debug(cod_049)
+
+agilmaster 1.137.00.09 10/08/2022 rev.4992
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3586} - Lancamento/Ajuste/Entrada F4 para importar nota. (cod_049)
+
+agilmaster 1.137.00.08 10/08/2022 rev.4990
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3601} - Items nota em pedidos Mobile, dividir como no {mnt:3576}. (cod_1024)
+
+agilmaster 1.137.00.06 09/08/2022 rev.4987
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3602} - Alterar preso no presupuesto. (cod_124)
+
+agilmaster 1.137.00.05 08/08/2022 rev.4986
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3608,3609,3610,3611,3612,3604,3602} Revisado diversos error logs.(cod_010,cod_050,cod_124m,cod_274,cod_513,cod_728)
+
+agilmaster 1.137.00.03 02/08/2022 rev.4965
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3604} (cod_124)
+
+agilmaster 1.137.00.03 02/08/2022 rev.4965
+
+[SOL TINTAS          ] - 1 - [P] - revisado - {3582,3602,3604,3607,3605}-(cod_050,cod_059,cod_075,cod_124,cod_125,cod_274,cod_895) 
+
+agilmaster 1.137.00.01 02/08/2022 rev.4965
+[SOL TINTAS          ] - 1 - [A] - revisado - {3587} - ERROR F3 boleta de VENTAS (cod_413)
+
+agilmaster 1.137.00.00 29/07/2022 rev.4936
+
+[FABRICA             ] - 4 - [P] - revisado - {3583} - Incluir tabelas no XDADOS. (xsql)
+[SOL TINTAS          ] - 3 - [P] - revisado - {3578} - Error log ao converter sistema (xsql)
+[Mascotas            ] - 2 - [P] - incluido - {3559} - INFORMES > FINANCIERO > MARGEN DE GANANCIA > RANKING VENTAS. Filtrtos (cod_093)
+[Mascotas            ] - 1 - [P] - incluido - {3405} - Lancamento/Financeiro/ReImprimir nota fiscais. incluido caixa para ser usado na sequencia. (cod_789)
+
+agilmaster 1.136.02.00 25/07/2022 rev.4925
+
+[Fabrica             ] - 1 - [P] - incluido - {3572} - Incluir campo na fil1001 "cuotas,3,0"
+
+agilmaster 1.136.01.01 25/07/2022 rev.4924
+
+[Sol Tintas          ] - 1 - [P] - revisado - {3576} - Lancamento/Pedidos. Quando digitar pedido não travar mais os item do pedido pela quantidade de intens da nota fiscal. mais sim gerar varias notas fiscais.(cod_050,cod_413)
+
+agilmaster 1.135.00.00 12/07/2022 rev.4856
+
+[FABRICA             ] - 1 - [P] - alterado - {3563} - Quando imprimir nota fiscal gravar fil170 notafiscal e ponto de expedição. (cod_343,cod_749)
+
+
+agilmaster 1.134.00.03 05/07/2022 rev.4826
+
+[Sol Tintas          ] - 1 - [P] - revisado - {3521} - Lancamento/Financeiro/Caixa. F5 sincronizar pedidos do tablet. (cod_057,strUtil)
+
+agilmaster 1.134.00.01 04/07/2022 rev.4824
+
+[Sol Tintas          ] - 1 - [P] - revisado - {3528} - Impressão de nota fiscal A1. incluido campo CLACLIENTE(cod_008,cod_059,cod_340,cod_343,cod_724,cod_749)
+
+agilmaster 1.134.00.01 04/07/2022 rev.4819
+
+[Fabrica             ] - 2 - [P] - revisado - {3490} - Consulta/Shift+f6 busca por filtor. não atualizava a tela depois da pesquisa.(cod_022)
+[Fabrica             ] - 1 - [P] - revisado - {3474,3471} - Correçoes.(cod_059,cod_064,cod_727,cod_728,cod_729) 
+
+agilmaster 1.134.00.00 27/06/2022 rev.4779
+
+[Fabrica             ] - 1 - [P] - revisado - {3533,3471,3535,3520} - Correçoes.(cod_729,cod_728,cod_1021) 
+
+agilmaster 1.133.00.06 24/06/2022 rev.4779
+
+[Fabrica             ] - 1 - [P] - revisado - {3475,3474,3473,3471} - Revisado Error (cod_681,cod_728,cod_746,strutils,xsql,dats)
+
+agilmaster 1.133.00.05 23/06/2022 rev.4775
+
+[Fabrica             ] - 3 - [P] - alterado - {3533} - Informes/Gerador de relatorio, incluido dos filtros Ordem/Cantidad {cod_1021}
+[Fabrica             ] - 2 - [P] - alterado - {3451} - Nivel de precio cliente app externa.(cod_010)
+[Fabrica             ] - 1 - [P] - alterado - {3474} - Desabilidado modo de importacao(parado o desenvovimento) na compra fiscal (cod_746)
+
+agilmaster 1.133.00.04 21/06/2022 rev.4770
+
+[Fabrica             ] - 1 - [P] - revisado - {3475} - Revisar Modulos da Fabrica.(cod_274,cod_413,cod_749,cod_734)
+
+agilmaster 1.130.00.01 17/06/2022 rev.4721
+
+[Fabrica             ] - 1 - [P] - revisado - {3471} - Error Logs Modulos da Fabrica.. (cod_729,cod_728)
+
+agilmaster 1.129.00.01 13/06/2022 rev.4713
+
+[Fabrica             ] - 1 - [P] - revisado - {3471} - Compilado para testar os error de travamento relatado em varias versões.(Foi com DEBUG.)
+
+agilmaster 1.129.00.01 13/06/2022 rev.4699
+
+[Fabrica             ] - 1 - [P] - revisado - {3471} - Compilado para testar os error de travamento relatado em varias versões.
+
+agilmaster 1.129.00.00 11/06/2022 rev.4694
+
+[Fabrica             ] - 1 - [P] - revisado - {3471} - Enviar versão pra teste dos Modulos da Fabrica.. (cod_729,cod_728,cod_057,cod_054,strUtils,dats)
+
+agilmaster 1.127.01.00 31/05/2022 rev.4674
+
+[Fabrica             ] - 1 - [P] - revisado - {3471} - Registros /Recursos Humanos/Ferias, cuardar Codigo de funcionario sin Digito verificador (cod_022,cod_005,strutil,dats)
+
+agilmaster 1.127.00.10 25/05/2022 rev.4661
+
+[Sol Tintas -        ] - 1 - [P] - revisado - {3476} - Cadastro de Cliente /Meta (cod_008)
+[Sol Tintas -        ] - 1 - [P] - revisado - {3471} - Utilidades/Admin/Cadastro de Conexión Lojas. (cod_727,cod_287)
+
+agilmaster 1.127.00.06 21/05/2022 rev.4647
+
+[Sol Tintas -        ] - 1 - [A] - revisado - {3402} - Registros /Recursos Humanos/Ferias, cuardar Codigo de funcionario sin Digito verificador (cod_803)
+
+agilmaster 1.127.00.03 20/05/2022 rev.4639
+
+[Sol Tintas -        ] - 1 - [P] - incluido - {3357} - Lancamento/Mobili Descontos nos itens. Revisado preços que vem do App já vem com desconto. (cod_1024)
+
+agilmaster 1.125.01.00 16/05/2022 rev.4616
+[Sol Tintas          ] - 1 - [A] - incluido - {3457} -Adicionado index na tabela de funcionario (dats)
+XDADOS
+
+agilmaster 1.125.00.04 14/05/2022 rev.4610
+
+agilmaster 1.125.00.04 13/05/2022 rev.4609
+
+[Sol Tintas          ] - 1 - [P] - revisado - {3457} - Error al hacr operacion 13 desde cobranza externa. (cod_029)
+
+agilmaster 1.125.00.03 13/05/2022 rev.4608
+
+[Sol Tintas          ] - 1 - [P] - revisado - {3417} - Classificacion de vendedores (cod_221,cod_093)
+
+agilmaster 1.125.00.02 12/05/2022 rev.4606
+
+[GERAL               ] - 2 - [P] - revisado - {3450} - Converter ADS para mysql. (xhbs)
+
+agilmaster 1.125.00.00 06/05/2022 rev.4583
+
+[Mascotas             ] - 2 - [P] - revisado - {3401} - Sala de Espera Mod. Veterinario ordenar por data e procedimento (cod_785)
+[Mascotas             ] - 1 - [P] - incluido - {3433} - Metas Clientes V.2. (cod_792)
+
+agilmaster 1.124.00.00 04/05/2022 rev.4581
+
+[Mascotas             ] - 2 - [P] - incluido - {3433} - Metas Clientes. (cod_008)
+[Mascotas             ] - 1 - [P] - incluido - {3424} - Promocion Mod. Veterinario. (cod_787)
+
+agilmaster 1.123.00.00 03/05/2022 rev.4577
+
+[Mascotas             ] - 4 - [P] - revisado - {3393} - Conf.Empresa Descuento Caja %. (cod_010,cod_234)
+[Mascotas             ] - 3 - [P] - revisado - {3406} - Emision de Recibo Generico F9 Caja. revisado. (cod_057)
+[Mascotas             ] - 2 - [P] - revisado - {3403} - Finalizar Atendimento Mod. Veterinario. (cod_787) 
+[Mascotas             ] - 1 - [P] - revisado - {3401} - Sala de Espera Mod. Veterinario (cod_785)
+
+agilmaster 1.121.01.00 29/04/2022 rev.4568
+
+[Mascotas             ] - 1 - [P] - incluido- {3396} - Lancamento/Veterinario/Atendimento. opcao para poder pegar o nivel de preço do Cliente.(cod_787,cod_010,xsql)
+
+agilmaster 1.121.00.00 27/04/2022 rev.4556
+
+[Mascotas             ] - 1 - [P] - revisado- {3380} - Infomes/Exporta/ContaSys. Total nota quando nota fiscal com mais de 1 pedido. (cod_734)
+
+agilmaster 1.120.00.00 19/04/2022 rev.4529
+[Sol Tintas -        ] - 1 - [A] - incluido - {3402} - Projeto RH (cod_801,cod_802,cod_803,cod_804,cod_805,cod_806,cod_807,cod_808,cod_809)
+                                                                  (xsql,dats,sistema,opcoes,agilshop,cod_211,cod_010,cod_245)
+XDADOS
+
+agilmaster 1.119.00.01 06/04/2022 rev.4497
+[Sol Tintas -        ] - 1 - [A] - incluido - {3358} - Lancamento/Mobili Imprimir Pedidos pendientes de Mobile. (cod_1024,cod_895)
+
+agilmaster 1.118.00.03 05/04/2022 rev.4494
+
+[Sol Tintas -        ] - 1 - [P] - incluido - {3357} - Lancamento/Mobili Descontos nos itens. (cod_1024,cod_010,xsql)
+
+agilmaster 1.118.00.03 30/03/2022 rev.4471
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3376} - BLOQ PRODUCTO, CIERRE Diario volver a bloquear los producto de la sala de espera, (cod_783)
+
+agilmaster 1.118.00.02 29/03/2022 rev.4468
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3179} - MODULO DE COBRANZA EXTERNA (cobros Parciales, Recibo).(cod_030, cod_029)
+
+agilmaster 1.117.00.01 23/03/2022 rev.4450
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3376} - LANZAMIENTOS > VETERINARIO > ATENDIMIENTOS ->  ATENDIMIENTO - BLOQ PRODUCTO (cod_787,cod_784, cod_783, cod_354, dats)
+XDADOS
+
+agilmaster 1.117.00.00 14/03/2022 rev.441
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3350} - LANZAMIENTOS/VETERINARIO/SALA DE ESPERA, incluir retorno de factura (cod_783, cod_787)
+[Mascotas & Cia      ] - 2 - [A] - incluido - {3351} - LANZAMIENTOS/VETERINARIO/ATENDIMIENTOS, filtro de atendimento por responsable (cod_212,cod_786,xsql)
+   XDADOS
+[Mascotas & Cia      ] - 3 - [A] - alterado - {3353} - LANZAMIENTOS/FINANCIERO/LANZAMIENTO DE CAJA. Validacion No permitir operacion diferente en caja (cod_057)
+
+
+agilmaster 1.116.00.03 25/02/2022 rev.4370
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3316} -  LANZAMIENTOS/VETERINARIO/SALA DE ESPERA.  BUSCA EL USUARIO AL DIGITAR EL NOMBRE DEL RESPONSABLE. (cod_784)
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3306} -  LANZAMIENTOS/VETERINARIO/SALA DE ESPERA.  Validad stock y precio en tareas de sala de espera. (cod_785, cod_786, cod_787)
+
+agilmaster 1.116.00.02 21/02/2022 rev.4359
+[CHEMORENA           ] - 1 - [A] - alterado - {3315} -  LANZAMIENTOS/FINANCIERO/LANZAMIENTO DE CAJA. (cod_057)
+[CHEMORENA           ] - 2 - [A] - alterado - {3307} -  LANZAMIENTOS/AJUSTE/OTRAS SALIDAS. (cod_054, cod_049)
+
+agilmaster 1.116.00.01 19/02/2022 rev.4354
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3316} -  LANZAMIENTOS/VETERINARIO/SALA DE ESPERA.  BUSCA EL USUARIO AL DIGITAR EL NOMBRE DEL RESPONSABLE. (cod_784)
+[Mascotas & Cia      ] - 2 - [A] - alterado - {3326} -  LANZAMIENTOS/ANULAR BOLETAS.MUESTRA NOTA DE COMPRA DUPLICADAS.(cod_069)
+
+agilmaster 1.116.00.00 18/02/2022 rev.4349
+[Mascotas & Cia      ] - 1 - [A] - incluido - {3255} -  Incluido campo deposito na fil1204. (xsql ,cod_784)
+XDADOS
+[Mascotas & Cia      ] - 2 - [A] - alterado - {3255} -  validacao de deposito por usuairos. (cod_786, cod_787)
+[Mascotas & Cia      ] - 3 - [A] - alterado - {3255} -  adicionacampo deposito en cierre diario. (cod_783)
+
+agilmaster 1.115.00.29 15/02/2022 rev.4341
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3294} -   Informaci�n de Descuento Remot, no est� apareciendo el Valor del % que el vendedor solicito al gerente.(cod_413)
+
+agilmaster 1.115.00.28 14/02/2022 rev.4340
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3255} -  Modulo Veterinario deposito por Usuario,bloqueado para que los usuario que tenga depositos diferente no modifiquen (cod_786,cod_787)
+
+agilmaster 1.115.00.27 14/02/2022 rev.4339
+[Sol Tintas - CDE    ] - 1 - [A] - alterado - {3301} - ERROR al importar presupuesto con F3, error al costruir TabDados. (cod_413).
+
+agilmaster 1.115.00.26 08/02/2022 rev.4330
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3255} -  Modulo Veterinario deposito por Usuario,bloqueado para que los usuario que tenga depositos diferente no modifiquen (cod_786,cod_787)
+[Mascotas & Cia      ] - 2 - [A] - alterado - {3265} -  COMPRA TR CON DESCUENTO. (cod_746,cod_057)
+[Mascotas & Cia      ] - 3 - [A] - alterado - {3289} -  NOTA DE VENTA/MOD. VETERINARIO. ESTA GRAVANDO SIN IVA. (cod_783)
+[PolpaNorte          ] - 4 - [A] - alterado - {3266} -  Activar Senha Menu. (cod_017)
+
+agilmaster 1.115.00.01 24/01/2022 rev.4238
+[Mascotas & Cia      ] - 1 - [A] - incluido - {3256} -  Dosis de Vacunas debe generar Tareas, (cod_787,cod_783)
+
+agilmaster 1.115.00.00 19/01/2022 rev.4211
+[Mascotas & Cia      ] - 1 - [A] - incluido - {3257} -  Consulta/Registro/usuarios/Registros/Jaulas, Registro de Grupo de jaula(xsql, cod_894,cod_221,cod211,opcoes,dats)
+[Mascotas & Cia      ] - 2 - [A] - alterado - {3257} -  Modificado regsitro de sala de espera para utilizar o grupo de jaula asignado por cada vendedor(cod_783, cod_784, cod_787)
+ 
+
+agilmaster 1.114.00.00 14/01/2022 rev.4204
+   A funcao "GravaSaidaEntrada()" no esta criada Renomeado para "GravaNotasSaidaEntrada()"
+
+agilmaster 1.114.00.00 14/01/2022 rev.4203
+[Mascotas & Cia      ] - 1 - [A] - incluido - {3255} -  Propriedade de Usuario (13-Veterinaria Deposito disp), Opcion para seleccionar Deposito para Veterinaria, (xsql, cod_221, cod_783,cod_784,cod_787) 
+
+agilmaster 1.113.00.01 11/01/2022 rev.4188
+[Mascotas & Cia      ] - 1 - [A] - revisado - {3254} -  lanzamientos/Veterinario/Sala de Espera, cuando presionamos F2,   (cod_785).
+
+agilmaster 1.112.00.01 08/01/2022 rev.4180
+
+XDADOS 
+
+[POLPANORTE       ] - 1 - [P] - revisado - {3244} -  Revisado compras/ quando faz compra e já sai da compra não estava fechando  tela anterior..(cod_892)
+   
+agilmaster 1.112.00.00 07/01/2022 rev.4175
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3251} - Lanzamientos/Veterinario/Atendimientos, Modificar Idioma Veterinario.. (cod_787).
+[Mascotas & Cia      ] - 1 - [A] - alterado - {3179} - Lanzamientos/Veterinario/Atendimientos->Prescripción, Campo Dosis, más largo (xsql, cod_787).
+
+agilmaster 1.111.00.00 06/01/2022 rev.4172
+[Distripet           ] - 1 - [A] - incluido - {3179} - Registro/Usuario/lancamento/financeiro/Recibir Pagos Externos, configuracao para cobros externo en caixa (xsql, cod_212).
+[Distripet           ] - 2 - [A] - incluido - {3179} - adicionado opcao de cobros externo en caixa. (cod_029, cod_057,cod_893,cod_agilshop).
+[Distripet           ] - 3 - [A] - incluido - {3179} - Adicionado estrutura fil171, fil172 XDADOS (xsql)
+
+agilmaster 1.110.00.09 05/01/2022 rev.4170
+
+[GERAL           ] - 1 - [P] - revisado - {3247} - Quando executa SISTEMANOVO .. foi alterado para ficar default null  nos campos vazios. isso tras problemas para relatorios quando pega valor > 0 , empty() .. etc. (StrUtils)
+
+agilmaster 1.110.00.08 29/12/2021 rev.4156
+
+[MASCOTA          ] - 1 - [P] - revisado - {3242} - Quando finaliza operacao que precisa fazer reagendamento gerando nova nota. estava cortando o digito novamente.(cod_787)
+
+agilmaster 1.110.00.07 28/12/2021 rev.4155
+
+[MASCOTA          ] - 1 - [P] - revisado - {3234} -  lanzamientos > Veterinario > Consulta de Vacunas não estava trazendo itens e incluido produto e descricao.. (cod_788) 
+
+agilmaster 1.110.00.05 28/12/2021 rev.4152
+
+[MASCOTA          ] - 1 - [P] - revisado - {3241,3225,3232} -  Revisado sistema de Pet Shop.(cod_891,cod_790,cod_786,cod_746) 
+
+agilmaster 1.110.00.03 23/12/2021 rev.4139
+
+[MASCOTA          ] - 1 - [P] - revisado - {3239,3240,3225,3241} -  Revisado sistema de Pet Shop.(cod_785,cod_784,cod_782) 
+
+agilmaster 1.110.00.02 21/12/2021 rev.4135
+
+[POLPANORTE       ] - 2 - [P] - revisado - {3233,3232} -  Revisado compras.(cod_892)
+[MASCOTA          ] - 1 - [P] - revisado - {3237,3235,3225} -  Revisado sistema de Pet Shop.(cod_783,cod_746,cod_787) 
+
+agilmaster 1.110.00.01 10/12/2021 rev.4122
+[GERAL            ] - 1 - [P] - incluido - {3147} -  Quando rodar um TINDEXA apagar os dados de sr_mgmntindexes.(dats)
+
+
+agilmaster 1.100.00.00 09/12/2021 rev.4120
+[MASCOTA          ] - 1 - [A] - incluido - {3217} -  Registros/Veterinario/Porte..ADD Tiempo aproximado en porte (cod_791, xsql)
+
+agilmaster 1.109.00.06 08/12/2021 rev.4114
+[MASCOTA          ] - 1 - [A] - revisado - {3215} - Obligar observación condición de pago.. (cod_075)
+[MASCOTA          ] - 2 - [A] - revisado - {3216} -  Traducir textos de veterinaria.. (cod_005)
+[MASCOTA          ] - 3 - [A] - revisado - {    } -  Cambiado la Opción del género  de animales  de F por H.. (cod_782)
+
+Consulta/filtro de Stock.  EDITAR DESCRIPCION POR FILTRO DE STOCK(tabulador). (cod_022)
+
+agilmaster 1.109.00.04 06/12/2021 rev.4111
+[SUBAMOTORS       ] - 1 - [A] - revisado - {3214} - Consulta/filtro de Stock.  EDITAR DESCRIPCION POR FILTRO DE STOCK(tabulador). (cod_022)
+
+agilmaster 1.109.00.04 18/11/2021 rev.4089
+
+[SUBAMOTORS       ] - 1 - [A] - revisado - {3191} - Consulta/Filtra/Stock. Add f2 y f7. (cod_022, cod_252)
+
+agilmaster 1.109.00.03 15/11/2021 rev.4088
+
+[MASCOTAS         ] - 1 - [P] - revisado - {2963} - Lancamento/Veterinario. revisado procedimentos. para cierre diario não desbloquear nota pendente.
+
+agilmaster 1.109.00.01 13/11/2021 rev.4086
+
+
+[MASCOTAS         ] - 1 - [P] - revisado - {3195} - Lancamento/Compras/Quando finaliza nota e utiliza condicion de pago TR. esta gerando error log.(cod_746)
+[MASCOTAS         ] - 1 - [P] - alterado - {3198} - Quando inicializa o sistema. voltado a versão anterior do vermensagem e matausuario(agilshop)
+
+
+agilmaster 1.108.00.01 06/11/2021 rev.4070
+[Fashion Celina   ] - 1 - [A] - revisado - {3190} - impresión de referencia en las nota (cod_127, cod_125, cod_067, cdo_064)
+                                                    Mi Negocio, Eliminado la concatenación del https con la url registrada para el Dashboard (cod_agilshop)
+
+agilmaster 1.108.00.00 05/11/2021 rev.4067
+
+[PETS      ] - 1 - [P] - alterado - {2963} - Revisado Sistema Pet.Shop. (cod_038,cod_783,cod_784,cod_787,cod_790)
+
+agilmaster 1.107.00.01 03/11/2021 rev.4059
+
+[SUBAMOTORS] - 1 - [A] - alterado - {3174} - Consulta/Saldo stock, Modificado para copiar solo la linea seleccionada (cod_022) 
+
+agilmaster 1.107.00.00 03/11/2021 rev.4058
+
+[MASCOTA   ] - 3 - [A] - revisado - {3182} - Mi Negocio, Eliminado la concatenación del https con la url registrada para el Dashboard (cod_agilshop)
+[SUBAMOTORS] - 2 - [A] - incluido - {3173} - Utilidades/Admintador/Configura Empresa/Configuraciones/Doble Filtro SHIFT-F6, (cod_010, cod_xsql)
+[SUBAMOTORS] - 1 - [A] - incluido - {3173} - Consulta/Filtra/Stock, Doble filtro en SHIFT-F6. (cod_022)
+
+
+agilmaster 1.106.00.01 01/11/2021 rev.4053
+
+[MASCOTA   ] - 1 - [A] - incluido - {2963} - Lancamento/Veterinaria/Sala de espera, pesquisa estava travando quando teclava ESC. (cod_783)
+
+agilmaster 1.106.00.00 30/10/2021 rev.4043
+
+[MASCOTA   ] - 1 - [A] - incluido - {3182} - Utilidades/Admintador/Configura Empresa /Mi Negocio, Add url Dashboard (cod_010)
+
+agilmaster 1.105.00.01 26/10/2021 rev.4023
+
+[MASCOTA   ] - 1 - [P] - revisado - {3169} - Visualiza Precios  incluido Rack/Seccion, quando opcoes estiver habilitada.(cod_023)
+
+agilmaster 1.105.00.01 -->(Paulo) Perdi o Leiame. 
+
+agilmaster 1.104.00.00 26/10/2021 rev.4023
+
+[MASCOTA   ] - 4 - [P] - revisado - {3158} - Consulta/Nota/Alt+f5 alterar condicion de pago incluido uma Obs, (cod_075)
+[MASCOTA   ] - 3 - [P] - revisado - {3164} - Lancamento/Caixa quando receber tarjeta credito/debito pedir numero de pagamento/maquinica. (cod_1041)
+[MASCOTA   ] - 2 - [P] - revisado - {3169} - Visualiza Precios  incluido Rack/Seccion, quando opcoes estiver habilitada. (cod_023) 
+[MASCOTA   ] - 1 - [P] - revisado - {3163} - Lancamento/Financeiro/cheque, quando fizer envio incluir numero da boleta. (cod_1043)
+
+
+agilmaster 1.103.00.00 22/10/2021 rev.4019
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Revisado alterações e inclusoes. 
+
+agilmaster 1.102.01.09 08/10/2021 rev.3978
+
+[MASCOTA   ] - 1 - [R] - revisado - {    } - Animal sem movimento, revisa o cadastro.(cod_784)
+[MASCOTA   ] - 2 - [R] - revisado - {    } - Digitar obs tipo internacao.  (cod_784)
+[MASCOTA   ] - 3 - [R] - revisado - {    } - Adicionado via uso para opcao (Oral,Topico,Injetable,InjetableIM,InjetableSC,InjetableIV). (cod_787)
+[MASCOTA   ] - 3 - [R] - revisado - {    } - Banho deve ter jaula. (codm_784,cod_787)
+
+agilmaster 1.102.01.08 08/10/2021 rev.3977
+
+[MASCOTA   ] - 1 - [R] - revisado - {    } - Sala de espera, atendimento mostrar e fazer internacao 0 para quantidade (dia), e a dada tempo atualizar quantidade de forma automatico, nao pode mexer na quantidade.  (cod_783,cod_784,cod_786,cod_787,cod_790)
+
+agilmaster 1.102.01.07 05/10/2021 rev.3976
+
+[CELINA    ] - 1 - [R] - revisado - {3142} - Referencia Saldo de Stock e proporción original de la foto.  (cod_005,cod_010)
+
+agilmaster 1.102.01.06 01/10/2021 rev.3973
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Modulo Veterinaria. Verificado erro e bloqueio cierre diario. (cod_783,cod_786,cod_790)
+
+agilmaster 1.102.01.03 28/09/2021 rev.3954
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Modulo Veterinaria. Corrigido funcionalidades que foi pedido. (cod_783,cod_786,cod_787)
+
+agilmaster 1.102.01.01 24/09/2021 rev.3949
+
+[MASCOTA    ] - 1 - [R] - revisado - {3141} - Cierre diario, não esta zerando o caixa automatico . (cod_038)
+
+agilmaster 1.102.01.01 24/09/2021 rev.3943
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Modulo Veterinaria. Ajuste e acesso . (cod_005,cod_212,cod_783,cod_787,xsql) 
+[XIAOMI    ] - 2 - [R] - revisado - {3137} - Ajustado para funcionar para o app table . (xsql)
+
+agilmaster 1.101.01.01 22/09/2021 rev.3935
+
+[MASCOTA   ] - 1 - [R] - revisado - {3137} - Verificado adiciona comentario da tabela e tirado id já existe sr_recno como auto_incremend. (cod_1021)
+
+agilmaster 1.100.01.01 21/09/2021 rev.3931
+
+[MASCOTA   ] - 1 - [R] - revisado - {3138} - Classificacao gerador de Relatorio. (cod_1021)
+
+agilmaster 1.99.01.01 21/09/2021 rev.3928
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Modulo Veterinaria. Corrigido funcionalidades que foi pedido. (cod_782,cod_783,cod_784,cod_785,cod_786,cod_787,cod_790,xsql)
+[XIAOMI    ] - 2 - [R] - revisado - {3137} - Tabelas novas para modulo enfermagem . (xsql)
+
+agilmaster 1.98.01.02 20/09/2021 rev.3915
+
+[SOL CDE   ] - 1 - [P] - revisado - {3076} - Lancamento/Pedidos. quando esta no rodapé da nota tecla esc pra sair da nota. (cod_050)
+
+agilmaster 1.98.01.01 18/09/2021 rev.3906
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Modulo Veterinaria. Corrigido funcionalidades  e erros. (cod_783,cod_784,cod_787,cod_790,cod_1021,xsql)
+[XIAOMI    ] - 2 - [R] - revisado - {3120} - Revisado e corrigido ajuste novo sistema de cheque . (cod_070,cod_1040)
+
+agilmaster 1.97.01.01 15/09/2021 rev.3904
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Modulo Veterinaria. Corrigido funcionalidades  e erros. (cod_783,cod_784,cod_786,cod_787,cod_790,cod_1021)
+
+agilmaster 1.97.01.01 15/09/2021 rev.3896
+
+[XIAOMI    ] - 1 - [R] - revisado - {3120} - Revisado e corrigido ajuste novo sistema de cheque . (cod_057,cod_070,cod_1040,cod_1041,xsql)
+
+agilmaster 1.95.01.09 11/09/2021 rev.3873
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Modulo Veterinaria. Corrigido funcionalidades  e etc. (cod_783,cod_786,cod_787,cod_790,xsql)
+
+agilmaster 1.95.01.07 06/09/2021 rev.3823
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Modulo Veterinaria. Adicionado icones corrigido traducao para espanhol mais alteracao no retorno (cod_783,cod_784,cod_785,cod_786,cod_787,cod_788,cod_790)
+
+agilmaster 1.95.01.02 28/08/2021 rev.3751
+
+[MASCOTA   ] - 1 - [R] - revisado - {3104} - Informes/Clientes/Clientes por Cobrar.(cod_040)
+
+agilmaster 1.95.01.02 28/08/2021 rev.3744
+
+[XIAOMI    ] - 1 - [P] - revisado - {3080} - Novos campos class_path,codicargo.(cod_221,xsql)
+
+agilmaster 1.95.01.01 28/08/2021 rev.3743
+
+[MASCOTA   ] - 1 - [R] - revisado - {3099} -  Revisado e corrigido erro em vendas. (cod_050)
+[MASCOTA   ] - 2 - [R] - revisado - {2963} -  Revisado e corrigido para que funcione de acordo com o retorno. (cod_038,cod_050,cod_212,cod_783,cod_784,cod_786,cod_787,cod_790,xsql)
+
+agilmaster 1.94.01.02 24/08/2021 rev.3722
+
+[MASCOTA   ] - 1 - [R] - revisado - {3099} -  Revisado e corrigido nao esta salvando. (cod_660)
+
+agilmaster 1.94.01.01 24/08/2021 rev.3719
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} -  Revisado e corrigido para que funcione de acordo com o retorno. (cod_010,cod_029,cod_038,cod_212,cod_783,cod_786,cod_787,cod_788,cod_790,xsql)
+
+agilmaster 1.92.01.02 20/08/2021 rev.3705
+
+[SOLTINTAS ] - 1 - [P] - revisado - {3705} -  Consulta/Guias. error quando consultaguia. (cod_400) 
+
+agilmaster 1.92.01.01 12/08/2021 rev.3698
+
+[MASCOTA   ] - 1 - [R] - revisado - {2963} - Revisado e corrigido para que funcione de acordo com o retorno. (dats, xsql,cod_005,cod_010,cod_038,cod_1021,cod_211,cod_212,cod_782,cod_783,cod_784,cod_785,cod_786,cod_787,cod_788,cod_789,cod_790)
+
+agilmaster 1.89.02.01 12/08/2021 rev.3659
+
+[SOL CDE   ] - 1 - [P] - revisado - {3072} - Registro/Recursos Humanos/Guias. error quando cadastra novo guia. (cod_400)
+
+agilmaster 1.89.02.00 12/08/2021 rev.3658
+
+[DISTRIPET ] - 1 - [P] - incluido - {3075} - Lançamento/Transferencia/Inmediata incluido opção Default [Exige Cliente Transferen]. (cod_055,cod_010,xsql)
+
+agilmaster 1.89.01.01 11/08/2021 rev.3656
+
+[          ] - 1 - [P] - revisado - {     } - Envio de versao Jr. 
+
+agilmaster 1.89.01.00 11/08/2021 rev.3652
+
+[XIAOMI    ] - 1 - [P] - incluido - {3080} - Novos campos class_path,codicargo.(cod_221,xsql)
+
+agilmaster 1.89.00.01 11/08/2021 rev.3651
+
+[          ] - 1 - [R] - revisado - {3051} - Envio de versao
+
+agilmaster 1.88.00.08 10/08/2021 rev.3648
+
+[SOL CDE   ] - 1 - [P] - revisado - {3076} - Lancamento/Pedidos quando abandona a nota mesmo dizendo que não, esta saindo da nota. (cod_413)
+[SOL CDE   ] - 1 - [P] - revisado - {3074} - Consulta/Proveedor Suministro incluido opcao na consulta. (cod_025)
+[SOL CDE   ] - 2 - [P] - revisado - {3073} - Registro/Clientes opcao no menu clientes para cadastrar os cidades que vai ser usada no cadastro de cliente. (cod_636)
+[SOL CDE   ] - 1 - [P] - revisado - {3072} - Registro/Recursos Humanos/Guias. error quando cadastra novo guia. (cod_400)
+
+agilmaster 1.88.00.07 10/08/2021 rev.3646
+
+[DISTRIPET ] - 1 - [R] - revisado - {3085} - Revisado e corrigido ao realizar o cancelamento de op1 no caixa gera erro.  (cod_057)
+
+agilmaster 1.88.00.06 05/08/2021 rev.3634
+
+[DISTRIPET ] - 1 - [R] - revisado - {2904} - Revisado campo de observacoes e corrigido.  (cod_1024)
+
+agilmaster 1.88.00.05 03/08/2021 rev.3626
+
+[SOL CDE   ] - 1 - [R] - revisado - {3015} - Revisado e corrigido acesso. (cod_400)
+[SOL CDE   ] - 2 - [R] - revisado - {3017} - Revisado Descuento Venta por Ítem %. (cod_413)
+[DISTRIPET ] - 3 - [R] - revisado - {3056} - Revisado e Corrigido em opalert. (alert)
+[DISTRIPET ] - 4 - [R] - revisado - {2904} - Revisado adiciona campo de observacoes em fil1001 char(40) (xsql,cod_1024)
+
+agilmaster 1.88.00.03 30/07/2021 rev.3601
+
+[DISTRIPET ] - 1 - [R] - Incluido - {2963} - Revisado Veterinaria. (cod_783,cod_784,cod_785,cod_786,cod_787,cod_788,cod_1021)
+
+agilmaster 1.88.00.02 24/07/2021 rev.3574
+
+[          ] - 1 - [R] - revisado - {    } - Envio de versao
+
+agilmaster 1.88.00.01 21/07/2021 rev.3562
+
+[MASCOTA   ] - 1 - [R] - revisado - {2977} - Revisado Impresión el resumen de las cuotas al usar condición de Pago TR gera erro. (cod_059)
+[SOL CDE   ] - 2 - [R] - revisado - {3015} - Revisado lista de Guías y Consultas,demorava muito, gera erro e aumentado mascara de saldo. (cod_400)
+[SOL CDE   ] - 3 - [R] - revisado - {3017} - Revisado Descuento Venta por Ítem %. (cod_413)
+[DISTRIPET ] - 4 - [R] - revisado - {3056} - Revisado e Corrigido total extenso. (extenso2)
+[DISTRIPET ] - 5 - [R] - revisado - {3055} - Revisado adiciona para imprimir 40 col em ajuste de outra entrada e outra saida(cod_064,cod_067)
+[DISTRIPET ] - 6 - [R] - revisado - {2904} - Revisado adiciona campo de observacao em fil1001 char(40) (xsql,cod_1024)
+[CELINA    ] - 7 - [R] - revisado - {3053} - Revisado nao foi detectado erro. (cod_124)
+[MASCOTA   ] - 8 - [R] - revisado - {2963} - Revisado e alterado para que funcione de acordo com o retorno. (cod_005,cod_780,cod_781,cod_782,cod_783,cod_784,cod_785,cod_786,cod_787,cod_788)
+[MASCOTA   ] - 9 - [R] - revisado - {2963} - Revisado e alterado para que funcione de acordo com o retorno. (xsql,dats) - (commit {3527})
+
+agilmaster 1.85.00.01 09/07/2021 rev.3474
+
+[ROMA      ] - 1 - [R] - revisado - {3020} - Revisado Impresión de Nota Fiscal (mode_fisc: PE) para imprimir oficio. (cod_525,sispdf)
+[ROMA      ] - 2 - [R] - revisado - {3020} - Revisado Impresión de nota de crédito (mode_fisc: BC) para imprimir oficio. (cod_526,sispdf)
+
+agilmaster 1.85.00.00 05/07/2021 rev.3423
+
+[DISTRIPET ] - 1 - [R] - Incluido - {2963} - Projeto Veterinaria. (xsql,dats,cod_780,cod_781,cod_782,cod_783,cod_784,cod_785,cod_786,cod_787,cod_788,cod_789)
+
+agilmaster 1.84.00.06 08/03/2021 rev.3052
+
+[MASCOTATES] - 2 - [P] - revisado - {2811} - Revisado Error Log.
+[MASCOTATES] - 1 - [P] - revisado - {2812} - Informes/Clientes por receber. (cod_040)
+
+agilmaster 1.84.00.05 26/02/2021 rev.3052
+
+[MINISO    ] - 1 - [P] - incluido - {2777} - Informes/Clientes/Clientes Vencidos. incluido filtro Vendedor. (cod_041)
+
+agilmaster 1.84.00.04 25/02/2021 rev.3051
+
+[DISTRIPET ] - 1 - [P] - revisado - {2777} - revisado  Recibos. error log quando recibo passou pelo caixa. (cod_113)
+
+agilmaster 1.84.00.02 09/02/2021 rev.3036
+
+[DISTRIPET ] - 1 - [P] - revisado - {2777,2778,2776} - Revisado error logs.(cod_113)
+
+agilmaster 1.84.00.02 09/02/2021 rev.3010
+
+[GERAL     ] - 1 - [P] - incluir - {2640} - XDADOS incluido alteraçoes da descrição de cada tablela do sistema. (xsql)
+
+agilmaster 1.83.00.05 07/12/2020 rev.2855
+
+[DISTRIPET ] - 1 - [P] - revisado - {2640} - Lancamento/Pedidos Mobile. não estava incluindo cliente novo no pedigo gerado. (cod_1024)
+
+agilmaster 1.83.00.04 02/12/2020 rev.2848
+
+[DISTRIPET ] - 1 - [P] - revisado - {2640} - Lancamento/Pedidos Mobile. cadastrar clientes quando campo clinovo = 'S', (cod_1024)
+
+agilmaster 1.83.00.03 01/12/2020 rev.2846
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2642} - Ao digitar Ajustes/Saida brinde. voltar opcao para pedir pontos a descontar pontuação quando for brinde.  No caixa estava pegando valor sem iva, voi ajustado pra pegar o iva. (cod_057)
+
+agilmaster 1.83.00.02 24/11/2020 rev.2838
+
+[DISTRIPET ] - 2 - [P] - alterado - {2683} - Informes/Stocke/tempo estoque. não estava deletando tabela temporaria. (cod_106)
+[GERAL     ] - 1 - [P] - alterado - {2685} - Consulta/Shift-f6 produto deletado estava aparecendo. (cod_022)
+
+agilmaster 1.83.00.01 20/11/2020 rev.2836
+
+[MASCOTAS  ] - 1 - [P] - alterado - {2642} - Ao digitar Ajustes/Saida brinde. voltar opcao para pedir pontos a descontar pontuação quando for brinde.  No caixa estava pegando valor sem iva, voi ajustado pra pegar o iva. (cod_057,cod_054)
+
+agilmaster 1.82.00.03 12/11/2020 rev.2828
+
+[MASCOTAS  ] - 1 - [P] - alterado - {2642} - Configuraciones/Empresa/Aumentado tamanho do campo para digitar pontuação de clientes. (cod_010,xsql)
+
+agilmaster 1.82.00.02 29/10/2020 rev.2776
+
+[MOMENTS   ] - 2 - [P] - revisado - {2615} - Lancamento/Caixa retirado mensagem de debug. (cod_057)
+[MOMENTS   ] - 1 - [P] - revisado - {2615} - Lancamento/Compras/Compras por moedas. revisado fechamento nota. (cod_892)
+
+agilmaster 1.82.00.01 28/10/2020 rev.2771
+
+[GERAL     ] - 1 - [P] - revisado - {2654} - Quando faz SISTEMANOVO primeira validação não estava passando pra digitar serial (agilshop)
+
+agilmaster 1.82.00.00 26/10/2020 rev.2761
+
+[SECRETEBY ] - 1 - [R] - revisado - {2649} - Cadastro Produtos. Quando cadastrar novo registro pegar do opcao defaul (Prod.Envía Site E-commerce) . (cod_005,cod_010,xsql)
+
+agilmaster 1.81.00.00 22/10/2020 rev.2757
+
+[DISTRIPET ] - 1 - [P] - revisado - {2643} - Incluir campo para APP. fazer download de fotos. (cod_010,xsql)
+
+agilmaster 1.80.00.01 21/10/2020 rev.2756
+
+[MASCOTAS  ] - 1 - [R] - revisado - {2613} - ERROR Log.  Verificado e corrigido
+[MASCOTAS  ] - 2 - [R] - revisado - {2631} - Actualizar Fotos del Sistema. Verificado e corrigido atualização foto e envio ftp 
+
+agilmaster 1.80.00.00 21/10/2020 rev.2751
+
+[DISTRIPET ] - 2 - [P] - revisado - {2638} - Administracion/Empreas/Configuracao App/Bloquear qtde para venda App. 
+[DISTRIPET ] - 1 - [P] - revisado - {2645} - Informes/Clientes/Boletas por cliente..Revisado erro log 
+
+agilmaster 1.79.00.01 20/10/2020 rev.2730
+
+[MOMENTS   ] - 1 - [P] - revisado - {2615} - Lancamento/Compras/Compras por moedas. revisado mensagem e shift+f4 (cod_892) 
+
+agilmaster 1.79.00.00 15/10/2020 rev.2730
+
+[GERAL     ] - 1 - [P] - revisado - {2636} - Alterar campo codcidade de 3 pra 10.. 
+
+agilmaster 1.78.00.17 14/10/2020 rev.2726
+[DISTRIPET ] - 1 - [P] - revisado - {2630} - Revisado error log. 
+
+[ORANGE    ] - 1 - [P] - incluido - {2621} - revisado declaracao xNota....(strutils)
+
+agilmaster 1.78.00.16 08/10/2020 rev.2696
+
+[ORANGE    ] - 1 - [P] - incluido - {2621} - Vendas tablet. quando traz pedidos estava pegando sequencia da fil120. mudado de novo pra pegar da fil1003.(strutils)
+
+agilmaster 1.78.00.13 02/10/2020 rev.2676
+
+[MOMENTS   ] - 1 - [P] - incluido - {2615} - Lancamento/Compras/Compras por moedas. importado rotina do siga.net.(cod_057) 
+
+agilmaster 1.78.00.13 02/10/2020 rev.2671
+
+[MASCOTAS  ] - 1 - [R] - revisado - {2613} - Revisado error log.(cod_057) 
+[MASCOTAS  ] - 2 - [R] - revisado - {2614} - Revisado error log.(cod_075) 
+[MASCOTAS  ] - 3 - [R] - revisado - {2617} - Revisado acesso Eliminar producto con movimiento.(cod_005) 
+[MASCOTAS  ] - 4 - [R] - revisado - {2616} - Revisado  Usuario desconectado en autorizacion.() 
+
+agilmaster 1.78.00.11 24/09/2020 rev.2643
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2602} - Lancamento/Ecomerce/ quando processa uma nota e imprime a nota de venda gerada não estava pegando o nome do cliente do ecomerce mais sim o nome cadastrado na fil150. mudado pra pegar da fil080.(cod_1025) 
+
+agilmaster 1.78.00.11 24/09/2020 rev.2641
+
+[DISTRIPET ] - 1 - [R] - revisado - {2609} - Revisado error log. (cod_050)
+[DISTRIPET ] - 2 - [R] - revisado - {2610} - Revisado error log. (cod_057)
+[DISTRIPET ] - 3 - [R] - revisado - {2611} - Revisado error log. (cod_419)
+
+agilmaster 1.78.00.10 04/09/2020 rev.2616
+
+[ORANGE   ] - 1 - [P] - revisado - {2553} - Lancamento/caixa - lentidão ao abrir o caixa. (cod_057)
+
+agilmaster 1.78.00.08 13/07/2020 rev.2548
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2548} - F9 no caixa, transferencia entre caixas quando cambio medio negativo, não imprimia recibo,, (cod_057)
+
+agilmaster 1.78.00.07 06/07/2020 rev.2529
+
+[MASCOTAS  ] - 2 - [P] - revisado - {2545} - Revisado error log. (cod_040)
+[DISTRIPET ] - 1 - [P] - revisado - {2546} - Revisado error log. (cod_595)
+
+agilmaster 1.78.00.06 26/06/2020 rev.2503
+
+[DISTRIPET ] - 1 - [P] - revisado - {2540} - Revisado Errors logs. (cod_075,cod_040,cod_039)
+
+agilmaster 1.78.00.05 12/06/2020 rev.2457
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2527} - Caixa/F9 moeda 7 não estava bloquenado o saldo quando opcao marcada.(cod_057,agilshop)
+
+agilmaster 1.78.00.02 05/06/2020 rev.2444
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2524,2525,2526} - revisado error logs.. 
+
+agilmaster 1.78.00.02 05/06/2020 rev.2434
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2523} - Lancamento/Financeiro/Caixa/F9 trasnferencia entre moedas. Não imprimia todas as moedas do cadastro quando opcao Resumo = S (cod_113,cod_057)
+
+agilmaster 1.78.00.02 29/05/2020 rev.2415
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2521} - Encerre diario. validar notas pendentes.(cod_038)
+
+agilmaster 1.78.00.00 25/05/2020 rev.2393
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2519} - Lancamento/Pedidos - quando fecha estava travando na emissão de nota. (cod_050)
+
+agilmaster 1.77.02.05 20/05/2020 rev.2387
+
+[GERAL     ] - 2 - [P] - revisado - {2492,2509,2508,2507,2506,2505,2504}
+[MASCOTAS  ] - 1 - [P] - incluido - {2503} - Pedidos/Quando imprimir nota padrão resumida. incluido referencia quando estiver marcado na configuracao de venda. [imprimir referencia na descricao](cod_059)
+
+agilmaster 1.77.02.04 18/05/2020 rev.2382
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2485} - fechamento diario/Zerar os caixas marcados no cadastro de caixa para zerar.  (cod_038)
+
+agilmaster 1.77.02.03 11/05/2020 rev.2381
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2500} - Consulta/Compra error ao limpar telas. (cod_075)
+
+agilmaster 1.77.02.02 05/05/2020 rev.2380
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2500} - Consulta/Compras. não estava pegando dados de devolucao.(cod_075)
+[          ] - 1 - [P] - incluido - {2497} - Ferramentas, mantenimenteo, desbloqueo influido os produtos bloqueado pelo APP.(cod_742) 
+[          ] - 1 - [P] - revisado - {2501} - error log Recibos.(cod_113) 
+
+agilmaster 1.77.02.00 29/04/2020 rev.2368
+
+[          ] - 1 - [P] - incluir  -  Incluir diversos campos. {2492}[2368]
+
+agilmaster 1.76.01.00 24/04/2020 rev.2194
+OBS: XDADOS
+[REVISOES  ] - 1 - [P] - revisado - {2493,2499,2486,2488,2489} - (cod_010,cod_032,cod_057,cod_071,cod_113,cod_310,cod_350,cod_767,xsql) [2353]
+
+agilmaster 1.75.00.03 10/03/2020 rev.2194
+
+[DETRIPET  ] - 1 - [P] - revisado - {2469,2468} - Lancamento/financeiro/Caixa. Quando processa operacao7 no apos digitar valores. validando relacao x produtos > produto.  (cod_057)
+
+agilmaster 1.75.00.02 06/03/2020 rev.2186
+
+[DETRIPET  ] - 1 - [P] - revisado - {2461} - Lancamento/financeiro/Caixa. Quando processa operacao7 no apos digitar valores. segunda validação falhando.  (cod_057{2461}[2186])
+
+agilmaster 1.75.00.00 24/02/2020 rev.2179
+
+[DETRIPET  ] - 1 - [P] - revisado - {2461} - Lancamento/financeiro/Caixa. Quando processa operacao1 no apos digitar valores. segunda validação falhando.  (cod_057{2461}[2185])
+
+agilmaster 1.75.00.00 24/02/2020 rev.2179
+
+[MASCOTAS  ] - 1 - [P] - revisado - {2442,2446,2443,2448,2449,2450} - revisado - Revisado Error log.(cod_008,cod_010,cod_028,cod_039,cod_057,cod_059,cod_075,strutils,xsql) 
+
+agilmaster 1.73.00.06 27/01/2020 rev.2173
+
+[ELEGANCIA ] - 1 - [P] - revisado - {2453} - alterado - Vendas tablet refeito formula de trazer vendas levando em contas produtos com Kit.(StrUtils)
+
+agilmaster 1.73.00.06 27/01/2020 rev.2140
+
+[MACOSTAS  ] - 1 - [P] - revisado - {2394} - revisado - Lancamento/Copia de recibos Genericos. Quando tem resumo de moedas no recibo e no cadastro de moedas tem nome composto "Tarjeta Dolar"(cod_113)[2140]
+
+agilmaster 1.73.00.04 08/01/2020 rev.2133
+
+[MACOSTAS  ] - 1 - [P] - revisado - {2392} - revisado - alterar condiçãod e pagamento pelo caixa,consulta,nota. (cod_075)
+
+agilmaster 1.73.00.02 19/11/2019 rev.2111
+
+[MACOSTAS  ] - 1 - [P] - revisado - {2231} - incluido - Impressão de nota de remissão. ERRO ao pegar dados ja cadastro.(cod_390)
+
+agilmaster 1.73.00.01 18/11/2019 rev.2106
+
+[MACOSTAS  ] - 1 - [P] - incluido - {2212} - incluido - Lancamento/Financeiro/Planila Sueldo/ emitir folha incluido IPS quando tiver sido incluido valor no cadastro do funcionario( cod_120,cod_297,cod_038)
+
+agilmaster 1.73.00.00 15/11/2019 rev.2103
+
+[MACOSTAS  ] - 1 - [P] - revisado - {2231} - incluido - Modulo de Remision. (cod_010,cod_050,cod_075,cod_390,cod_619,xhbs)
+
+agilmaster 1.72.00.09 14/11/2019 rev.2102
+
+[MACOSTAS  ] - 3 - [P] - revisado - {2212} - revisado ERROR log.
+[MACOSTAS  ] - 2 - [P] - revisado - {2211} - revisado ERROR log.
+[MASCOTAS  ] - 1 - [P] - revisado - {2183} - Revisado venda por nivel de precio por cleinte. 
+
+agilmaster 1.72.00.08 13/11/2019 rev.2101
+
+[MASCOTAS  ] - 1 - [R] - revisado - {2132} - Revisado ao fazer o cierre diario do sistema parar background ntaskkill. (cod_038)
+
+agilmaster 1.72.00.07 12/11/2019 rev.2099
+
+[SUNFLEX   ] - 1 - [P] - revisado - {2119} - Lancamento/Solicitação de compra F3 retirado mensagem que avisa que não tem solicitação de compra automatica.(cod_084)
+[SUNFLEX   ] - 1 - [P] - revisado - {2119} - Consulta/Clientes F2. notas do cliente.(cod_018) 
+
+agilmaster 1.72.00.05 08/11/2019 rev.2099
+
+[MASCOTAS  ] - 1 - [R] - revisado - {2132} - Revisado ao fazer o cierre diario do sistema. (cod_038)
+
+agilmaster 1.72.00.05 05/11/2019 rev.2096
+
+[MASCOTAS  ] - 1 - [R] - revisado - {2132} - Ao entrar no sistema mostrar a quantidade de conexao exedido, e desconectar. (cod_255, agilshop)
+
+agilmaster 1.72.00.04 04/11/2019 rev.2095
+
+[MASCOTA] - 1 - [P] - revisado - {22069}  -  Quando alterara condição de pagamento de uma venta dentro da consulta do de boleta chamada pelo caixa. gera BUG. (cod_075)
+
+agilmaster 1.72.00.02 01/11/2019 rev.2083
+
+[MASCOTA] - 1 - [P] - revisado - {2190,2191} - Revisado BUG. e alterado padrao do xtime() para pegar a hora com 24 horas e não 12
+
+agilmaster 1.72.00.02 01/11/2019 rev.2093
+
+[MASCOTA] - 1 - [P] - revisado - {2183} - Cliente Nivel de Precio con Costo. retirado validação do nivel de preço do usuario.(cod_050,cod_413)
+
+agilmaster 1.72.00.01 30/10/2019 rev.2079
+
+[GERAL   ] - 1 - [P] - revisado - {} - Quando faz encerramento o DROP das tabelas de caixa d050 não estava validando de a tabela existia. com isso gera erro.(cod_038)
+
+agilmaster 1.72.00.00 30/10/2019 rev.2078
+
+[SUNFLEX  ] - 1 - [P] - revisado - {2119} - Revisado rotinas para SunFlex versão não fiscal (cod_010,cod_022,cod_050,cod_084,cod_124,cod_276,cod_746,xsql) 
+
+agilmaster 1.71.00.02 26/10/2019 rev.2070
+
+[MASCOTAS  ] - 2 - [P] - incluido - {2163} - Registros/Produtos/Promoção revisado o cadastro de promoção para poder aceitar valores em GS. estava fixo apenas porcentagem.. (cod_660)
+[MASCOTAS  ] - 1 - [P] - incluido - {2163} - Lancamento/Pedidos incluido a promoção por valor.. onde no registro será digitado o preco do produto que sera usado na venda. (cod_010,cod_050,cod_767)
+
+agilmaster 1.71.00.01 19/10/2019 rev.2002
+
+[KANEO     ] - 1 - [R] - incluido - {2165} - Mostrar produtos bloqueados com vendaApp com F9. Criado fil694 igual ao fil690 (dats,xsql,cod_355)
+
+agilmaster 1.70.00.06 17/10/2019 rev.1999
+
+[MASCOTAS  ] - 1 - [R] - revisado - {2132} - Ao entrar no sistema mostrar a quantidade de conexao exedido, e desconectar. (cod_255, agilshop)
+
+agilmaster 1.70.00.05 09/10/2019 rev.1993
+
+[MASCOTAS  ] - 1 - [R] - revisado - {2144} - Informes/Empleados/Extracto de Empleados. Criado opcao para gerar arquivo xls. (cod_247)
+[MASCOTAS  ] - 2 - [R] - revisado - {2132} - Ao entrar no sistema mostrar a quantidade de conexao exedido. (cod_255, agilshop)
+
+agilmaster 1.70.00.04 20/09/2019 rev.1954
+
+[MASCOTAS  ] - 2 - [P] - revisado - {2127} - Informes > Financiero > Margen de Ganancia > Ranking Ventas > Por Productos, error log quando envia para xls.(cod_093) 
+[ORANGE    ] - 1 - [P] - revisado - {2129} - INFORMES/RMA/RMA PENDIENTE/RECIBO MERCADERIA  revisado descrição unica para produtos.(cod_260)
+
+agilmaster 1.70.00.03 20/09/2019 rev.1947
+
+[ORANGE  ] - 1 - [P] - revisado - {2124} - Consulta/Saldo Deposito, revisaod quantidade com decimal para lojas que não usa fracionado.(cod_022)
+
+agilmaster 1.70.00.02 13/09/2019 rev.1909
+
+[MASCOTA ] - 1 - [P] - revisado - {2106} - Acesso para Informes/Stocke/ Movimento de produto(cod_214).
+
+agilmaster 1.70.00.01 12/09/2019 rev.1906
+
+[MASCOTA ] - 1 - [P] - revisado - {2079} - Registro/Clientes/Cadastro. incluido validação de Rg e Id. "mantis 2079" (cod_008)
+
+agilmaster 1.70.00.00 10/09/2019 rev.1904
+
+[MASCOTA ] - 4 - [P] - revisado - {2105} - Informes/Provedores e Clientes. a cobrar esta mostrando notas duplicadas. (cod_040,cod_044)
+[MASCOTA ] - 3 - [P] - revisado - {2089} - Informes > Stock > Posición del Stock > Lista Por Deposito XLS incluido referencia.(cod_425)
+[MASCOTA ] - 2 - [P] - revisado - {2098} - Incluir campor DUA na fil010 e fil019.(xsql){2098}
+[MASCOTA ] - 1 - [P] - revisado - {2079} - Registro/Clientes/Cadastro. incluido validação de Rg e Id. "mantis 2079" (cod_008,cod_210,cod_211,xsql){2079}
+
+agilmaster 1.69.00.08 09/09/2019 rev.1899
+
+[ORANGE  ] - 1 - [R] - revisado - {2087} - Informes/RMA/RMA Pendiente/Recibo Mercaderia. Revisado e colocado sql ficando bem rapido (cod_260)
+
+agilmaster 1.69.00.07 05/09/2019 rev.1895
+
+[MASCOTA ] - 1 - [P] - revisado - {2102} - Informes/Stocke/Tiempo de Stock. error. (cod_106)
+
+agilmaster 1.69.00.06 04/09/2019 rev.1894
+
+[MASCOTA ] - 1 - [P] - revisado - {2095} - Registro/Recusos Humanos/Descontos QrCode TAB pesquisar codigo do produto ao inves da referencia./Alterar data desconto qr. (cod_768,cod_769)[1894]
+
+agilmaster 1.69.00.05 03/09/2019 rev.1892
+
+[MASCOTA ] - 1 - [P] - revisado - {2102} - Informes/Stocke/Tiempo de Stock. error. (cod_106)
+
+agilmaster 1.69.00.04 27/08/2019 rev.1886
+
+[ORANGE  ] - 1 - [R] - revisado - {2087} - Informes/RMA/RMA Pendiente/Recibo Mercaderia. Achado e corrigido erro gerado (cod_260)
+
+agilmaster 1.69.00.03 24/08/2019 rev.1880
+
+[ORANGE  ] - 1 - [R] - revisado - {2087} - Informes/RMA/RMA Pendiente/Recibo Mercaderia. Verificado criado tabela temporaria para consulta mais rapido. E Adicionado dll que nao estava carregando (cod_260, agilshop)
+[MASCOTAS] - 2 - [R] - revisado - {2083} - Consulta/Saldo Stock. Revisado e corrigido Destaques de Productos. (cod_075)
+
+agilmaster 1.69.00.02 16/08/2019 rev.1871
+
+[MASCOTAS] - 1 - [P] - revisado - {2082} - Revisado lancamento/Caixa error quando consulta multiplas tela. (cod_075)
+
+agilmaster 1.69.00.01 16/08/2019 rev.1870
+
+[MASCOTAS] - 1 - [P] - revisado - {2070} - Informes/Movi.Diario/Ventas/Ventas por Proveedor incluido estava congelando durante preparacao dos dados..(cod_713)
+
+agilmaster 1.69.00.00 15/08/2019 rev.1867
+
+[MINISO  ] - 1 - [R] - revisado - {2071} - Registro/Cliente. Criado acesso para permitir (-) C.I. e CPF acesso por usuario foi colocado empresa defaul  (xsql,cod_008,cod_211,cod_010)
+
+agilmaster 1.68.00.01 09/08/2019 rev.1845
+
+[MASCOTAS] - 1 - [P] - incluido - {2070} - Informes/Movi.Diario/Ventas/Ventas por Proveedor incluido opção para imprimir relatorio em XLS.(cod_713)
+
+agilmaster 1.68.00.00 06/08/2019 rev.1830
+
+[MINISO  ] - 1 - [R] - revisado - {2071} - Registro/Cliente. Criado acesso para permitir (-) C.I. e CPF  (xsql,cod_008,cod_211)
+
+agilmaster 1.67.00.01 02/08/2019 rev.1825
+
+[MASCOTAS] - 1 - [P] - revisado - {2049} - Revisado quando fechar pedido estava duplicando numero de boleta em algumas ocasioes.(cod_243,050,cod_047,cod_049,cod_054,cod_057,cod_069.cod_075,cod_087,cod_1022,cod_1023,cod_1024)
+
+agilmaster 1.67.00.00 01/08/2019 rev.1813
+
+[MASCOTAS] - 1 - [P] - revisado - {2059} - trocado campo "localizacion" por "geolocal"  fil1001.(xsql)
+
+agilmaster 1.66.00.00 31/07/2019 rev.1799
+
+[MASCOTAS] - 5 - [P] - revisado - {2047} - Lancamento/Financeiro/Caixa. travado para quando condiçao de pagto tiver sido alterada enquanto nota esta sendo cobrada.(cod_057)
+[MASCOTAS] - 4 - [P] - incluido - {2060} - Incluido Opcao na configuração da empresa.(cod_010)
+[MOBILE  ] - 3 - [P] - revisado - {2064} - Lancamento/Pedidos/Mobile não estava trazendo o digito do cliente.(cod_1024)
+[MASCOTAS] - 2 - [P] - revisado - {2034} - informes/Financeiro/Valor de caja/Valor por Grupo operaciones.incluido opcao para gerar o arquivo em XLS. (cod_139)
+[MASCOTAS] - 1 - [P] - revisado - {2059} - campo localizacion fil1001.(xsql)
+
+agilmaster 1.65.00.08 24/07/2019 rev.1780
+
+[MASCOTAS] - 1 - [P] - revisado - {2018} - Informe de Ventas por Grupo..(cod_419)
+
+agilmaster 1.65.00.07 23/07/2019 rev.1779
+
+[VDE     ] - 1 - [R] - revisado - {2058} - Lanzamientos/Mobile/Pedidos. Foi verificado e corrigido erro ao processar nota de pedido mobile.(cod_1024)[1779]
+
+agilmaster 1.65.00.06 17/07/2019 rev.1770
+
+[BESS    ] - 1 - [R] - revisado - {    } - Lanzamientos/Caixa. Revisado impressao nota fiscal com impressora Laser.(cod_525,cod_526)[1770]
+
+agilmaster 1.65.00.05 16/07/2019 rev.1769
+
+[MASCOTAS] - 1 - [R] - revisado - {2033} - Lanzamento em caixa. Foi aumentado decimal pois quando processo de confirmar a varias nota a ultima nota grava o valor zero. (cod_057)[1769]
+
+agilmaster 1.65.00.04 15/07/2019 rev.1768
+
+[MASCOTAS] - 1 - [R] - revisado - {2028} - Informes/Stock/Posicion Stock/Lista del Stock XLS. Verificado e corrigido erro gerado. (cod_094)[1768]
+[MASCOTAS] - 2 - [R] - revisado - {2028} - Informes/Stock/Posicion Stock/Lista por Deposito XLS. Verificado e corrigido erro gerado. (cod_425)[1768]
+[MASCOTAS] - 3 - [R] - revisado - {2028} - Informes/Stock/Posicion Stock/Lista valor del Stock XLS. Verificado e corrigido erro gerado. (cod_095)[1768]
+[MASCOTAS] - 4 - [R] - revisado - {2028} - Informes/Stock/Posicion Stock/Lista valor por deposito XLS. Verificado e corrigido erro gerado.(cod_426)[1768]
+[MASCOTAS] - 5 - [R] - revisado - {2026} - Informes/Empleados/Extracto de Empleados. Verificado e corrigido erro gerado. (cod_247)[1768]
+[MASCOTAS] - 6 - [R] - revisado - {2025} - Lanzamientos/Financiero/Emisión de Boleta Fiscal. Ao imprimir Factura Fiscal, nao estava imprimindo o numero da fatura . (cod_330)[1768]
+
+agilmaster 1.65.00.03 12/07/2019 rev.1767
+
+[MASCOTAS] - 1 - [P] - revisado - {2018} - Informes/Stoque/Movimento diario/Ventas/Por grupo error log.(cod_419){2018}[1767] 
+
+agilmaster 1.65.00.02 11/07/2019 rev.1766
+
+[BESS    ] - 1 - [R] - revisado - {2031} - Foi verificado e corrigido ao consultar preco de produto tipo kit gera um erro. (cod_023)
+[BESS    ] - 2 - [R] - revisado - {2031} - Lacamento/Devolucao/Venda. Foi verificado e corrigido o erro gerado. (cod_087)
+[BESS    ] - 3 - [R] - revisado - {2022} - Informe/Stock/Mov de productos. Foi verificado e corrigido o erro gerado. (cod_703) 
+[BESS    ] - 4 - [R] - revisado - {2022} - Informe/Stock/Analisis de Stock. Foi verificado e corrigido o erro gerado. (cod_700) 
+[BESS    ] - 5 - [R] - revisado - {2022} - Informe/Stock/Posicion del Stock/Productos/Productos Cadastrados. Foi verificado e corrigido o erro gerado. (cod_649)
+ 
+agilmaster 1.65.00.01 09/07/2019 rev.1763 
+
+[MINISO  ] - 1 - [R] - revisado - {2010} - Consulta/Saldo Stock. Quando consulta produto por referencia busca pelo campos REFERENCIA, SUBREFERE, SUBREFERE01, SUBREFERE02. (cod_022)
+[MINISO  ] - 2 - [R] - revisado - {2012} - Modulo Inventario Coletor. Foi revisado e corrigido o erro que estava sendo gerando. (cod_777)
+[MASCOTAS] - 3 - [R] - revisado - {1977} - Consulta ventas estava mudando condição pgto para venta foi revisado nao estava alterando quando consulta a 2º nota. (cod_075)
+
+
+agilmaster 1.65.00.00 05/07/2019 rev.1762 
+
+[MINISO  ] - 1 - [P] - incluido - {2019} - Registro/Recursos Humanos/Desconto QrCode para Cadastrar grupo de desconto por classificacao ou grupo(cod_768,cod_769,cod_776)    
+
+agilmaster 1.64.00.00 28/06/2019 rev.1759 - R
+
+[MASCOTAS] - 1 - [R] - revisado - {1985} - Registro/Producto/Registro de Producto. Foi revisado para o sistema funcionar com productos Fraccionados.(Ativa Precios por Pallet) (xsql,cod_005, cod_010, cod_022,cod_050,cod_274)
+                                           Informes/Stock/Posicion del stock. Verificado mascara da quantidade (cod_071)
+                                           Informes/Stock/Posicion del Deposito. Verificado mascara da quantidade (cod_072)
+                                           Informes/Stock/Posicion Varios Deposito. Verificado mascara da quantidade (cod_266)
+                                           Informes/Stock/Valor varios Deposito. Verificado mascara da quantidade (cod_268)
+                                           Informes/Inventario Fisico. Verificado mascara da quantidade (cod_089)
+                                           Informes/Movimento Sintetico. Verificado mascara da quantidade (cod_141)
+                                           Informes/Movimentos Diarios/Ventas/Ventas Producto Grupo. Verificado mascara da quantidade (cod_419)
+                                           Informes/Movimentos Diarios/Ventas/Ventas Producto por Vendedor. Verificado mascara da quantidade (cod_419)
+
+agilmaster 1.63.00.00 28/06/2019 rev.1757 - P
+
+[MASCOTAS] - 3 - [P] - revisado - {2014} - Abrir boleta em consulta/Cliente/F2 (cod_018)
+[MASCOTAS] - 2 - [P] - revisado - {2013} - Venta Fuera do Nivel de Precio del cliente (cod_050)
+[MASCOTAS] - 1 - [P] - revisado - {2018} - Informe de Ventas por Grupo..(cod_419)
+
+
+agilmaster 1.62.00.09 25/06/2019 rev.1756 - P
+
+5 - [P] - incluido - {2000} - Opcao para filtrar dados da filal Mascotas(cod_093)
+4 - [P] - revisado - {2009} - Quando moeda padrao guarani estava jogando dizima pra outras moedasMascotas(cod_057)
+3 - [P] - revisado - {2004} - Ajuste de Debito de Clientes pegando tabela ADS Mascotas(cod_027)
+2 - [P] - revisado - {2008} - Consulta ventas estava mudando condição pgto para venta sem clienteMascotas(cod_075)
+1 - [P] - revisado - {2002} - Relatorio de proveedor a pagar duplicando resultados (SQL faltava filtro de empresa) Mascotas(cod_044) 
+
+
+agilmaster 1.62.00.08 24/06/2019 rev.1755 - P
+
+revisado - relatorio de caixa por grupo de operacao e outros informes que ainda abriam o caixa no modelo ADS.{2001}(sis057,sis139,sis418,sis715)
+
+agilmaster 1.62.00.07 21/06/2019 rev.1754 - P
+
+revisado - relatorio de caixa por grupo de operacao. {2001}
+
+agilmaster 1.62.00.06 21/06/2019 rev.1752 - P
+
+1 - revisado - f9/caja/Transferencia entre cajas. quando escolhido opcion resumem de moeda.(cod_057,cod_113){1994}   
+
+agilmaster 1.62.00.05 19/06/2019 rev.1751 - P
+ 
+6 - Informes de Productos Vencidos.{1995}
+5 - Notas Pendientes f5 con Valor.{1996}
+4 - detalle de Moedas en transferencias.{1994}
+3 - Productos no encontrado Ajustes{1993}
+2 - Agil incidencia 700 {1997}
+1 - revisado - Datos en Liberacion Remota {1998}
+
+agilmaster 1.62.00.04 17/06/2019 rev.1750 - P
+
+1 - revisado - Mantis {1984,1989}  -  Informes/Financeiro/Movimento de caixa. corrigido mascaras,e no cadastro de moedas incluido o campo Ativo. para que relatorio não saia zerado com moedas não ativada. (cod_131,cod_116),{1988}
+
+agilmaster 1.62.00.03 14/06/2019 rev.1749 - P
+
+1 - revisado - Mantis {1984,1989}  - Pesquisa no plano de contas do caixa e transferencia entre moedas no caixa.(cod_057,cod_006)
+
+agilmaster 1.62.00.02 13/06/2019 rev.1748 - P
+
+1 - revisado - Impressão de nota colocar BOLD na impressão da OBS da nota. Quando mandado para dispositivo -PDFL,vai funcionar se imprimir na tela depois imprimir não. (cod_767){1980}[1748]
+
+agilmaster 1.62.00.01 13/06/2019 rev.1747 - P
+
+1 - revisado - Lancamento/Caixa/F9 opção 2, transferencia de moedas entre caixa. trazido versao da siga.asu. (cod_057,cod_010){1984}[1747]
+
+agilmaster 1.62.00.00 11/06/2019 rev.1742 - P
+
+2 - revisado - Lancamento/Caixa/F9 Incluido acesso para não mostrar saldo das moedas no caia.(cod_057,cod_212){1979}[1742] 
+1 - revisado - Impressão de Notas para impressora matricial, Mudado nome do dispositovo para XXXXX-PDFL{1978}[1742] 
+
+agilmaster 1.61.00.05 07/06/2019 rev.1740 - P
+
+1 - revisado - Impressão de Notas para impressora matricial em Dispositivos com impressora Laser.(cod_767,cod_749,impress.prg)  
+
+agilmaster 1.61.00.04 07/06/2019 rev.1738 - R
+
+1 - revisado - Foi revisado onde tem funcao SALDOQ() onde alimenta variavel nSaldoQ (saldo deposito disponivel )para melhorar o desempenho.  
+(cod_005,cod_036,cod_047,cod_050,cod_054,cod_055,cod_057,cod_087,cod_1022,cod_1023,cod_1024,
+cod_1025,cod_1027,cod_105,cod_123,cod_124,cod_226,cod_234,cod_243,cod_257,cod_265,cod_288,
+cod_300,cod_388,cod_409,cod_413,cod_424,cod_436,cod_746,cod_752,cod_760,cod_764,cod_890){1954}[1738]
+
+agilmaster 1.61.00.03 30/05/2019 rev.1737 - R
+
+1 - revisado - Compra Importacao nota de compra foi alterado campo timbrado para despacho. (cod_276){1943}[1737]
+1 - revisado - Consultas/Boletas/Operacao1. Opcao [Alterar Condicion de Pago] para quando usuario usar ALT+F5 alterado o fechamento de tela.(cod_075){1940}[1743]
+
+agilmaster 1.61.00.01 21/05/2019 rev.1733 - R
+
+1 - incluido - Pedido e autorizacion. Foi criado na propriedade do usuario(gerente) e colocado classificacao onde e permitido AUTORIZACION somento os produto que estao nesta configuracao (xsql,cod_050,cod_221,cod228){1956}[1733]
+
+agilmaster 1.60.00.05 21/05/2019 rev.1732 - P
+
+1 - revisado - Revisado QrCode quando copia para desktop do usuari. (cod_400,cod_776){1933}[1732] 
+
+agilmaster 1.60.00.04 17/05/2019 rev.1731 - R
+
+1 - revisado - Revisado codigo .(cod_1021){1948}[1931]
+
+agilmaster 1.60.00.03 16/05/2019 rev.1730 - R
+
+1 - revisado - Coletor> Revisado inventario, transferencia e solicitud de compra.  (cod_777,cod_778,cod_779){}[1730]
+
+agilmaster 1.60.00.02 16/05/2019 rev.1729 - R
+
+1 - revisado - Revisado para aceitar TEMPORARY E DROP .(cod_1021){1948}[1929]
+
+agilmaster 1.60.00.01 15/05/2019 rev.1728 - P
+
+1 - revisado - Incluido na consulta de stoque shift+f4. (tecla ALT_P) para visualizar preço minimo.{1947}[1928]  
+
+agilmaster 1.60.00.00 14/05/2019 rev.1727 - P
+
+1 - revisado - Incluido na fil090 o campo idqrcode usada no PDV. para desconto pro QrCode dos bloggers.(cod_234,cod_xsql){1933}[1727]
+
+agilmaster 1.59.00.02 08/05/2019 rev.1725 - R
+
+1 - revisado - Lanzamientos/Ajuste/Stock/Coletor Inventario>Revisado inventario irá fazer a contagem automatizada com o coletor de dados. (cod_777){1958}[1725]
+
+agilmaster 1.59.00.01 08/05/2019 rev.1724 - R
+
+1 - incluido - Consultas/Boletas/Operacao1. Opcao [Alterar Condicion de Pago] para quando usuario usar ALT+F5 poder alterar a condição de pagto da nota.(cod_075,cod_213,xhbs){1940}[1724]
+2 - revisado - Consulta/Saldo Stock. Revisado Mascara de preco_a. (cod_022){1953}[1724]
+
+agilmaster 1.58.00.01 08/05/2019 rev.1721 - R
+
+1 - incluido - Lanzamento/Caixa. validar operacao por caixa quando campo Operacao não estiver vazio no registro de caixa. (xsql,cod_057,cod_310){1938}[1721]
+2 - incluido - Lanzamento/Caixa. Alerta ao caixeiro quando o cliente possui venda a prazo conta pendente. (xsql,cod_010,cod_057){1937}[1721]
+3 - incluido - Informes/Stock/Posicion Stock/Lista Varios Deposito. Adicionar um filtro chamado "Proveedor". (cod_266){1939}[1721]
+
+agilmaster 1.57.00.02 06/05/2019 rev.1719 - P
+
+1 - incluido - Cadastros/Fornecedores/Marketing.. (cod_776,cod_400){1933}[1719]
+
+agilmaster 1.57.00.01 03/05/2019 rev.1717 - R
+
+1 - incluido - Lanzamientos/Ajuste/Stock/Coletor Inventario>Inventario irá fazer a contagem automatizada com o coletor de dados. (cod_777){1932}[1717]
+2 - incluido - Lanzamientos/Transferencia/Coletor Transferencia>Transferência irá fazer transferencia automatizada do produtos de um deposito origem ao outro deposito destino com o coletor de dados. (cod_778){1932}[1717]
+3 - incluido - Lanzamientos/Solicitud Compras>Pre-compra irá fazer uma solicitação de compra automatizada com o coletor de dados. (cod_779){1932}[1717]
+
+agilmaster 1.56.00.02 16/04/2019 rev.1708 - P
+
+1 - revisado - Autorização calculado valor do desconto em porcentagem>(cod_228){1936}[1708] 
+
+agilmaster 1.56.00.01 15/04/2019 rev.1701 - P
+
+1 - revisado - Consulta/Guia estava com acesso trocado para não mostrar o saldo do quia. [Fornecedor/Saldo fornecedor] deve estar marcado. (cod_025/cod_213){1903}[1701]
+
+agilmaster 1.56.00.00 13/04/2019 rev.1683 - P
+
+1 - incluido - Consulta/Shift+F4  em administracao opcao default inclui opcao [Shift+F4 Inclui Precio A C] para na consulta incluir preco a e preco_c no rodape. (cod_022,cod_010,xsql){1930}[1683] 
+
+agilmaster 1.55.00.15 12/04/2019 rev.1675 - R
+
+1 - revisado - Foi revisado e corrigido em emissao de nota fiscal ou ticket fiscal, quando copias impressora e 2 nao estava gravando sequencia fiscal.(cod_242,cod_343){1924}[1675]
+
+agilmaster 1.55.00.12 08/04/2019 rev.1667 - P
+
+1 - revisado - Informes/Empleados/Comissao vendedor meta II revisado nome vendedor.(cod_444){1901}[1667] 
+
+agilmaster 1.55.00.11 05/04/2019 rev.1664 - P
+
+1 - revisado - Informes/Gerador de relatorio revisado fitro de classif. produto e conta.(cod_1021){}[10665] 
+
+agilmaster 1.55.00.10 05/04/2019 rev.1664 - P
+
+1 - incluido - Consulta/Gerenciar Guia/ Calculo de Guia (miniso). (cod_775){1903}[1662] 
+
+agilmaster 1.55.00.09 28/03/2019 rev.1599 - P
+
+3 - revisado - Revisado rotina de saldo de depositos MedioCif,MedioFob.(cod_023){}[1599]  
+2 - incluido - Informes/Stocke/(Posicion variods depositos,Valor de estoque, e valor por deposito) filtro para custo cif/fob. (cod_266,cod_074,cod_073){1912}[1599]
+1 - alterado - Alterado o defaul de cache pra linhas. de 1000 para 100. (agilshop.prg) observar se sistema ficara mais rapido.{}[1599]
+
+agilmaster 1.55.00.08 25/03/2019 rev.1597 - P
+
+1 - incluido - Informes/Empleados/Comissao vendedor meta II.(cod_444,cod_726){1901}[1597]
+
+agilmaster 1.55.00.07 21/03/2019 rev.1591 - P
+
+1 - revisado - Lancamento/Compra Rodapé validacao do total da compra estava pegando a coluna preço(5) e não total(8).(cod_746){}[1591]  
+
+agilmaster 1.55.00.06 06/03/2019 rev.1582 - P
+
+1 - incluido - Caixa/Consulta lancamento F3. Quando F7.. em cima de operacao 13 ou 14 imprime copia do recibo caso tenha. (cod_057,cod_032,cod_033){1896}[1582]
+
+agilmaster 1.55.00.03 25/02/2019 rev.1570 - P
+
+2 - revisado - Consulta operacao 00 (notafiscal) esta muito lento pra mostrar a nota. (cod_525){1895}[1570] 
+1 - revisado - Desmembrado funcoes para que possa ser compilado apenas funcoes de lancamento/Vendas e consulta de estoque em um executavel menor. (agilvenda.exe){1859}[1570]
+
+agilmaster 1.52.00.03 07/01/2019 rev.1531 - P
+
+1 - revisado - Lancamento/Pedidos/Consulta de cliente não estava retornando o codigo do cliente quando teclado ENTER.(cod_018){1808}
+
+agilmaster 1.52.00.02 27/12/2018 rev.1528 - P
+                                                                                  
+1 - revisado - Informes/Financeiro/Margem de ganancia/Ganancia produto. (cod_093){1823}
+
+agilmaster 1.52.00.01 27/12/2018 rev.1528 - P
+
+1 - incluido - Informes/Financeiro/Margem de ganancia/Productos. separado referencia da descricao.(cod_093){1817} 
+
+agilmaster 1.52.00.00 27/12/2018 rev.1527 - P
+
+1 - incluido - Consulta/Clientes. Dividido em Pesquisa Orange e Nx. Padrão Nx. para ativar orange.
+               marcar me configuracoes Default. [Clie. Modo de Busca Orange](cod_018,cod_010,xsql)
+               {1808}
+
+agilmaster 1.51.02.01 26/12/2018 rev.1526 - P
+
+1 - revisado - Revisado Error log. {1815,1814,1813,1812}
+
+agilmaster 1.51.02.00 26/12/2018 rev.1525 - P
+
+1 - revisado - incluido validacao cruzada referencia, subreferencia, subrefer01,subrefer02.
+               (cod_022,cod_005)
+
+agilmaster 1.51.00.07 17/12/2018 rev.1512 - P
+
+1 - revisado - nota de 40 colunas.....
+
+agilmaster 1.50.01.09 30/11/2018 rev.1487 - P
+
+2 - revisado - Fechamento diario SQL que apaga notas do pacote.(cod_038){1763}
+1 - revisado - error log. {1761} 
+
+agilmaster 1.50.01.08 20/11/2018 rev.1483 - P
+
+1 - revisado - Varios error log. no entando tudo indica que e algo com permissão do TMP. {1737} 
+2 - revisado - Quando consulta nota e tras notas do tablet incluido produtos->cobraIva.{1728}
+
+agilmaster 1.50.01.07 19/11/2018 rev.1482 - P
+
+1 - revisado - Consulta/Estoque. Incluido tecla para copiar tela para clipboard.(cod_022){1729]
+
+agilmaster 1.50.01.06 14/11/2018 rev.1481 - P
+
+1 - incluido - Consulta/Estoque. Incluido tecla para copiar tela para clipboard.(cod_022){1729] 
+
+agilmaster 1.50.01.05 14/11/2018 rev.1480 - P
+
+1 - revisado - Quando tras nota do tablet não estava separando o Iva.(cod_057){1728}
+ 
+agilmaster 1.50.01.02  11/10/2018 rev.1441 - P
+1 - incluido - Impressao de notas remissao e boleta de credito pegar modelo jpg
+               do banco de imagem.{1699,1674,1670,1668} 
+
+agilmaster 1.47.04.58  18/09/2018 rev.1415 - P
+1 - incluido - Incluido campo fetimbin01 na fil550
+
+
+agilmaster 1.46.04.58  14/09/2018 rev.1412 - P
+1 - incluido - Impressao de boleta fiscal GS/US
+             - Fecha do Dia ou Fecha da Boleta
+             - Reimp. não cambia sequencia.
+             - cancelacion nota com fecha da boleta.
+             - Ponto de Expedicao nro. timbrado.
+             - Notamenor com novo banco de imagem fil673 
+
+
+agilmaster 1.45.04.57  03/09/2018 rev.1407 - P
+--------------------------------------------------------------------------------
+1 - incluido - Consulta/Shift+F4 consulta de Deposito DI trazido da nave. {1592}
+
+agilmaster 1.44.04.55  31/08/2018 rev.1405 - P
+--------------------------------------------------------------------------------
+1 - incluido - Lancamento/Caixa/ quando [Altera Fecha Boleta Fiscal ] marcada 
+               pedir para alterar data de impressao de nota fiscal. que ficara 
+               fil080 datacompra.(cod_057){1657}
+               
+agilmaster 1.43.04.51  14/08/2018 rev.1379 - P
+--------------------------------------------------------------------------------
+1 - revisado - revisado error log impressão. passado direto anderson sem mantis.
+
+agilmaster 1.43.02.44  03/08/2018 rev.1371 - P
+--------------------------------------------------------------------------------
+1 - incluido - Lancamento/Pedidos Mobile/Incluido impressao de notas convertidas
+               (cod_1024){1541}
+
+agilmaster 1.43.02.43  03/08/2018 rev.1320 - P
+--------------------------------------------------------------------------------
+1 - alterado - Incluido tecla F2 para eliminar pedidos mobile.(cod_1024){1540}
+
+agilmaster 1.43.01.40  25/07/2018 rev.1180 - P
+--------------------------------------------------------------------------------
+3 - revisado - Impressao de Orçamento e pedidos. Campos Ruc, Endereco e cliente.
+               (cod_059){1552}  
+2 - revisado - Cadastro de cliente. Trazer ruc 88888801-5 quando for clientes ex
+               tranjeiro.(cod_008){1552} 
+1 - revisado - Descricao do produto, d. completa trazer descricao fiscal  quando
+               for produto novo.(cod_005){1552}
+
+
+agilmaster 1.42.00.37  23/07/2018 rev.1101 - P
+--------------------------------------------------------------------------------
+1 - revisado - Error Log . {1593}[1107]
+
+agilmaster 1.42.00.36  18/07/2018 rev.1101 - P
+--------------------------------------------------------------------------------
+3 - incluido - Consulta/Empaque/Lote/ Lote de Saida , através da nota de   venda
+               pode-se relacionar os itens da nota a um lote. (cod_1029){1516} 
+
+2 - incluido - Consulta/Empaque/Lote/ Lote de Entrada, através da nota de compra
+               pode-se cadastrar lote de produtos de entrada. (cod_1028){1516}
+               
+1 - incluido - Lancamento/Mobile/Pedidos incluido botao clientes para aplicar    
+               filtro sobre os cliente mascado.(cod_1024){1516}
+
+
+agilmaster 1.41.00.35  12/07/2018 rev.1098 - P
+--------------------------------------------------------------------------------
+1 - incluido - Lancamento/Mobile/Devolução. Onde ira converter uma devolução  do
+               mobile para uma devolucao/Ajuste do Agil.(cod_1024,cod_1027,xsql,
+               opcoes) 
+
+agilmaster 1.39.00.30  20/06/2018 rev.1038 - P
+--------------------------------------------------------------------------------
+1 - revisado - Cadastro de Clientes revisado tirar foto do  documento  frente  e
+               verso não estava gravando no banco. (cod_008){1565}   
+
+
+agilmaster 1.39.00.25  14/06/2018 rev.1015 - P
+--------------------------------------------------------------------------------
+1 - revisado - Cadastro de Clientes revisado o separa a empresa por vendedor  no
+               na consulta tinha atualização que deram erros voltado revisao 984.  
+
+agilmaster 1.39.00.25  14/06/2018 rev.1015 - P
+--------------------------------------------------------------------------------
+1 - revisado - Cadastro de Clientes revisado o separa a empresa por vendedor  no
+               cadastro de cliente ficou ERRO que aborta sistema. (cod_008){}  
+
+agilmaster 1.39.00.19  07/06/2018 rev.990 - P
+--------------------------------------------------------------------------------
+1 - revisado - Cadastro de Clientes fazer copia da CI. estava com executavel er-
+               rado do agilcamera.exe. {1548}
+
+agilmaster 1.39.00.18  10/05/2018 rev.984 - P
+--------------------------------------------------------------------------------
+1 - incluido - Consulta/Cliente e Registro/Cliente incluido filtro de separar
+               cliente por empresa/vendedor.(cod_018,cod_008,cod_010){1520}[984]
+
+agilmaster 1.39.00.10  10/05/2018 rev.957 - P
+--------------------------------------------------------------------------------
+1 - revisado - Lancamento/Pedidos Tablet. revisado Iva do Kit. (cod_1024) 
+
+
+agilmaster 1.39.00.09  27/04/2018 rev.956 - P
+--------------------------------------------------------------------------------
+1 - revisado - Lancamento/Pedidos Tablet. revisado Iva do Kit. (cod_1024) 
+
+agilmaster 1.39.00.02  27/04/2018 rev.943 - P
+--------------------------------------------------------------------------------
+1 - revisado - Consulta/Guia Shift+F3 estava trazendo agenda quando usado  tecla
+               de atalho(agil.prg){1465}
+
+agilmaster 1.38.00.00  20/04/2018 rev.928 - P
+--------------------------------------------------------------------------------
+1 - incluido - Informes/Exporta/ContaSys. Trazido versão de assunção.(cod_734,a-
+               gil,xsql){1419}[927]
+
+agilmaster 1.36.01.03  17/04/2018 rev.917 - P
+--------------------------------------------------------------------------------
+3 - revisado - Acentuação.. 
+2 - revisado - Lancamento/Compras Fiscais. Incluido validadores ponto de expedi-
+               ção, nota fiscal e timbrado para validar a nota e produtos grava-
+               do e exento. (cod_746,cod_756)
+1 - revisado - Consulta/Guia Shift+F3 estava trazendo agenda. (agi.prg)
+
+agilmaster 1.36.01.01  11/04/2018 rev.912 - P
+--------------------------------------------------------------------------------
+1 - incluido - Registro/Clientes incluido opcao [VARIAS CONDICIO. PAGO] - quando
+               marcado inclui condiçoes na fil161.(cod_773,cod_008,xhbs){1435}
+               [912]
+agilmaster 1.34.08.02  27/03/2018 rev.904 - P
+--------------------------------------------------------------------------------
+1 - revisado - Cadastros/Clientes Classifica��o de clientes incluido   valida��o
+               revisado - (cod_008,cod_724){1429}[904]
+
+
+agilmaster 1.33.07.03  15/03/2018 rev.888
+--------------------------------------------------------------------------------
+
+2 - revisado - Lancamento/Ajustes/Stocke incluido campos onde totaliza a  quanti
+               dade.(cod_049,cod_054)[888]
+1 - revisado - Cadastros/Clientes Classifica��o de clientes incluido   valida��o
+               (cod_008,cod_724){1429}[888]
+
+agilmaster 1.33.07.01  01/03/2018 rev.883
+--------------------------------------------------------------------------------
+1  - revisado - Lancamento/Rma/subistituido Transa��o do ADS. por do mysql.(cod_
+                057,cod_122,cod_281,cod_282,cod_288,cod_289,cod_409){1422}
+
+agilmaster 1.33.07.00 01/03/2018 rev.881
+--------------------------------------------------------------------------------
+4 - incluido - Cadastro de Classifica��od e cliente.(cod_723){1429}
+3 - revisado - Cadastro de Cliente. Sincronicar campo com agenda.(cod_008){1426}
+2 - incluido - Cadastro de Cliente. Tecla para duplicar cadastro.(cod_008){1428}
+1 - revisado - Informes/Clientes. Cliente deletados no relatorio.(cod_092){1427}
+
+agilmaster 1.31.05.24  01/03/2018 rev.874
+--------------------------------------------------------------------------------
+1 - incluido - Informes/Financeiro/Margem de Ganancia/Por Vendedor / Resumido
+               incluido op��o enviar para Xls.(cod_302){1409}[873]
+
+
+agilmaster 1.31.05.22  28/02/2018 rev.871
+-----------------------------------------------------------------------------
+1 - incluido - Informes/Financeiro/Margem de Ganancia/Por Boletas - Op��o  de
+               ordenar por Documento/Fecha.(cod_108){1368}[871]
+2 - incluido - Informes/Financeiro/Margem de Ganancia/Por Notas- Op��o de  in-
+               cluir Ganancia sobre Iva.(cod_236){1368}[871].
+
+
+agilmaster 1.31.05.19  27/02/2018 rev.862
+-----------------------------------------------------------------------------
+1 - incluido - Lancamento/Anula Boletas/Anulas Boletas fiscal de compra  vir-
+               tual -7. incluido revisado cancelamento pra que processo  seja
+               igual da .NX. (cod_069){1400}[862]
+
+
+agilmaster 1.31.05.16  21/02/2018 rev.857
+-----------------------------------------------------------------------------
+1 - incluido - Lancamento/Pedidos - incluido desconto por item. valor e  por-
+               centagem. (cod_057){1393}[857]
+
+agilmaster 1.31.05.14  14/02/2018 rev.850
+-----------------------------------------------------------------------------
+1 - incluido - Lancamento/Financeiro/Lancamento de caixa. quando processar o-
+               peracao 1. Gravar na fil080 campos totalnota e totallucro.
+               (cod_057){612}[850]
+
+agilmaster 1.31.05.13  07/02/2018 rev.849
+-----------------------------------------------------------------------------
+1 - revisado - Lancamento/Financeiro/Pedidos - Voltado a op�ao F3 para impor-
+               tar venda ou presupuesto. (cod_050){1394}[849]
+
+
+
+agilmaster 1.31.05.12  07/02/2018 rev.847
+-----------------------------------------------------------------------------
+1 - revisado - Lancamento/Financeiro/alterado estrutura da fil1002
+               loop. (xsql){1358}[847]
+
+
+
+agilmaster 1.31.05.10  29/01/2018 rev.834
+-----------------------------------------------------------------------------
+1 - revisado - Lancamento/Financeiro/Cajas quando receber operacao 58 fica em
+               loop. (cod_057){1358}[834]
+
+agilmaster 1.31.05.09  29/01/2018 rev.830
+-----------------------------------------------------------------------------
+1 - revisado - Informes/Financeiro/Valor de CAja/Valor Efectivo de Caja
+               revisado error na moeda.(cod_131){1377}[830]
+
+
+agilmaster 1.31.05.08  16/01/2018 rev.809
+-----------------------------------------------------------------------------
+1 - revisado - Consulta/Operacao -7. N�o estava trazendo dados da devolucao
+               da compra virtutal.(cod_075){1010}[809]
+
+agilmaster 1.31.05.03  10/01/2018
+-----------------------------------------------------------------------------
+2 - incluido - Lancamento/Caixa. quando for compra a prazo mostrar total da
+               nota na linha de descri��o da operacao. (cod_057){555}[795]
+
+1 - revisado - Lancamento/Compras Virtuales. Notas de compra Alinhado valores.
+              {1057}[793]
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.31.05.03  10/01/2018 rev.792
+-----------------------------------------------------------------------------
+1-revisado Movimento Analitico Fiscal {1284} [792]
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.29.03.04  21/12/2017 rev.781
+-----------------------------------------------------------------------------
+1-revisado transferencia entre caixa (sis057)
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.29.03.03  21/12/2017 rev.780
+-----------------------------------------------------------------------------
+1-revisado configuracoes ecommerce (sis010)
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.29.03.02  21/12/2017 rev.776
+-----------------------------------------------------------------------------
+1-revisado ecommerce
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.27.02.02  06/12/2017 rev.755
+-----------------------------------------------------------------------------
+1-revisado relatorios de caixa (sis308,sis270)
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.27.02.01  05/12/2017 rev.751
+-----------------------------------------------------------------------------
+1-revisado ecommerce (sis1025,sis355,xsql)
+2-revisado relatorios de caixas (sis308)
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.26.01.08  28/11/2017 rev.747
+-----------------------------------------------------------------------------
+1-revisado relatorio Margen por Vendedor/Cobros (sis096)
+2-revisado arredondamento conta de clientes e fornecedor (sis057)
+3-revisado salvar fotos (sis005)
+4-revisado vendas guia com cliente 0 (sis050)
+
+
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.26.01.03  27/11/2017 rev.745
+-----------------------------------------------------------------------------
+1-revisado dados clientes na fil150 (sis050)
+2-revisado F2 na consulta de clientes (sis018)
+3-incluido coluna recebido relatorio de vendas (sis323)
+4-incluido coluna recebido relatorio de vendas (sis302)
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.26.01.02  27/11/2017 rev.742
+-----------------------------------------------------------------------------
+1-revisado ticket (sis242)
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.26.01.01  27/11/2017 rev.741
+-----------------------------------------------------------------------------
+1-revisado salvar fotos no consulta de fotos (sis005)
+2-implementado ventas por boletas (sis066)
+3-revisado relatorio caixa, pra nao aceitar caixa que nao existe (sis131)
+4-revisado Resumo geral (sis270)
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.25.1.32  24/11/2017 rev.740
+-----------------------------------------------------------------------------
+1-revisado nota de vendas sair o guia (sis274)
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.25.1.31   24/11/2017 rev.738
+-----------------------------------------------------------------------------
+1-revisado relatorio vendas por fornecedor (sis713)
+2-revisado relatorio caixa por fornecedor (sis270)
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.25.1.30   23/11/2017 rev.736
+-----------------------------------------------------------------------------
+1-revisado transa��o or�amento (sis124)
+2-revisado transa��o nota de venda (sis050)
+3-revisado transa��o nota de compras fiscal (sis746)
+4-revisado transa��o nota de compra normal (sis047)
+5-revisado transa��o nota solicitacao de compra (sis084)
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.25.1.011   20/11/2017 rev.
+-----------------------------------------------------------------------------
+1-revisado telas
+2-arrumado altera��o de custo
+3-resado, bydubai, ecommerce, pedidos mobile
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.20.2.001   10/11/2017
+-----------------------------------------------------------------------------
+1-revisado consulta guia na venda (sis050)
+2-revisado cadguia (sis400)
+3-revisa comisguia na sis050, opcao por lucro
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.20.1.011   04/10/2017
+-----------------------------------------------------------------------------
+1-revisado alguns relatorios da Orange.
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.20.1.002   26/09/2017
+-----------------------------------------------------------------------------
+1-reindexa a tabela quando mudar estrutura (alter table)  (xsql,linha 7070)
+2-verifica se ja existe venda virtual na altera��o de sequencia fiscal
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.20.1.001   22/09/2017
+-----------------------------------------------------------------------------
+1-revisado mata usuario no encerramento (sis038)
+2-revisado grava ip tecnico rma (sis122)
+3-revisado liquidacion rma (sis409)
+4-revisado encerramento (sis038)
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.19.1.001   19/09/2017  Grava IP
+-----------------------------------------------------------------------------
+1-incluido em relacao "fil090" campo ip de quem fez a nota e ipautoriza quem fez autorizacao de pre�o
+2-grava log de usuario na fil411
+3-grava ip na venda (sis050)
+4-grava ip na compra (sis047)
+5-grava ip no or�amento (sis124)
+6-grava ip dev. fornecedor (sis123)
+7-grava ip dev. cliente (sis087)
+8-grava ip outras entradas (sis049)
+9-grava ip outras saida (sis054)
+10-grava ip transferencia (sis055)
+11-grava ip solicitacao de compra (sis084)
+12-grava ip compra fiscal (sis746)
+13-grava ip compra fiscal virtual (sis750)
+14-grava ip venda virtual (sis752)
+15-grava ip dev. venda virtual (sis760)
+16-grava ip dev fornecedor Virtual (sis764)
+17-grava ip credito Fiscal Virtual (sis890)
+18-grava ip no caixa (sis057)
+19-muda estrutura de caixas quando da Xdados (xsql)
+20-grava ip entrada de consertos (sis256)
+21-grava ip saidas consertos (sis257)
+22-grava ip Tecnico RMA (sis122)
+23-grava ip Nota Rma Fornecedor (sis281)
+24-grava ip Nota Retorno RMA Forencedor (sis282)
+25-grava ip Entrada RMA (sis288)
+26-grava ip Saida RMA (sis289)
+27-grava ip Liquidacion RMA (sis409)
+29-grava ip de quem autorizou o pre�o (sis050)
+30-Backup automatico no comando Upgrade quando ele fizer Xdados
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.18.1.006   19/09/2017
+-----------------------------------------------------------------------------
+1-revisado encerramento
+2-revisado tela branca quando minimizado
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.18.1.005   18/09/2017
+-----------------------------------------------------------------------------
+1-corre��o problema autoriza��o variavel n�o existe "PorcDesc" resolvido
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.18.1.004   12/09/2017
+-----------------------------------------------------------------------------
+1-corre��o relatorio de estoque por fornecedor resumido e detalhado
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.18.1.002   12/09/2017
+-----------------------------------------------------------------------------
+1-relatorio de estoque por fornecedor resumido e detalhado
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.17.1.010   06/09/2017
+-----------------------------------------------------------------------------
+1-revisado opcao upgrade do sistema
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.17.1.007   05/09/2017
+-----------------------------------------------------------------------------
+1-deixa fazer devolucao fiscal virtual sem nota
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.17.1.005   05/09/2017
+-----------------------------------------------------------------------------
+1-deixar alterar o saldo inicial
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.17.1.004   05/09/2017
+-----------------------------------------------------------------------------
+1- adicionado Credito Virtual com op��o de fatura em Dolar e Guarani
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.16.6.014   31/08/2017
+-----------------------------------------------------------------------------
+1- revisado sincroniza intens nota fiscal na venda (sis050)
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.16.6.013   31/08/2017
+-----------------------------------------------------------------------------
+1- atualiza saldo fiscal quando imprime nota de devolucao fiscal (sis345)
+2- revisado modifica nota fiscal no caixa (sis641)
+3- revisado Compra quando procura o produto para colocar na nota (sis047)
+4- revisado compra fiscal quando procura o produto para colocar na nota  (sis746)
+5- revisado vendas quando ativa op��o Cada.Clie. Avulso (fil150)   (sis050)
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.16.6.012   30/08/2017
+-----------------------------------------------------------------------------
+1- gerador de informes agora aceite Create temporary table e Drop Temporary
+   Table.
+2- revisado analitico de produto fiscal
+
+-----------------------------------------------------------------------------
+agilmaster 1.16.6.006   25/08/2017
+-----------------------------------------------------------------------------
+1- revisado altera dados nota fiscal no caixa
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.16.6.004   22/08/2017
+-----------------------------------------------------------------------------
+1- revisado autoemissor pdf
+2- revisado cancelamento de compra no caixa com transacao
+3- revisado cancelamento devolucao venda no caixa com transacao
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.16.6.002   21/08/2017
+-----------------------------------------------------------------------------
+1- revisado cancelamento de devolucao no caixa  com transacao
+2- revisado cancelamento de venda no caixa  com transacao
+
+-----------------------------------------------------------------------------
+agilmaster 1.16.6.001   21/08/2017
+-----------------------------------------------------------------------------
+1- novos campos na fil780 que faltava
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.15.6.22   20/08/2017
+-----------------------------------------------------------------------------
+1- arrumado venda para produtos tipo servi�o
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.15.6.20   20/08/2017
+-----------------------------------------------------------------------------
+1- hora do servidor nos lan�amentos
+2- auto emissor ampliado tamanho da nota
+3- F9 na venda agora calcula 4 moedas
+4- gerador de informes com suporte a varios filtros
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.15.5.012   20/08/2017
+-----------------------------------------------------------------------------
+1- voltei transa��o na transferencia
+2- voltei transa��o no caixa
+3- foi tirado K_F3 para importar nota. (tem que ser refeito essa fun��o)
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.15.5.006   01/08/2017
+-----------------------------------------------------------------------------
+1- tirei transa��o caixa e transferencia
+
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.15.5.001   31/07/2017
+-----------------------------------------------------------------------------
+1- resolvido impress�o pdf autoemissor.
+2- resolvido erro cancelamento operacao 6
+3- revisado suporte bydubai
+
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.13.3.016   28/07/2017
+-----------------------------------------------------------------------------
+1-desconecta usuario e mata processo no mysql quando usado UPGRADE
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.13.3.015   27/07/2017
+-----------------------------------------------------------------------------
+1- revisado acesso consulta clientes
+2- revisado consulta e impress�o de devolucao de vendas virtual
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.13.3.010   27/07/2017
+-----------------------------------------------------------------------------
+1- revisado autoimpressor para imprimir na laser
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.13.3.002   24/07/2017
+-----------------------------------------------------------------------------
+1- coloca data na devolucao de vendas
+2- consulta cliente revisado
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.12.2.001   24/07/2017
+-----------------------------------------------------------------------------
+1- implementado no database suporte ao bydubai
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.10.2.008   19/07/2017
+-----------------------------------------------------------------------------
+1- revisado autorizacao remota
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.10.2.007   18/07/2017
+-----------------------------------------------------------------------------
+1- revisado relatorios vendas por fornecedor (ps3 II)
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.10.2.003   17/07/2017
+-----------------------------------------------------------------------------
+1- estoque e vendas por fornecedor (ps3 II)
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.031   12/07/2017
+-----------------------------------------------------------------------------
+1- Op��o de pedir senha em cada op��o do sistema.
+2- revisado op��o troca senha
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.029   04/07/2017
+-----------------------------------------------------------------------------
+1- Revisado emiss�o de boleta fiscal, pegar cambio do pedido quando pedir
+   a moeda de impress�o.
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.025   04/07/2017
+-----------------------------------------------------------------------------
+1- Revisado cancelamento Venta Virtual (gravar usuairo que cancelou)
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.024   03/07/2017
+-----------------------------------------------------------------------------
+1- Cancelamento de Venta Virtual.
+2- informe producto por cliente xls.
+3- boleta fiscal venda virtual.
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.022   26/06/2017
+-----------------------------------------------------------------------------
+1- revisado transa��o , vendas virtual, compras virtural, dev vendas virtual
+   dev compras virtual.
+
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.021   26/06/2017
+-----------------------------------------------------------------------------
+1- revisado desconto remoto por lote
+2- cambio facturacion na venda virtual
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.018    26/06/2017
+-----------------------------------------------------------------------------
+1- revisado desconto remoto
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.014    26/06/2017
+-----------------------------------------------------------------------------
+1- revisado cancelamento de boleta pendente , desbloqueio agora funciona
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.013    26/06/2017
+-----------------------------------------------------------------------------
+1- revisado pedido de autoriaza��o gerente (desconto remoto)
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.009    21/06/2017
+-----------------------------------------------------------------------------
+1- revisado transacao , tranferencia entre produtos
+2- resolvido erro arquivo temporario d050
+3- revisado transacao Procesa Transferencia.
+4- revisado apagar todos d050 no encerramento
+
+
+
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.007    21/06/2017
+-----------------------------------------------------------------------------
+1- resolvido problema de tela compra
+2- resolvido tabela temporaria d050
+3- encerramento apaga todas tabelas temporarias d050
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.006    21/06/2017
+-----------------------------------------------------------------------------
+1- revisado transa��o na compra e compra fiscal.
+2- revisado transa��o tranfer�ncia de depositos.
+3- Consulta Clientes consulta por CI e RUC
+4- Compras, F3 puxar solicita��o resolvido.
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.005    19/06/2017
+-----------------------------------------------------------------------------
+1- revisado F3 na compra. cambio de fatura��o.
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.9.2.004    19/06/2017
+-----------------------------------------------------------------------------
+1- revisado F3 na compra. importa��o de compra e solicita��o de compra.
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.036    09/06/2017
+-----------------------------------------------------------------------------
+1 - resolvido bug de tela de aguarde na venda
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.035    07/06/2017
+-----------------------------------------------------------------------------
+1 - resolvido diferenca impressao nota fiscal guarani.
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.025    07/06/2017
+-----------------------------------------------------------------------------
+1 - Incluido - Informes/Fiscal/Venta decreto 6649.
+2 - resolvido bug Liquidacion RMA.
+3 - conversor de guarani x dolar em vendas virtual (TAB no preco)
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.024    06/06/2017
+-----------------------------------------------------------------------------
+1 - resolvido problema impress�o venda virtual , no consulta boleta.
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.023    06/06/2017
+-----------------------------------------------------------------------------
+1 - Bug em "RMA Tecnico" n�o gravava as informacoes
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.022    06/06/2017
+-----------------------------------------------------------------------------
+1 - Venda Virtual pega pre�o A com Iva quando n�o tem custo de entrada.
+
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.021    05/06/2017
+-----------------------------------------------------------------------------
+1 - Bug em "Tecnico Reparacion" resolvido
+2 - Bug Venda Virtual pergunta decreto 6649 resolvido
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.012    05/06/2017
+-----------------------------------------------------------------------------
+1 - Relatorio RMA pendendente resolvido
+2 - Bug em "Tecnico Reparacion" resolvido
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.011    05/06/2017
+-----------------------------------------------------------------------------
+1 - Revisao TRANSACTION no caixa
+2 - Consulta Cliente e Fornecedor, procura proximo com nome igual
+3 - Informac�o teclas de atalho rodap� do sistema
+4 - F5 cadastro de produtos , duplica produtos
+5 - Venda Virtual pergunta decreto 6649 somente para cliente que entra nesse regime
+6 - Opcao default "NO",para imprimir venda virtual.
+7 - resolvido erro impressao de devolucao de venda.
+
+
+
+-----------------------------------------------------------------------------
+agilmaster 1.8.2.010    02/06/2017
+-----------------------------------------------------------------------------
+
+1 - Menu rapido usando tecla F1
+2 - bug impressao nota de venda resolvido (vendedor e usuario saia com mesmo nome)
+3 - Tab Cadastro de Cliente no consulta de clientes
+4 - Tab Cadastro de Fornecedor no consulta de fornecedores
+5 - SPACE consulta conta do cliente e ENTER consulta a boleta e SPACE consulta observa��es do cliente.
+6 - SPACE consulta conta do Fornecedor e ENTER consulta a boleta e SPACE consulta observa��es do Fornecedor.
+7 - Destaca produto cor verde na consulta de estoque
+8 - varios bugs resolvidos at� essa data com base na lista de erros da HB games e Orange.
+9 - Copia de dados para HBF
+
+* Essa vers�o vai alterar a estrutura do banco de dados *

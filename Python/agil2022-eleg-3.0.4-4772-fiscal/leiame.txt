@@ -1,0 +1,2892 @@
+﻿Siga o modelo com as alterações com as seguintes iniciais a baixo
+
+-incluido
+-alterado
+
+x_versao    := "1.16.00.00"
+x_revisao   := "4772"
+x_dtrevisao := "22/06/2022"
+
+versao 2022 - v3.0.4 Rev. 4772 22/06/2022
+[elegancia    ] - 1 - [A] incluido - {3534} -  Crear COD_CIDADE na fil780, (xsql)
+XDADOS <fil780>
+
+versao 2022 - v3.0.4 Rev. 4771 21/06/2022
+[elegancia    ] - 1 - [A] incluido - {3470} -  agregar opcion en venta virtual (cod_221, cod_752, xsql)
+XDADOS <fil020>
+
+versao 2022 - v3.0.4 Rev. 4739 20/06/2022
+[elegancia    ] - 1 - [A] incluido - {3516} -  Crear una columna llamada OBS en el FIL1003, para que pueda grabar las observaciones hechas en el APP (cod_057,xsql)
+XDADOS <fil1003>
+
+versao 2022 - v3.0.4 Rev. 4723 17/06/2022
+[elegancia    ] - 1 - [A] incluido - {3463} - Adicionar opción en compras (cod_746)
+
+versao 2022 - v3.0.4 Rev. 4720 16/06/2022
+[Versatilis    ] - 1 - [A] incluido - {3494} - :Error LOG : Note de remisión (cod_390,cod_619, xsql)
+XDADOS  <fil873>
+
+versao 2022 - v3.0.4 Rev. 4702 14/06/2022
+
+[elegancia    ] - 1 - [A] incluido - {3472} - Sincronizar Rg90 da Siga Net. (cod_791,cod_792,xhbs,cod_008,cod_050)
+
+versao 2022 - v3.0.4 Rev. 4700 13/06/2022
+[elegancia    ] - 1 - [A] incluido - {3492} >> INFORMES >> STOCK >> MOVTO PRODUCTOS,  Corregir informe movimiento de productos.(cod_703)
+
+versao 2022 - v3.0.4 Rev. 4693 13/06/2022
+[elegancia    ] - 1 - [A] incluido - {3498} criar um campo na fil020 NOTI_DASH char(1). (XSQL)
+XDADOS
+
+versao 2022 - v3.0.4 Rev. 4693 10/06/2022
+[elegancia    ] - 1 - [A] incluido - {3482} F3 en compras, (cod_746)
+
+versao 2022 - v3.0.4 Rev. 4693 10/06/2022
+[elegancia    ] - 1 - [A] incluido - {3448} Agregar una nueva opción en la Empresa, con el nombre "PRESUPUESTO ELEGANCIA".( cod_010, cod_075, cod_124 xsql)
+XDADOS
+
+versao 2022 - v3.0.4 Rev. 4692 10/06/2022
+
+[ZOMO         ] - 1 - [P] - alterado - {3496} - Registro/Produtos - Colocar Acesso Afuera de Regimem de Turista 'S' (cod_010,cod_005)
+[ZOMO         ] - 1 - [P] - alterado - {3495} - NotaFiscal 40 colunas Incluido opcao de imprimir Dolar/Guarani. (cod_242,cod_057)
+
+versao 2022 - v3.0.4 Rev. 4690 08/06/2022
+[elegancia    ] - 1 - [A] incluido - {3447} Informes/Stock/Lista de Precios, Agregar filtro TABLA DE PRECIOS.(cod_081, cod_214, xsql)
+XDADOS
+
+versao 2022 - v3.0.4 Rev. 4685 04/06/2022
+[elegancia    ] - 1 - [A] revisado - {3426} alterar Select dentro do sistema, INVENTARIO FISCAL SEMESTRAL (cod_763)
+
+versao 2022 - v3.0.4 Rev. 4684 04/06/2022
+[elegancia    ] - 1 - [A] revisado - {3426} alterar Select dentro do sistema, INVENTARIO FISCAL SEMESTRAL (cod_774, cod_763)
+
+versao 2022 - v3.0.4 Rev. 4682 03/06/2022
+[elegancia    ] - 1 - [A] revisado - {3426} alterar Select dentro do sistema (cod_774)
+
+versao 2022 - v3.0.4 Rev. 4676 31/05/2022
+[elegancia    ] - 1 - [A] revisado - {3426} alterar Select dentro do sistema (cod_774)
+
+versao 2022 - v3.0.4 Rev. 4667 30/05/2022
+[Elegancia    ] - 1 - [A] incluido - {3467} Criar  campo "fistotacus" na fil232, (cod_038, xsql)
+XDADOS
+
+versao 2022 - v3.0.4 Rev. 4666 30/05/2022
+[Elegancia    ] - 1 - [A] incluido - {3466} Infomes/Stock/Movimento Diario/Modificaciones[Descripcion,Cliente,Rel.Modificaciones,Grupos], adicionado Configuracao de acesso (cod_214,cod_225,XSQL)
+XDADOS
+
+versao 2022 - v3.0.4 Rev. 4665 27/05/2022
+[Nautic Par   ] - 1 - [A] incluido - {3454} Consultas/Registros/usuarios/Lanzamientos/Anular Boletas Fiscales (cod_212)
+
+versao 2022 - v3.0.4 Rev. 4664 27/05/2022
+[elegancia    ] - 1 - [A] revisado - {3426} alterar Select dentro do sistema (cod_763,cod_774)
+
+versao 2022 - v3.0.4 Rev. 4612 16/05/2022
+[elegancia    ] - 1 - [A] revisado - {3426} alterar Select dentro do sistema (cod_341,cod_022)
+
+versao 2022 - v3.0.4 Rev. 4603 12/05/2022
+[elegancia    ] - 1 - [A] revisado - {3426} alterar Select dentro do sistema (cod_022,cod_036,cod_053,cod_57,cod_323)
+
+versao 2022 - v3.0.4 Rev. 4603 11/05/2022
+
+[elegancia    ] - 1 - [P] - incluido - {3446} - Alterar Prevision de llegada en Solicitud de compras(cod_213,cod_075)
+[elegancia    ] - 1 - [P] - incluido - {3437} - Corregir operación de debito de cliente.(cod_057)
+[elegancia    ] - 1 - [P] - incluido - {3445} - Adicionar Costo Cif  en Solicitud de Compras. (cod_768)
+
+versao 2022 - v3.0.4 Rev. 4587 09/05/2022
+
+[elegancia    ] - 1 - [P] - incluido - {3429} - Lancamento/Solicitud de compra gravar na fil080 status 1->Local 2->Importacion. (cod_019,cod_213,cod_252,cod_768,cod_804,xhbs,cod_010) 
+
+versao 2022 - v3.0.4 Rev. 4584 06/05/2022
+
+[elegancia    ] - 1 - [P] - incluido - {3432} - Cadastro/Clientes/Metas Clientes. (cod_803,agilshop,dats,xbhs)
+
+versao 2022 - v3.0.4 Rev. 4569 29/04/2022
+
+[elegancia    ] - 1 - [A] revisado - {3425} Infomes/Fiscales/Ventas/ventas Fiscales. Melhorar consulta sql  do relacionas (cod_262)
+
+versao 2022 - v3.0.4 Rev. 4546 26/04/2022
+[elegancia    ] - 1 - [A] revisado - {3425} ERROR log (cod_746)
+
+versao 2022 - v3.0.4 Rev. 4542 25/04/2022
+[General      ] - 1 - [A] Eliminar os "SELECT *"  Adicionar so os comapos que serao utilizados (cod_050,cod_121, cod_138, cod_253,cod_260,cod_262,dats)
+
+versao 2022 - v3.0.4 Rev. 4539 21/04/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3378} - Informes/Exportar/Contabil ContaSys. Novas Correçoes  (cod_743)
+
+
+versao 2022 - v3.0.4 Rev. 4535 20/04/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3378} - Informes/Exportar/Contabil ContaSys. Novas Correçoes  (cod_743)
+
+versao 2022 - v3.0.4 Rev. 4528 19/04/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3378} - Informes/Exportar/Contabil ContaSys. (cod_743)
+
+versao 2022 - v3.0.4 Rev. 4521 16/04/2022
+
+[ELEGANCIA    ] - 1 - [J] - revisado - {3415} - Informes/Finaceiro/margem de ganancia/Ganancia produto.SQL Error (cod_093)
+
+versao 2022 - v3.0.4 Rev. 4518 16/04/2022
+
+[ELEGANCIA    ] - 1 - [J] - revisado - {3415} - Limpar tabelas caixqas no cierre diario..(cod_038)
+
+versao 2022 - v3.0.4 Rev. 4506 14/04/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3409} -  Infomes/Clientes/produtos por cliente. usado SQLs nas consultas ao inves de SQLRDD.(cod_126)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3321} -  Agregar opcion para presupuesto. (cod_124)
+[ELEGANCIA    ] - 2 - [P] - revisado - {3410,3411,3412} -  Error Logs. (cod_075,cdod_098)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3413} -  Otimizar F5 no caixa. (cod_057)
+
+versao 2022 - v3.0.4 Rev. 4502 07/04/2022
+
+[ELEGANCIA    ] - 1 - [P] - incluido - {} -  Alterações para tentar resolver os error logs. envolvendo abertura de tabelas principais do sistema.
+
+versao 2022 - v3.0.4 Rev. 4498 07/04/2022
+
+[ELEGANCIA    ] - 1 - [P] - incluido - {3382} - Lancamento/Pedidos. quando pedir autorização de preço. incluidos em outras rotinas que tem pedegerente.
+[LAS GEMELAS  ] - 3 - [P] - revisado - {3281} - Lancamento Compras, impressão nota. Totalização estava processando desconto 2x. (cod_276)
+[ELEGANCIA    ] - 2 - [P] - revisado - {3371} - Informes/Stocke/Mov.Diaro/Devolucao/Notas. Agregado Detalle produto. (cod_239)
+
+
+versao 2022 - v3.0.4 Rev. 4491 05/04/2022
+
+[ELEGANCIA    ] - 1 - [P] - incluido - {3382} - Lancamento/Pedidos. quando pedir autorização de preço. F7 também desconto por lote..(cod_050){3382}
+
+versao 2022 - v3.0.4 Rev. 4482 01/04/2022
+
+[ELEGANCIA    ] - 4 - [P] - revisado - {3389,3390,3392,3391,3387,3384} - Error Logs..
+[LAS GEMELAS  ] - 3 - [P] - revisado - {3281} - Lancamento Compras, impressão nota. Totalização estava processando desconto 2x. (cod_276)
+[ELEGANCIA    ] - 2 - [P] - incluido - {3386} - Registro/Recursos Humanos, Comission markup agora por empresa. (cod_787,cod785)
+[ELEGANCIA    ] - 1 - [P] - incluido - {3382} - Lancamento/Pedidos. quando pedir autorização de preço. mostrar deposito na autorização.(cod_050,cod_228){3382}
+
+versao 2022 - v3.0.4 Rev. 4465 26/03/2022
+
+[ALASKA       ] - 2 - [P] - revisado - {3319} - Sistema. Ao logar mostrar produdos com saldo zerado.(cod_647){3319}
+
+versao 2022 - v3.0.4 Rev. 4447 22/03/2022
+
+[ELEGANCIA    ] - 1 - [P] - incluido - {3378} - Informes/Exportar/Contabil ContaSys. (cod_734)
+[ALASKA       ] - 2 - [P] - incluido - {3321} - Lancamento/Presupuesto/Configuração de empresa para poder digirar produto com codigo zero.(cod_010,cod_124,xsql)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3379} - Utilidades/Cierre diario, Zerar saldo fiscal na fil010, Venda Virtual F3 importar nota. não estava bloqueando qtde fiscal.(cod_752,cod_038)
+
+versao 2022 - v3.0.4 Rev. 4439 19/03/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3377} - Informes/Financeiro/Valor Caja/Valor Total de Cajas.. (cod_308)
+
+versao 2022 - v3.0.4 Rev. 4438 18/03/2022
+
+[ELEGANCIA    ] - 2 - [P] - revisado - {3308} - Lancamento/Financeiro/Caixa. quando impreme recibo recebimento sem saldo trava dispositivo(cod_031)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3370} - Informes/Stocke/tempo en estoque. (cod_106)
+
+versao 2022 - v3.0.4 Rev. 4436 16/03/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3123}     - Registro/Recusos Humanos/Cartão Ponto. F8 para jogar salario na folha.. (cod_793,cod_010)
+
+versao 2022 - v3.0.4 Rev. 4411 12/03/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3374} - Registro/Recusos Humanos/Comission MarkUp/Detalhado totalizar as colunas de valores. (cod_787)
+
+versao 2022 - v3.0.4 Rev. 4395 09/03/2022
+
+[LAS GEMELAS  ] - 1 - [P] - revisado - {3281} - Lancamento Compras, impressão nota. Totalização estava processando desconto 2x. (cod_276)
+
+versao 2022 - v3.0.4 Rev. 4391 08/03/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3373} - Revisado Error Log. (cod_252)
+[ELEGANCIA    ] - 2 - [P] - revisado - {3371} - Informes/Stocke/Mov.Diaro/Devolucao/Notas. Agregado Detalle produto. (cod_239)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3370} - Informes/Tempo en Stock. quando filtrar por <ultima compra> mostrar dados adicionais.(cod_106)
+
+versao 2022 - v3.0.4 Rev. 4387 04/03/2022
+
+[ELEGANCIA    ] - 2 - [P] - revisado - {3363} - Lancamento/Ventas Virtual agregar opcao na venda virtual dados clientes  para turista e paraguayo quando validar cliente. (cod_752)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3367,3368} - Error Logs.(cod_057,cod_380)
+
+versao 2022 - v3.0.4 Rev. 4380 01/03/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3361,3360} - Error Logs.(dats)
+
+versao 2022 - v3.0.4 Rev. 4379 01/03/2022
+
+[LAS GEMELAS  ] - 1 - [P] - revisado - {3281} - Lancamento Compras, desconto por item da versão de ASU, corrigido as totalizaçoes,impressão. (cod_746,cod_276,cod_010)
+
+versao 2022 - v3.0.4 Rev. 4374 28/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3331} - revisado - Lancamento/Ventas. Validar fotocliente quando digitar cliente no rodape.(cod_050)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3327} - revisado - Cadastro/Recursos Humanos/Cartão ponto. (cod_793)
+
+versao 2022 - v3.0.4 Rev. 4372 26/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3331} - Revisado - Faltou incluir campo empresa na tabela  fil399. (cod_785,xsql)
+
+versao 2022 - v3.0.4 Rev. 4371 26/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3331,3348,3335} - Revisado Error Logs. ( cod_050,cod_057,cod_746,cod_785)
+
+versao 2022 - v3.0.4 Rev. 4360 21/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3329,3327,3317} - Revisado error logs, Rh. (cod_797,cod_793,cod_102,cod_802)
+
+versao 2022 - v3.0.4 Rev. 4350 18/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - incluido - {3318} - Lancamento/Compras Fiscales totalizando quantidade e totalfob errado quando apaga item com status fiscal diferent. (cod_746)
+
+versao 2022 - v3.0.4 Rev. 4347 17/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - incluido - {3308} - Lancamento/Financeiro/Recibos, Copia de recibo de cliente. As Vezes perde a porta de impressão. (cod_030)
+[ELEGANCIA    ] - 1 - [P] - incluido - {3310} - Consulta/Pacote, F9 filtro para alterar entre data da nota e data de entrega. (cod_790)
+[ELEGANCIA    ] - 1 - [P] - incluido - {3311} - Consulta/Pacote,P,G,X . Alt_S, para marcar nota Separada. (cod_155,cod_154,cod_227)
+[ELEGANCIA    ] - 1 - [P] - incluido - {3312} - Lancamento/Vendas  Foto documento co cliente quando digitado codigo do cliente no rodape. (cod_050)
+
+versao 2022 - v3.0.4 Rev. 4342 16/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - incluido - {3281} - Lancamento Compras, desconto por item da versão de ASU. (cod_746,cod_057,cod_010)
+
+versao 2022 - v3.0.4 Rev. 4333 10/02/2022
+[ELEGANCIA    ] - 1 - [A] - revisado - {3302} - > Registros > Recursos Humanos > Funcionarios (ENTER EM CIMA PARA ALTERAR).(cod_246)
+[ELEGANCIA    ] - 1 - [A] - revisado - {3303} - > Consultas > Empleados   (SHIFT-F9) TAB para alterar o funcionario.(cod_246)
+
+versao 2022 - v3.0.4 Rev. 4329 08/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {} - Cartão relógio digital. não estava descontando as faltas do valor a receber.(cod_793)
+
+versao 2022 - v3.0.4 Rev. 4313 07/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {} - Cartão relógio digital. não estava descontando as faltas do valor a receber.(cod_793)
+
+versao 2022 - v3.0.4 Rev. 4309 07/02/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3123} - Revisado Errors Logs. 
+
+versao 2022 - v3.0.4 Rev. 4224 21/01/2022
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3271,3267} - Revisado Errors Logs. 
+
+versao 2022 - v3.0.4 Rev. 4174 07/01/2022
+
+[ELEGANCIA    ] - 1 - [A] - revisado - {3248} -  Shift+F6 quando tem deposito tipo Indisponivel. esta com error no SQL (cod_022)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3249} - Informes/Stocke/Movto Proctos. falta acesso ac_rel_918 (cod_214)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3231} - Nota fiscal com opcao de imprimir dolar guarani. imprime so em dolar. (cod_525)
+
+versao 2021 - v3.0.4 Rev. 4161 03/01/2022
+Obs: XDADOS 
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3123} - Cadastro/Recursos humanos revisado... (cod_793,dats,xhbs)
+
+versao 2021 - v3.0.4 Rev. 4130 18/12/2021
+OBS: XDADOS / TINDEXA 
+
+[ELEGANCIA    ] - 3 - [P] - revisado - {    } - Quando fazer TINDEXA apagar os indices do  sr_managementindex.
+[ELEGANCIA    ] - 2 - [P] - revisado - {    } - Opcoes/Default incluido temporizador para ler as mensagem e sair do sistem(background)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3123} - Cadastro/Recursos humanos revisado... (cod_793,dats,xhbs)
+
+versao 2021 - v3.0.4 Rev. 4128 15/12/2021
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3123} - Cadastro/Recursos humanos revisado... (cod_793)
+
+versao 2021 - v3.0.4 Rev. 4119 09/12/2021
+
+[ELEGANCIA     ] - 1 - [P] - revisado - {3210,3123} -  Revisado Error Recursos humanos.(cod_793,cod_245)
+
+versao 2021 - v3.0.4 Rev. 4100 29/11/2021
+[RMMM          ] - 1 - [A] - revisado - {3206} - INFORMES/STOCK/POSICION DEL STOCK/LISTA VARIOS DEPOSITOS, (cod_266)
+
+XDADOS - 
+[ELEGANCIA    ] - 1 - [P] - revisado - {3123} - Cadastro/Recursos humanos revisado... (xsql,cod_793,cod_050,cod_010,cod_794,cod_795,cod_796,cod_798,cod_801)
+
+versao 2021 - v3.0.4 Rev. 4079 10/11/2021
+
+[ELEGANCIA    ] - 1 - [P] - revisado - {3147} -  Consulta/Registro/Empaque. incluido filtro Deposito e campo vendedor.  (cod_790)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3185} -  Consulta/Clientes o Shift F1 incluido ALT_F8 para tirar foto.  (cod_018)
+[ELEGANCIA    ] - 1 - [P] - revisado - {3147} -  Lancamentos/Outras Saidas/Error Log.  (cod_054)
+
+versao 2021 - v3.0.4 Rev. 4075 09/11/2021
+
+[GERAL      ] - 1 - [P] - revisado - {3123} - atualizações e impressão de cartão ponto. 
+
+
+versao 2021 - v3.0.4 Rev. 4042 30/10/2021
+
+[GERAL      ] - 1 - [P] - revisado - {3145,3147,3175} - Apenas Atualizar a versão.. (cod_255,cod_273,correio,cod_731) 
+
+versao 2021 - v3.0.4 Rev. 4030 28/10/2021
+
+XDADOS 
+[ELEGANCIA  ] - 1 - [P] - revisado - {3123} - Cadastro/Recursos humanos, Rotinas de Recursos humanos para controlar horario revisado.(cod_793)
+
+
+versao 2021 - v3.0.4 Rev. 3982 15/10/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3123} - Cadastro/Recursos humanos, Rotinas de Recursos humanos para controlar horario.(cod_793,cod_791,cod_798)
+
+versao 2021 - v3.0.4 Rev. 3981 14/10/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3131} - Informes/Stock/Valor Stoque sub Grupo. (cod_091)
+
+versao 2021 - v3.0.4 Rev. 3980 13/10/2021
+
+[DUBAI      ] - 2 - [P] - revisado - {3133} - Lanzamientos/Compras. Impressao 40 coluna.Imprimir tbém nas consulta boleta e proveedor(cod_075)
+
+versao 2021 - v3.0.4 Rev. 3979 12/10/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3156} - Lancamento/Devoluciones/Venta. validar se a empresa do usuario tem valor positivo. (cod_087)
+
+versao 2021 - v3.0.4 Rev. 3975 04/10/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3131} - Informes/Stock/Valor Stoque sub Grupo. (cod_091)
+
+versao 2021 - v3.0.4 Rev. 3968 30/09/2021
+
+[POINT      ] - 1 - [R] - revisado - {3129} - Lanzamiento/Financeiro/Lanzamientos Caja. Verificado e corrigido para funcionar OPCION (GUARANI O DOLAR) (cod_057)
+[DUBAI      ] - 2 - [P] - revisado - {3133} - Lanzamientos/Compras. Impressao 40 coluna. (cod_047,cod_221,cod_533,cod_726,cod_746,cod_799,xsql)
+[DUBAI      ] - 3 - [P] - revisado - {3144} - Informes/Cliente/cliente por cobrar. Verificado e corrigido erro gerado. (cod_040)
+
+versao 2021 - v3.0.4 Rev. 3929 21/09/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3130} - Informes/Fiscales/Resolucao 1028 esta muito lento.(cod_091,cod_138,cod_341,cod_121)
+[ELEGANCIA  ] - 1 - [P] - revisado - {3132} - Registros/Clientes. cond_pag estava sendo sobre posto. (cod_008)
+[ELEGANCIA  ] - 1 - [P] - revisado - {3131} - Informes/Stock/Valor Stoque sub Grupo. 
+
+
+versao 2021 - v3.0.4 Rev. 3905 17/09/2021
+
+[ELEGANCIA  ] - 2 - [P] - revisado - {3119} - Lancamento/Caixa/F5/F8 imprimir boleta fiscal. Quanto opcao (sistema timprado (*)) não gravava nota fiscal nos item do Kit. (cod_525)
+[ELEGANCIA  ] - 1 - [P] - revisado - {3098} - Converter Hbf to SQL.. (agilshop)
+
+versao 2021 - v3.0.4 Rev. 3866 08/09/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3098} - Converter Hbf to SQL.. (agilshop)
+
+versao 2021 - v3.0.4 Rev. 3834 07/09/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3098} - Converter Hbf to SQL.. (agilshop)
+
+versao 2021 - v3.0.4 Rev. 3821 06/09/2021
+
+[ELEGANCIA  ] - 1 - [P] - alterado - {3116} - Consulta/Empaques/F9 incluido coluna deposito e revisado para ejetar apos finalizar impressão (cod_790)
+
+versao 2021 - v3.0.4 Rev. 3803 04/09/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3098} - Converter Hbf to SQL.. (agilshop)
+
+versao 2021 - v3.0.4 Rev. 3794 02/09/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {3098} - Converter Hbf to SQL.. (agilshop)
+
+versao 2021 - v3.0.4 Rev. 3772 31/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {3103} - Lancamento/Financeiro/Movimento Caja/Lanzamiento Caja. operacao de venda 1. incluido opcao default [Caixa Altera Dados Cliente:] (cod_057)
+
+versao 2021 - v3.0.4 Rev. 3753 30/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3093} - Informes/Fiscal/hechaucka incluido livro Venta/Compras V2. (cod_791,cod_792,agilshop)
+
+versao 2021 - v3.0.4 Rev. 3741 26/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3043} - Pedido de Liberacion QtdeMax revisado estava com error log quando autorizacao fora do pedido por item. (cod_228)
+
+versao 2021 - v3.0.4 Rev. 3721 24/08/2021
+
+XDADOS para criar novos campos de configuração.
+
+[ELEGANCIA  ] - 1 - [P] - alterado - Converte, retirado uso do agil012.hll e mudado pra XDADOS.
+[ELEGANCIA  ] - 1 - [P] - incluido - {2945,2897,3097} - Revisado Error Logs (cod_746,cod_102,agilshop)
+[ELEGANCIA  ] - 1 - [P] - incluido - {2958} - Lancamento/pedidos/Vendedor pegar do cliente. nova opcao. [Venda Tras Vend.del Cliente ] precisa estar marcada. (cod_050,cod_010)
+
+versao 2021 - v3.0.4 Rev. 3697 19/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3093} - Informes/Fiscal/hechaucka incluido livro Venta/Compras V2. (cod_791,cod_792,agilshop)
+
+versao 2021 - v3.0.4 Rev. 3666 14/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3043} - Pedido de Liberacion QtdeMax revisado estava com error log quando autorizacao fora do pedido por item. (cod_228)
+[ELEGANCIA  ] - 1 - [P] - revisado - {3079} - Implementação do Ctrl-V para funcionar similar ao INS. (cod_019,cod_050)
+
+versao 2021 - v3.0.4 Rev. 3661 12/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3043} - Revisado Error Logs.(cod_228 )
+
+versao 2021 - v3.0.4 Rev. 3660 12/08/2021
+
+[FRUSHY     ] - 1 - [P] - revisado - {3079} - Combinación de tecla Ctrl + V, para que funcione como el Insert. (inkey.ch)
+
+versao 2021 - v3.0.4 Rev. 3654 11/08/2021
+
+[FLYTEC     ] - 1 - [P] - revisado - {3654} - Revisado Error Logs.(cod_323,agilshop )
+
+versao 2021 - v3.0.4 Rev. 3644 09/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3644} - Revisado Error Logs.(cod_095 )
+
+versao 2021 - v3.0.4 Rev. 3641 07/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3081,3077} - Revisado Error Logs.(cod_425,cod_073)
+
+versao 2021 - v3.0.4 Rev. 3637 06/08/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {3043} - Lancamento/Pedidos/Quando pedido faz  pedido de autorização no preço permite que  gerente altera a quantidade, assim vendedor não podera mais mudar essa quantidade, caso queira tera que apagar o produto e pedir nova autorização. (cod_050,cod_228)
+[ELEGANCIA  ] - 1 - [P] - revisado - {3065} - Informes/Stocke/Modificaciones/Regime de turismo. mostrar apenas quando cobraiva velhor diferente de cobraIva novo. (cod_524)
+
+versao 2021 - v3.0.4 Rev. 3609 31/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3071} - Informes/Fiscalmes/Movimentacion de produtos sql não tinha filtro sr_deleted. (cod_755)
+
+versao 2021 - v3.0.4 Rev. 3600 30/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3065} Informes/Stocke/Modificaciones/Precio Venta. não estava pegando os valores correto(cod_342)
+
+versao 2021 - v3.0.4 Rev. 3595 29/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3070} Informes/Fiscales/hechauka/comprar. error quando escolhe todas as empresas. (cod_756)
+
+versao 2021 - v3.0.4 Rev. 3591 29/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3065} Informes/Stocke/Modificaciones/Precio Venta. não estava pegando os valores correto(cod_342)
+
+versao 2021 - v3.0.4 Rev. 3581 28/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {3063} - Lancamento/Presupuesto estava totalizando errado preco*quantidade quando pede solicitação de gerente e não e liberado.(cod_124)
+[ELEGANCIA  ] - 1 - [P] - incluido - {3064} - Informes/Stocke/Movimento Analitico incluido opcao/coluna Retirado(cod_102)
+
+versao 2021 - v3.0.4 Rev. 3577 26/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {3065} Informes/Stocke/Modificaciones/Regimem de turismo novo relatorio(cod_342)
+[ELEGANCIA  ] - 1 - [P] - revisado - {3065} Informes/Stocke/Modificaciones/Precio Venta. não estava pegando os valores correto(cod_342)
+
+versao 2021 - v3.0.4 Rev. 3557 20/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3058,3059,3057} - Revisado Error Logs.. (cod_059,cod_228,cod_234,cod_746,cod_789)
+
+versao 2021 - v3.0.4 Rev. 3523 16/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {2991} - Consulta/Empaque/Pequeno, Grande , Extra F9 para imprimir dados do pacote. (cod_790)
+
+
+versao 2021 - v3.0.4 Rev. 3501 14/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {3042} - Informes/Sistema/Produtos desbloados, não estava trazendo codigo e descricao do produto.(cod_540)
+
+versao 2021 - v3.0.4 Rev. 3492 13/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {2991} - Consulta/Empaque/Pequeno, Grande , Extra F9 para imprimir dados do pacote. (cod_790)
+
+versao 2021 - v3.0.4 Rev. 3480 12/07/2021
+
+[ELEG       ] - 1 - [P] - revisado - {3039} - Revisado error log. (cod_766)
+
+versao 2021 - v3.0.4 Rev. 3476 09/07/2021
+
+[FLYTEC     ] - 2 - [P] - revisado - {3025} - Opção padrão moeda. revisado. (cod_057)
+[ELEG       ] - 1 - [P] - revisado - {3037} - Revisado calculo/Comission por marca. (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3462 07/07/2021
+
+[FLYTEC     ] - 1 - [P] - revisado - {3034} - Cadastro/Cliente quando tiver foto mostrar color verde(cod_008)
+[FLYTEC     ] - 1 - [P] - revisado - {3033} - Lancamento/Pedidos mostrar tipo imposto na venda. (cod_050)
+
+versao 2021 - v3.0.4 Rev. 3450 07/07/2021
+
+[FLYTEC     ] - 1 - [P] - revisado - {3025}  - Reenviar versao. 
+
+versao 2021 - v3.0.4 Rev. 3432 06/07/2021
+
+[FLYTEC     ] - 1 - [P] - revisado - {3025} - Revisado Error Logs. (cod_057)
+
+versao 2021 - v3.0.4 Rev. 3430 06/07/2021
+
+[FLYTEC     ] - 1 - [P] - revisado - {3014,3023,3024,3000} - Revisado Error Logs. 
+
+versao 2021 - v3.0.4 Rev. 3418 03/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2991,2998} - Revisado error (cod_227,cod146,cod_154,cod_155,cod_790)
+
+versao 2021 - v3.0.4 Rev. 3416 02/07/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {3013,3012} - Consulta/Empaque/F5 quando pesquisa perde index, data nos empaques. (cod_227,cod_154,cod_155)
+[ELEGANCIA  ] - 1 - [P] - incluido - {2991} - Consulta/Empaque/Pequeno, Grande , Extra F9 para imprimir dados do pacote. (cod_227,cod_154,cod_155,cod_790)
+
+
+versao 2021 - v3.0.4 Rev. 3405 30/06/2021
+
+[FLYTEC     ] - 1 - [P] - incluido - {2985} - Consulta/Cliente Foto documento cliente.  mostrar cor verde quanto tem foto. (cod_008)
+
+versao 2021 - v3.0.4 Rev. 3403 30/06/2021
+
+Obs:  XDADOS para criar novo acesso da empresa. 
+
+[FLYTEC     ] - 1 - [P] - incluido - {2985} - Consulta/Cliente Foto documento cliente. estava gravando por digito quando chamado(cod_008)
+[FLYTEC     ] - 1 - [P] - incluido - {3010} - Lancamento/Pedidos/Opcao para alterar a descrião fiscal. (cod_050,cod_749,cos_010,xsql)
+
+versao 2021 - v3.0.4 Rev. 3401 29/06/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2998} -  Rotinas do sitema estava perdendo acesso da impressora. (cod_015)
+
+versao 2021 - v3.0.4 Rev. 3400 28/06/2021
+
+[ELEGANCIA  ] - 3 - [P] - revisado -  {3007,3004} -  Revisado Error Logs e Acesso Impresora.
+
+versao 2021 - v3.0.4 Rev. 3396 26/06/2021
+Obs :  Precisa XDADOS  para novos acessos.. 
+
+[ELEGANCIA  ] - 3 - [P] - revisado -  {3000} - Registro/Clientes/Cadastro de clientes validar campos fiscais trazido validaçãoda versao cde. (cod_008,cod_010,xsql)
+[ELEGANCIA  ] - 2 - [P] - revisado -  {3001} - Criar Funcionalidades para gerar arquivo Vendas Fiscais Contable.(cod_789)
+[ELEGANCIA  ] - 1 - [P] - revisado -  {3002} - Caixa/Alt+f3 imprimir boleta legal opcoes moeda não estava consolidando os valore.(cod_057)
+
+versao 2021 - v3.0.4 Rev. 3387 22/06/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2997} - Revisado agilshop SISTEMANOVO(xsql).. 
+
+versao 2021 - v3.0.4 Rev. 3385 21/06/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2996} - Lancamentos de emplados, lancamento futuro.error log.  (cod_691)
+
+versao 2021 - v3.0.4 Rev. 3382 18/06/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Registro/Recusos/Humanos /Comission por MarkUp Novas formulas. parra markUpMinimo..(cod_785). 
+
+versao 2021 - v3.0.4 Rev. 3376 16/06/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2984,2976} - Lancamento/Compras, Quando imprimir nota de compra se tiver nota de compra resumida e não for compilação NOVO FISCAL. imprimir a nota resumida.(cod_276)
+
+versao 2021 - v3.0.4 Rev. 3371 14/06/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Registro/Recusos/Humanos /Comission por Marca. Criado novo relatorio(detalhado Produtos)(cod_785). 
+
+versao 2021 - v3.0.4 Rev. 3371 14/06/2021
+
+[ELEGANCIA  ] - 1 - [R] - revisado -  {2905} - Revisado foi passado o estrutura nova como parametro (xsql)
+
+versao 2021 - v3.0.4 Rev. 3369 08/06/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado - {2983} - Criar Campo class_dash e incluido na propriedade do usuário(cod_221)...
+
+versao 2021 - v3.0.4 Rev. 3368 08/06/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2982,2980} - Error Logs..(cod_785,cod_075)
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2981} - Acesso Tabela de Precos Shift_f4/Enter. (cod_023)
+
+versao 2021 - v3.0.4 Rev. 3358 04/06/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2978} - Informes/Cliente/Boletas por cliente. (cod_253)
+
+versao 2021 - v3.0.4 Rev. 3357 02/06/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2973} - Infomes/Margem de Ganancia/Ganancia comparacao de venta cliente. quanto manda pra impressora imprime linha a alinha. (cod_778)
+
+versao 2021 - v3.0.4 Rev. 3356 02/06/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2974,2972} - Revisado Error Logs.
+
+versao 2021 - v3.0.4 Rev. 3351 02/06/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2871} - Registro/Recuscos Humano/Comission Marca incluido MetaPorc. (cod_785)
+[ELEGANCIA  ] - 3 - [P] - revisado -  {2963} - Lancamento/Pedidos. Quando faz F3 importar nota estava bloqueando apenas a ultima nota importada. (cod_050)
+[ELEGANCIA  ] - 2 - [P] - revisado -  {2971} - Cadastro de Cliente/Fornecedor campo digito não grava nada. (cod_008,cod_020)
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2968,2970,2969} Revisado Error Logs(cod_022,cod_093,cod_081,cod_280,cod_280). 
+
+versao 2021 - v3.0.4 Rev. 3342 28/05/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2959,2964,2926} - Revisado Errors Logs... 
+
+versao 2021 - v3.0.4 Rev. 3342 26/05/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Registro/Recursos  Humanos /Comission MarcaMarkup Marca/MarkUp, revisado formula de calculo..(cod_785)
+
+versao 2021 - v3.0.4 Rev. 3338 25/05/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2957} - Lanzamento/Mobile trazido da versão Windows para Console.(cod_1024,cod_1027)
+
+versao 2021 - v3.0.4 Rev. 3330 22/05/2021
+
+[ELEGANCIA  ] - 3 - [P] - revisado -  {2956} - Revisado Error log. 
+[ELEGANCIA  ] - 2 - [P] - revisado -  {2861} - Informes/Movimento Diario/Ventas/Ventas. quando manda pra impressora estava imprimindo linha a linha.(cod_093)
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Registro/Recursos  Humanos /Comission MarcaMarkup por Marca revisado Item 2 da comissão por marca.. (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3329 21/05/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Registro/Recursos  Humanos /Comission MarcaMarkup por Marca revisado Item 2 da comissão por marca.. (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3328 21/05/2021
+
+[HELENA     ] - 3 - [P] - alterado -  {2914} - Cadastro/Cliente RUC validar Ruc Unipersonal final [0 a 9].(cod_008)
+[HELENA     ] - 3 - [P] - alterado -  {2914} - Lancamento/Financeiros/Caixa ALT_F3 trazar notas ja impresso fiscal para reinpressao(cod_766)
+[HELENA     ] - 2 - [P] - alterado -  {2914} - Lancamento/Financeiros/Caixa F5/F5 para marcar todas as notas e insertar automatico .(cod_752)
+[HELENA     ] - 1 - [P] - alterado -  {2914} - Lancamento/Ventas Virtuales/ Incluido importar presupuesto.(cod_752)
+
+versao 2021 - v3.0.4 Rev. 3326 20/05/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Registro/Recursos  Humanos /Comission MarcaMarkup por Marca revisado Item 2 da comissão por marca.. (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3317 18/05/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2951,2950,2944,2942,2943} - Error Logs.... 
+[ELEGANCIA  ] - 1 - [P] - alterado -  {2871} - Registro/Recursos  Humanos /Comission MarcaMarkup por MarkUp revisado o Calculo pegando valor %minima para o calculo caso não atinga a o valor da meta. (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3300 18/05/2021
+
+
+[ELEGANCIA  ] - 1 - [P] - alterado -  {2871} - Registro/Recursos  Humanos /Comission MarcaMarkup por MarkUp revisado o Calculo pegando valor %minima para o calculo caso não atinga a o valor da meta. (cod_785)
+
+
+versao 2021 - v3.0.4 Rev. 3299 18/05/2021
+
+Obs: XDADOS necessoario. 
+[ELEGANCIA  ] - 1 - [P] - alterado -  {2871} - Registro/Recursos  Humanos /Comission MarcaMarkup por marca incluido opÃ§Ã£o filtrar vendedor e imprimir produtos que formaram a comission. ainda incluido nova regra de metas de produtos por marca. (cod_786,cod_785)
+
+versao 2021 - v3.0.4 Rev. 3294 13/05/2021
+
+[ELEGANCIA  ] - 1 - [R] - alterado -  {2941} - Lancamento/Pedidos. Revisado usuario visualizando custo errado venda. (cod_050)
+[ELEGANCIA  ] - 2 - [R] - alterado -  {2945} - Lancamento/Compras. Revisado valores mostrado no rodape browse. (cod_746)
+
+versao 2021 - v3.0.4 Rev. 3278 11/05/2021
+
+[ELEGANCIA  ] - 1 - [P] - alterado -  {2940} - Consulta/Usuario/Giro por Produto, acesso apagado. (cod_213)
+
+versao 2021 - v3.0.4 Rev. 3277 11/05/2021
+
+[ELEGANCIA  ] - 2 - [P] - alterado -  {}     - Lancamento/Pedidos/Revisado cabelho do pedido. quando cadastra cliente email estava sobreponto.(cod_050)
+[ELEGANCIA  ] - 1 - [P] - alterado -  {2871} - Cadastro/Produto/Cadastro de comision Marca, deixado na primeira tela. (cod_005)
+
+
+versao 2021 - v3.0.4 Rev. 3273 10/05/2021
+
+[ELEGANCIA  ] - 1 - [R] - revisado -  {2910} - Lanzamiento/Pedidos. Quando marcado exige cliente, nao deixa passar zero.(cod_050)
+
+versao 2021 - v3.0.4 Rev. 3272 10/05/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2871} - Revisado RelatÃ³rio por marca/detalhado ... (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3268 10/05/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2871} - Revisado RelatÃ³rio por marca/detalhado ... (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3267 10/05/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2871.2934} - Revisado RelatÃ³rio por marca/detalhado ... (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3266 08/05/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2871} - Revisado RelatÃ³rio por marca/detalhado ... (cod_785,cod786)
+
+versao 2021 - v3.0.4 Rev. 3265 08/05/2021
+
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2930,2918} - Revisado Error Logs... (cod_635,cod213,cod_124,)
+
+versao 2021 - v3.0.4 Rev. 3256 06/05/2021
+Obs: XDADOS 
+
+[ELEGANCIA  ] - 1 - [R] - revisado -  {2905} - Lanzamiento/financiero/Lanzamiento de Caja. Revisado e corrigido ao realizar op13 nao descontando correto da conta do cliente. (xsql)
+[ELEGANCIA  ] - 2 - [R] - revisado -  {2910} - Lanzamiento/Pedidos.  Exige cliente en la venta.(cod_355)
+[ELEGANCIA  ] - 3 - [R] - revisado -  {2913} - Revisado Error Logs.(cod_315,cod_393,cod_785)
+[ELEGANCIA  ] - 4 - [R] - revisado -  {2923} - Revisado Error Logs, nao foi possivel detectar error log, monitorar. ()
+
+versao 2021 - v3.0.4 Rev. 3255 06/05/2021
+ï¿½
+[ELEGANCIA  ] - 4 - [P] - revisado -  {2927} - Impressï¿½o ecomerce, Dispositivo de impressora congela tela. (cod_1025)
+[ELEGANCIA  ] - 3 - [P] - incluido -  {2928} - Consulta/Shift+f4 F9 mostrar produtos bloqueados fil010->bloeco.(cod_355)
+[ELEGANCIA  ] - 2 - [P] - revisado -  {2924} - Error Logs..(cod_636)
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Modulo Comission Marca. Revisado calculo. (cod_785)
+
+versao 2021 - v3.0.4 Rev. 3251 04/05/2021
+Obs: XDADOS 
+
+[ELEGANCIA  ] - 3 - [P] - revisado -  Cadastro/Recursos humanos/comission marca. alterado relatorio (cod_785,cod_005)
+[ELEGANCIA  ] - 2 - [P] - revisado -  {2921} - Infome de venta nï¿½o estava filtrando grupo.. (cod_093)
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2925,2888,2911} - Revisado error log/ (cod_050,cod_038)
+
+versao 2021 - v3.0.4 Rev. 3237 29/04/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Revisado Informes Comission por Marca/Resumido. (cod_786)
+
+versao 2021 - v3.0.4 Rev. 3233 29/04/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2911} - Ventas/Preï¿½o Minimo. Error Logs.(cod_548,cod_221,cod_047,cod_029,cod_010)
+
+versao 2021 - v3.0.4 Rev. 3232 29/04/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2907} - So enviar versao.. 
+
+versao 2021 - v3.0.4 Rev. 3231 28/04/2021   
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2907} - Informe/Clientes/Boleta por clientes.. ERROR quando tenta criar o aquivo TMP/pXXXXXX.arq (cod_253)
+
+versao 2021 - v3.0.4 Rev. 3229 28/04/2021   
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {} -   - Informes/Stocke/Movimento Diario/Ventas/Ventas e vendas por boleta. revisado filtros. (cod_416)
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Revisado Relatï¿½rio Comission por marcaKup/Marca (cod_786,cod_787,cod_785)
+
+versao 2021 - v3.0.4 Rev. 3209 24/04/2021   
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2898} - Revisado Relatï¿½rio Comission por marca.(cod_616)
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Incluido Relatï¿½rio de Comission por META MARKUP/MARCA (cod_785,cod_786,cod_787)
+
+versao 2021 - v3.0.4 Rev. 3201 22/04/2021
+
+[ELEGANCIA  ] - 1 - [R] - revisado -  {2899} - Informes/Financeiro/Margem de Ganancia/Ranking de Ventas/Por Producto. Adicionado um filtro novo chamado CATEGORIA  (cod_093)
+[ELEGANCIA  ] - 2 - [R] - revisado -  {2899} - Informes/Financeiro/Margem de Ganancia/Margen de Ganancia por Producto. Adicinado ordenado por quantidade.  (cod_093)
+[ELEGANCIA  ] - 3 - [R] - revisado -  {2899} - Informes/Stock/Movimento diario/Ventas/Ventas. Adicinado ordenado por quantidade.  (cod_093)
+
+versao 2021 - v3.0.4 Rev. 3201 22/04/2021
+
+[ELEGANCIA  ] - 1 - [R] - incluido -  {2872} - Adicionado ECCOMERCE da versao windows (cod_010)
+[ELEGANCIA  ] - 2 - [R] - revisado -  {2864} - Herramientas/Configuracion/(Varias Condici. Pagos) (cod_010,cod_008,cod_788)
+[ELEGANCIA  ] - 3 - [R] - revisado -  {2897} - Verificado e corrigido apaga o produto da linha de cima (cod_746)
+[ELEGANCIA  ] - 4 - [R] - revisado -  {2884,2883} - Verificado e corrigido bloqueo de produto sistema (cod_354,dats)
+[ELEGANCIA  ] - 5 - [R] - revisado -  {2879} - Verificado e corrigido erro com custo de produto na venda (cod_050)
+
+versao 2021 - v3.0.4 Rev. 3176 16/04/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2875,2874,2873,2876,2877,2890,2878,2881,2885,2886} - revisado error logs(cod_616,cod_252,cod_125,cod_075,cod_073,cod_059,cod_050,dats)
+
+versao 2021 - v3.0.4 Rev. 3165 15/04/2021
+
+[ELEGANCIA  ] - 1 - [R] - revisado -  {2887} - revisado error log. (xsql,agilshop)
+
+versao 2021 - v3.0.4 Rev. 3151 14/04/2021
+
+XDADOS
+[ELEGANCIA  ] - 1 - [P] - revisado -  {2871} - Incluido Comission por meta Marca/MarkUp. (cod_785,cod_786,cod_787)
+
+versao 2021 - v3.0.4 Rev. 3116 31/03/2021
+
+XDADOS
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2864} - Habilitar Ferramenta para venta Externa.(cod_010)
+
+versao 2021 - v3.0.4 Rev. 3113 30/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2866} - revisado error log(cod_075,cod_329,cod_328)
+
+versao 2021 - v3.0.4 Rev. 3109 26/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2856,2855,2857} - revisado error logs.
+
+versao 2021 - v3.0.4 Rev. 3108 25/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2862,2863} - revisado error log(cod_093)
+
+versao 2021 - v3.0.4 Rev. 3107 23/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2855} - revisado error log.(cod_093)
+
+versao 2021 - v3.0.4 Rev. 3105 23/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2849} - Consulta/Boletas/Operacao 15, imprimir nota no.. error log. (cod_075)
+
+versao 2021 - v3.0.4 Rev. 3103 22/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2845} - incluido campo Data.. no mantis esta datetime, mais e data apenas. 
+
+versao 2021 - v3.0.4 Rev. 3098 20/03/2021
+
+[ELEGANCIA  ] - 2 - [p] - revisado -  {2820} - Revisado Acesso. mostrar todos os preï¿½os(cod_212)
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2833} - Lancamento/Caixa/operacoes da folta debito = 'T'. lanï¿½ar contas da folha automaticamente em parcelas. (cod_057,ocd_062,cod_093,cod_131,cod_297,cod_604)
+
+versao 2021 - v3.0.4 Rev. 3098 18/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2832} - Lancamento/Financeiro/Folha pagamento/Lancamentos. alterado forma de lancamento para browse.(cod_297)
+
+versao 2021 - v3.0.4 Rev. 3090 16/03/2021
+
+[ELEGANCIA  ] - 4 - [p] - incluido -  {2816} -  Registro/Logistica/Box Pacote. nova opï¿½ï¿½o(cod_784,cod_211)
+
+versao 2021 - v3.0.4 Rev. 3088 15/03/2021
+
+[ELEGANCIA  ] - 4 - [p] - incluido -  {2820} - Acesso para todos os preï¿½os em venta. retirado acesso de gerente. (cod_050)
+[ELEGANCIA  ] - 3 - [p] - incluido -  {2828} - Fecha de compra na compra fiscal(cod_746) . 
+[ELEGANCIA  ] - 2 - [p] - incluido -  {2831} - Nova tabela (fil1006)
+[ELEGANCIA  ] - 1 - [p] - incluido -  {2824,2829} - revisado error logs,
+
+versao 2021 - v3.0.4 Rev. 3085 13/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - incluido -  {2817} - Consulta/Empaque/Entrega Guichï¿½, criado uma tecla de atalho pra chamar a devoluï¿½ï¿½o. (cod_781,cod_087,xsql)
+
+versao 2021 - v3.0.4 Rev. 3080 10/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - incluido -  {} -  incluido Shift_f4/Alt_R para alterar referencia direto.. (cod_022,cod_213)
+
+versao 2021 - v3.0.4 Rev. 3079 10/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2822} - Revisado ErrorLog. (cod_073)
+
+versao 2021 - v3.0.4 Rev. 3078 10/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - incluido -  {2819} - incluido motivo de devoluï¿½ï¿½o na consulta. (cod_075)
+
+versao 2021 - v3.0.4 Rev. 3077 10/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2751} - Error log operacao 14 do caixa. (cod_057)
+
+versao 2021 - v3.0.4 Rev. 3076 10/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - incluido -  {2819} - Menu Cadastro/Produtos/Motivo devolucao. (cod_729,cod_211,agil)
+
+versao 2021 - v3.0.4 Rev. 3075 09/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - incluido -  {2818} - Informes/Stock/Movimento Diario/Modificaciones  relatï¿½rio de modificaï¿½ï¿½o no valor da bonificacao do produto.(cod_783,xhbs,cod_225)
+
+versao 2021 - v3.0.4 Rev. 3073 09/03/2021
+
+[ELEGANCIA  ] - 2 - [p] - revisado -  {2798} - Revisado acessos (cod_212)
+
+versao 2021 - v3.0.4 Rev. 3071 08/03/2021
+
+[ELEGANCIA  ] - 2 - [p] - revisado -  {2800,2801,2804,2802} - revisado error logs..
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2814} - Informes/Clientes/Clientes por vendedor. totalizaï¿½ï¿½o e impressï¿½o estavam errada. (cod_380)
+
+versao 2021 - v3.0.4 Rev. 3070 06/03/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2751} - Incluido Modulo de Pre-Cobranca.(cod_782,cod_057,cod_032)
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2780} - Campo TIMESTAMP  revisado.(xsql)
+
+versao 2021 - v3.0.4 Rev. 3049 24/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2780} - Quando era executado um XDADOS. estava alterando os campos timestamp para o horario do xdados. incluido nova versÃ£o.(xhbs)
+
+versao 2021 - v3.0.4 Rev. 3041 22/02/2021
+
+[ELEGANCIA  ] - 3 - [p] - revisado -  {2780} - Quando era executado um XDADOS. estava alterando os campos timestamp para o horario do xdados. incluido nova versÃ£o.(xhbs)
+[ELEGANCIA  ] - 2 - [p] - revisado -  {2787} - Impression de boletas de ventas total items sobre ponto.(cod_059)
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2786,2782,2781,2777,2779} - Error logs.(cod_057,cod073,cod_075,xbhs) 
+
+versao 2021 - v3.0.4 Rev. 3032 18/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2772} - Revisado Ctrl+t. resolvido parcialmente.(cod_057,cod_050)
+
+versao 2021 - v3.0.4 Rev. 3031 17/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2775} - Ferramentas/Mensagens quando envisado para TODOS OS USUARIOS. nÃ£o estava lendo nos terminais. (correio)
+
+versao 2021 - v3.0.4 Rev. 3030 16/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2749} - revisado/Pedidos fotoCliente quando turista, e cadastrado na fil780(cod_050)
+
+versao 2021 - v3.0.4 Rev. 3028 16/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2768} - revisado criaÃ§Ã£o do camp dua timestamp. (xhbs)
+
+versao 2021 - v3.0.4 Rev. 3027 15/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2773} - Pedidos/F7 desconto em lote nÃ£o atualizava preÃ§os do gerente. (cod_050)
+
+versao 2021 - v3.0.4 Rev. 3026 15/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  {2768,[2767,2748]} revisado error logs, acrescentado campo dua fil154 (cod_075,cod_030,xsql)
+
+versao 2021 - v3.0.4 Rev. 3025 12/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado -  Revisado Informes/Fiscales/Ventas. data em branco notas operacao -1 (cod_262)
+
+versao 2021 - v3.0.4 Rev. 3023 12/02/2021
+Obs: XDADOS 
+
+[ELEGANCIA  ] - 1 - [p] - revisado - Error Logs.(cod_075,cod_030,xbhs)
+
+versao 2021 - v3.0.4 Rev. 3021 12/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado - {2764,2748,2749,2763,2766} - Revisado Error Logs.(cod_008,cod_050,cod_075,cod_124,cod_262,cod_297,xhbs)
+
+versao 2021 - v3.0.4 Rev. 3020 10/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado - {2760} -  Errors log. (cod_763,cod_764).
+
+versao 2021 - v3.0.4 Rev. 3015 09/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - incluido - {} - Desbloqueio de cliente. index descend nÃ£o funciona pro indice mysql. (cod_328)
+
+versao 2021 - v3.0.4 Rev. 3007 08/02/2021
+[ELEGANCIA  ] - 1 - [p] - incluido - {2756} - Incluido no XDADOS revisado... melhor ALTER TABLE IF EXISTS 
+versao 2021 - v3.0.4 Rev. 3005 08/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - incluido - {2756} - Incluido no XDADOS comentÃ¡rios das tabelas do sistema. (xsql)
+
+versao 2021 - v3.0.4 Rev. 3001 06/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - revisado - {2761,2760} - Error logs. (cod744,cod_075)
+
+versao 2021 - v3.0.4 Rev. 2999 06/02/2021
+
+[ELEGANCIA  ] - 1 - [p] - incluido - {2748} - Modulo de importaÃ§Ã£o de documentos. consulta/operacoes(1,-1,8,-8,7,-7,3,-3) recibos(13,14)(cod_075,cod_030,cod_033)
+
+versao 2021 - v3.0.4 Rev. 2995 04/02/2021
+obx: XDADOS DIFINDEXA
+
+[ELEGANCIA  ] - 2 - [p] - revisado - {2759} - Lancamento/Pedidos quando usado mascara custo faltava validaï¿½ï¿½o quando validava custo com ou sem mascara. (cod_050)
+[ELEGANCIA  ] - 1 - [P] - incluido - {2750} - Lancamento/Caixa Emitir notafiscal com base na empresa do usuario opcao [Imp.NF Dados do Vendedor ].(cod_057,cod_010,xsql)
+
+versao 2021 - v3.0.4 Rev. 2986 03/02/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {2758,2757} - Revisado Error Logs.. (cod_022,cod_254)
+
+versao 2021 - v3.0.4 Rev. 2985 03/02/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {2749} - Incluido Modulo foto de clientes na venda. (cod_050,cod_010,xhbs)
+
+versao 2021 - v3.0.4 Rev. 2980 03/02/2021
+
+[ELEGANCIA  ] - 1 - [R] - revisado - {2752} - Lancamento/Vendas. Revisado Vendas inserir produto na nota de venda gerou esse erro. (cod_050)
+
+versao 2021 - v3.0.4 Rev. 2978 03/02/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {} - Lancamento/Compras revisado totalizaÃ§Ã£o. (cod_746)
+
+versao 2021 - v3.0.4 Rev. 2977 03/02/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {} - Lancamento/Compras sincronizado versÃ£o nx quando calcula iva estava pegando custofisc porÃ©m custo fiscal e sempre guarani. (cod_746)
+
+versao 2021 - v3.0.4 Rev. 2975 02/02/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {} - Consulta/Empaque/Entrega Guiche quando sair da nota, chavar webservice para tirar nota da fila do guiche.(cod_781)
+
+
+versao 2021 - v3.0.4 Rev. 2974 02/02/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {2738} - Informes/Clientes/Boletas clientes para trabalhar so com uma tabela fil080 (cod_253)
+
+versao 2021 - v3.0.4 Rev. 2973 01/02/2021
+
+[ELEGANCIA  ] - 1 - [R] - incluido - {2720} - Todos los Precios en Columna precio revisado o custo.(cod_050,xsql)
+
+versao 2021 - v3.0.4 Rev. 2972 01/02/2021
+
+[ELEGANCIA  ] - 2 - [P] - revisado - {2743} - Lancamento/Pedidos ErrorLog pela Herramientas estava desabilitada. (agilshop)
+[ELEGANCIA  ] - 1 - [P] - revisado - {2741} - Lancamento/Pedidos quando inporta vendas/presupuesto faltava trazer campo Ig. (cod_050)
+
+versao 2021 - v3.0.4 Rev. 2971 01/02/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {2740} - Lancamento/Solicitacao de compra/F3 faltava elemento na matriz. statusfiscal (cod_768)
+
+versao 2021 - v3.0.4 Rev. 2969 01/02/2021
+
+[ELEGANCIA  ] - 2 - [P] - revisado - {}     - Quando valida usuarios validos estava trazendo os usuÃ¡rios deletados. (cod_255)
+[ELEGANCIA  ] - 1 - [P] - revisado - {}     - Lancamento/Presupuesto estava procurando usuario no pedegerente com tamanho 20 indice e 15. (cod_123)
+
+versao 2021 - v3.0.4 Rev. 2967 29/01/2021
+
+[ELEGANCIA  ] - 3 - [P] - alterado - {}     -  No XDADOS alterar os campos de foto  de memo para mediumblob nas tabelas"fil154,fil019"(xsql)
+[ELEGANCIA  ] - 2 - [P] - revisado - {2737} -  Lancamento/Caixa/F5 quanto entrar na rotina converter pedidos mobile.(cod_057)
+[ELEGANCIA  ] - 1 - [P] - revisado - {2716} -  Consulta/Filtra Estoque(f6) quando f7 nÃ£o trazia items. (cod_022)
+
+versao 2019 - v3.0.3 Rev. 2966 28/01/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {} -  Informes/Fincanceiro/Valor caja agilizar velocidade..... (cod_095)
+
+versao 2019 - v3.0.3 Rev. 2959 25/01/2021
+
+[ELEGANCIA  ] - 1 - [R] - incluido - {2720} - Todos los Precios en Columna precio.(cod_221,xsql)
+[ELEGANCIA  ] - 1 - [R] - incluido - {2726} - Cargos para usuarios.(cod_221,xsql)
+
+versao 2019 - v3.0.3 Rev. 2957 23/01/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {} -  Informes/Fincanceiro/Valor caja revisado moedas quando digitado zero. (cod_131)
+
+versao 2019 - v3.0.3 Rev. 2956 23/01/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {} -  ConfiguraÃ§Ã£o do DFISCAL para NFISCAL
+
+versao 2019 - v3.0.3 Rev. 2955 22/01/2021
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {} - Revisado relatorio para agilizar sql .(cod_125,cod_093)
+
+versao 2019 - v3.0.3 Rev. 2947 18/01/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {2707} - Consultas/Empaque/Entrega Guiche revisado fechar nota e URL fixado atÃ© a api/.(cod_782)
+
+versao 2019 - v3.0.3 Rev. 2947 18/01/2021
+Obs: XDADOS:
+
+[ELEGANCIA  ] - 1 - [P] - revisado - Abertura de caixa..
+[ELEGANCIA  ] - 1 - [P] - incluido - {2715,2716,2721,2722} - incluido bloq consulta filtro,gravar totalnota fil080,mostrar descricao completa campo descricao da compra, (cod_022,cod_057,cod_310,cod_746,xsql)
+
+versao 2019 - v3.0.3 Rev. 2938 12/01/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {2707} - revisado IndexaÃ§Ã£o.. (dats)
+
+versao 2019 - v3.0.3 Rev. 2932 08/01/2021
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {2707} - Consultas/Empaque/Entrega Guiche. opcÃ£o de entregua por guiche. (cod_781,cod_213,xsql,dats,cod_057)
+
+versao 2019 - v3.0.3 Rev. 2882 23/12/2020
+XDADOS/DIFINDEXA 
+
+[ELEGANCIA  ] - 1 - [P] - incluido - {2755} - Lancamento/Caixa quando imprime nota se tiver dispositivo ticket_venda imprime ticket com nota e qrcode. (cod_057,cod_531,sispdf,impress)
+
+versao 2019 - v3.0.3 Rev. 2843 30/11/2020
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {2688} - Quando faz SISTEMANOVO estava pegando fintal de linha do windows na linha do config.(xhbs)
+
+versao 2019 - v3.0.3 Rev. 2841 25/11/2020
+
+[ELEGANCIA  ] - 1 - [P] - revisado - {2688} - Quando faz SISTEMANOVO estava pegando fintal de linha do windows na linha do config.(xhbs)
+
+versao 2019 - v3.0.3 Rev. 2841 25/11/2020
+
+[ELEGANCIA  ] - 1 - [M] - alterado - {2676} - Utilidades/Administrador\Usuarios..." No modifica descrip. Fiscal" (cod_211, xsql)
+[ELEGANCIA  ] - 1 - [M] - alterado - {2676} - Registro/Productos..."Acceso DescripciÃ³n Fiscal" (cod_005)
+
+versao 2019 - v3.0.3 Rev. 2840 25/11/2020
+
+[GERAL     ] - 1 - [P] - revisado - {2685} - Consulta/Filtra SHIFT_F6 estava trazendo itens deletados. (cod_022)
+
+versao 2019 - v3.0.3 Rev. 2837 23/11/2020
+
+[ELEGANCIA ] - 1 - [M] - revisado  - {2677} -  Cadastro de produtos."Incluir na Copia de Produtos{F5} os Precos...(enviar com -dNFISCAL) "  . (cod_005)
+
+
+versao 2019 - v3.0.3 Rev. 2833 19/11/2020
+
+[ELEGANCIA ] - 1 - [M] - revisado  - {2677} -  Cadastro de produtos."Incluir na Copia de Produtos{F5} os Precos..."  . (cod_005)
+
+
+versao 2019 - v3.0.3 Rev. 2821 07/11/2020
+
+[CURUGUATY ] - 1 - [P] - revisado  - {2670} - Consulta/Shift 6. Insert pra jogar produto na nota. (cod_022)
+
+versao 2019 - v3.0.3 Rev. 2819 06/11/2020
+
+[CURUGUATY ] - 1 - [P] - revisado  - {2670} - Consulta/Shift 6. quando filtra chave. nÃ£o esta atualizando o browse. mudado para aquivo local db. (cod_022)
+
+versao 2019 - v3.0.3 Rev. 2807 03/11/2020
+
+[GERAL     ] - 1 - [P] - revisado  - {2667} -  Erro em configuraciones. K_PLUS. 
+
+versao 2019 - v3.0.3 Rev. 2801 03/11/2020
+
+[GERAL     ] - 1 - [P] - revisado  - {2663} -  Alterado Campo arquivo fil360 de codpais para id_pais. 
+[GERAL     ] - 1 - [P] - revisado  - {2667} -  Erro em configuraciones. K_PLUS. 
+
+versao 2019 - v3.0.3 Rev. 2780 29/10/2020
+
+[GERAL     ] - 1 - [P] - revisado  - {2780} - Lancamentos  incluido menu eComerce. (cod_1025,opcoes)
+
+versao 2019 - v3.0.3 Rev. 2760 23/10/2020
+
+[GERAL     ] - 1 - [P] - revisado  - {2646} -  Utilidades/Administratdor/Dispositivo de caiar tab gera error. (cod_310)
+
+versao 2019 - v3.0.3 Rev. 2758 23/10/2020
+
+[GERAL     ] - 1 - [P] - alterado  - {    } - Voltado codigo para rodar o script02 no fechamento diario (cod_038)
+
+versao 2019 - v3.0.3 Rev. 2754 21/10/2020
+
+[GERAL     ] - 1 - [P] - revisado  - {2646} -  Utilidades/Administratdor/Dispositivo de caiar tab gera error. (cod_310)
+
+versao 2019 - v3.0.3 Rev. 2746 20/10/2020
+
+[GERAL     ] - 1 - [P] - incluido - {2629} - incluido cadastro de pais. (cod_636)
+
+versao 2019 - v3.0.3 Rev. 2737 16/10/2020
+
+[GERAL     ] - 1 - [P] - revisado - {2637} - revisado index console e windows.
+
+versao 2019 - v3.0.3 Rev. 2731 15/10/2020
+
+[GERAL     ] - 1 - [P] - revisado - {2636} - Alterar campo codcidade de 3 pra 10.. (xsql)
+
+
+versao 2019 - v3.0.3 Rev. 2720 14/10/2020
+
+[elegancia ] - 1 - [P] - revisado - {    } - XDADOS alterado funcao dbcreateXSQL para comportar campos varchar quando tamanho for maior que 100
+
+versao 2019 - v3.0.3 Rev. 2716 13/10/2020
+
+[elegancia ] - 1 - [P] - revisado - {    } - Sincronizado XDADOS da versao console com a versao WINDOWS.(xsql)
+
+versao 2019 - v3.0.3 Rev. 2709 12/10/2020
+
+[elegancia ] - 2 - [P] - revisado - {2623} - Revisado importaÃ§Ã£o dados tablet, produto estafa fazendo seek com digito. (sis057)
+
+versao 2019 - v3.0.3 Rev. 2707 12/10/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 12/10/2020 - 1 - revisado  - sincronizar dados console/Windows.(xsql)
+
+versao 2019 - v3.0.3 Rev. 2702 09/10/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 09/10/2020 - 1 - revisado  - Registro/Produtos gravar digito quando cadastra produto.{2627} (cod_005)[2702]
+
+versao 2019 - v3.0.3 Rev. 2700 08/10/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 06/10/2020 - 1 - revisado  - Importar pedidos tablet revisado {2626}[2700]
+
+versao 2019 - v3.0.3 Rev. 2685 06/10/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 06/10/2020 - 1 - revisado  - Lancamento/Pedidos quando digita Kit. matrizes desincronizada.(cod_050){2620}[2685]
+
+versao 2019 - v3.0.3 Rev. 2681 06/10/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 06/10/2020 - 1 - revisado  -  Cadastro de Cliente. validaÃ§Ã£ do cpf com erro. (cod_008){}
+
+versao 2019 - v3.0.3 Rev. 2500 24/06/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 24/06/2020 - 1 - incluido - Cadastro de produtos. incluido campo para ser usado no ecomerce. dadEcomUse (cod_005,xhbs){2517}[2500]
+
+versao 2019 - v3.0.3 Rev. 2405 27/05/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 27/05/2020 - 1 - incluido - Cadastro de produtos. incluido campo para ser usado no ecomerce. dadEcomUse (cod_005,xhbs){2517}[2405]
+
+versao 2019 - v3.0.3 Rev. 2379 04/04/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 04/05/2020 - 1 - incluido - campos nos arquivos de caixa  e alterado as operacaoes, (3,6,7,8,10 ) para popular o campo valor_doc.(cod_057,xsql){2491}[2379]
+
+versao 2019 - v3.0.3 Rev. 2182 29/02/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 29/02/2020 - 1 - revisado - Quando tras pedidos do tablet...corrigido numero da nota, estava cadastrando um novo numero. manter o da fil1003. (cod_057){2452}
+
+versao 2019 - v3.0.3 Rev. 2182 28/02/2020
+
+[ELEGANCIA    ]P> v3.0.3 - 28/02/2020 - 2 - revisado - Revisado mensagem do sistema.(correio){2421}
+[ELEGANCIA    ]P> v3.0.3 - 28/02/2020 - 1 - revisado - Quando tras pedidos do tablet...corrigido numero da nota, estava cadastrando um novo numero. manter o da fil1003. (cod_057){2452}
+
+versao 2019 - v3.0.3 Rev. 2180 24/02/2020
+
+[GERAL        ]P> v3.0.3 - 24/02/2020 - 1 - revisado - Cadastro de cliente opcao para nao passar ruc i cpf/ci em branco (cod_008,xhbs)
+
+versao 2019 - v3.0.3 Rev. 2167 19/02/2020
+
+[GERAL        ]P> v3.0.3 - 19/02/2020 - 1 - revisado - RevisÃ£o geral error logs.{2417}[2170]
+
+versao 2019 - v3.0.3 Rev. 2167 15/02/2020
+
+[GERAL        ]P> v3.0.3 - 17/02/2020 - 1 - revisado - RevisÃ£o geral versao dos errors logs{2427,2421}[2167]
+
+versao 2019 - v3.0.3 Rev. 2165 15/02/2020
+
+[GERAL        ]P> v3.0.3 - 15/02/2020 - 1 - revisado - RevisÃ£o geral versao dos errors logs{2436,2437,2433,2435,2423,2427,2421,2420,2419}[2165]
+
+versao 2019 - v3.0.3 Rev. 2142 31/01/2020
+
+[GERAL        ]P> v3.0.3 - 31/01/2020 - 1 - revisado - RevisÃ£o geral versao 4.0 dos errors logos.{2137,2196,2197}
+
+
+versao 2019 - v3.0.3 Rev. 2139 27/01/2020
+
+[GERAL        ]P> v3.0.3 - 27/01/2020 - 1 - revisado - RevisÃ£o geral versao 4.0 dos errors logos.{2332,2331}
+
+versao 2019 - v3.0.3 Rev. 2138 24/01/2020
+
+[GERAL        ]P> v3.0.3 - 24/01/2020 - 1 - revisado - RevisÃ£o geral versao 4.0 dos errors logos.(..){2322,2372,2323,2369,2390}[2138]
+
+versao 2019 - v3.0.3 Rev. 2137 21/01/2020
+
+[GERAL        ]P> v3.0.3 - 21/01/2020 - 1 - revisado - RevisÃ£o geral versao 3.0 dos errors logos.(..){}[2137]
+
+versao 2019 - v3.0.3 Rev. 2136 20/01/2020
+
+[GERAL        ]P> v3.0.3 - 20/01/2020 - 1 - revisado - RevisÃ£o geral versao 3.0 dos errors logos.(..){}[2135]
+
+versao 2019 - v3.0.3 Rev. 2135 20/01/2020
+
+[GERAL        ]P> v3.0.3 - 18/01/2020 - 1 - revisado - RevisÃ£o geral versao 3.0 dos errors logos.(..){}[2135]
+
+versao 2019 - v3.0.3 Rev. 2130 26/12/2019
+
+[GERAL        ]P> v3.0.3 - 26/12/2019 - 1 - revisado - RevisÃ£o geral versao 2.4 dos errors logos.(..){}[2129]
+
+versao 2019 - v3.0.3 Rev. 2126 12/12/2019
+
+[GERAL        ]P> v3.0.3 - 12/12/2019 - 1 - revisado - XDADOS e novosistema. 
+
+versao 2019 - v3.0.3 Rev. 2125 11/12/2019
+
+[GERAL        ]P> v3.0.3 - 29/11/2019 - 1 - revisado - Continua revisao geral. {2272}
+
+versao 2019 - v3.0.3 Rev. 2123 29/11/2019
+
+[GERAL        ]P> v3.0.3 - 29/11/2019 - 1 - revisado - Continua revisao geral. {2205,2270} 
+
+versao 2019 - v3.0.3 Rev. 2123 29/11/2019
+
+[GERAL        ]P> v3.0.3 - 29/11/2019 - 1 - revisado - Primeira revisÃ£o geral Parte III . {2201}
+
+versao 2019 - v3.0.3 Rev. 2122 28/11/2019
+
+[GERAL        ]P> v3.0.3 - 28/11/2019 - 1 - revisado - Primeira revisÃ£o geral Parte II . {2205,2223}
+
+versao 2019 - v3.0.3 Rev. 2116 26/11/2019
+
+[GERAL        ]P> v3.0.3 - 26/11/2019 - 1 - revisado - Primeira revisÃ£o geral Parte II . {varios}
+
+versao 2019 - v3.0.3 Rev. 2115 22/11/2019
+
+[GERAL        ]P> v3.0.3 - 22/11/2019 - 1 - revisado - Primeira revisÃ£o de geral. {varios}
+
+versao 2019 - v3.0.3 Rev. 11131 09/09/2019
+
+[HPM          ]P> v3.0.3 - 09/09/2019 - 1 - revisado - Informe> Financiero>margem de ganancia>margem de ganancia por produto revisado error log. (cod_093){2107}[11131]
+
+versao 2019 - v3.0.3 Rev. 11127 05/09/2019
+
+[HPM          ]P> v3.0.3 - 05/09/2019 - 1 - incluido - Quando criar arquivos XDADOS faltava alterar os arquivos de fotos.(xbhs,sistema){2107}[11127]
+
+versao 2019 - v3.0.3 Rev. 11108 19/08/2019
+
+[LOPPER       ]R> v3.0.3 - 19/08/2019 - 1 - incluido - Lanzamientos/Caixa ALT_F3. Verificado e colocado opcao (HabFLopper) filtrar no dia local. (cod_766){    }[11108]
+
+versao 2019 - v3.0.3 Rev. 11101 15/08/2019
+
+[LOPPER       ]R> v3.0.3 - 15/08/2019 - 1 - incluido - Lanzamientos/Ventas/Venta Virtual. Quantidade de itens na venda. (cod_752){2053}[11101]
+
+versao 2019 - v3.0.3 Rev. 11099 09/08/2019
+
+[IMPEX        ]R> v3.0.3 - 09/08/2019 - 1 - incluido - Registros/Productos/Mercaderia. Adicionar atalho para mudar um produto para Promocao='S'( ALT+P). (cod_005){2043}[11099]
+[HP MANIA     ]R> v3.0.3 - 09/08/2019 - 2 - incluido - Registros/Clientes. Adicionar Rotina no cadastro de Clientes FOTOS DEL CLIENTE F8(FOTO). (cod_008){2046}[11099]
+[LOPPER       ]R> v3.0.3 - 09/08/2019 - 3 - revisado - Consultas/Analisis Comparativo/Ventas del dia por Boletas. Ordernar por (fecha de venta) fil080.datacompra. (cod_066){2052}[11099]
+[LOPPER       ]R> v3.0.3 - 09/08/2019 - 4 - incluido - Lanzamientos/Pedidos. Quantidade de itens na venda. (cod_050){2053}[11099]
+[LOPPER       ]R> v3.0.3 - 09/08/2019 - 5 - revisado - Lanzamiento/Finaceiro/Movimiento de caja/Lanzamiento de Caja/ALT+F3. Ordernar nota por fecha de venta()fil080.datacompra. (cod_766){2054}[11099]
+
+versao 2019 - v3.0.3 Rev. 11091 05/08/2019
+
+[HILL         ]P> v3.0.3 - 03/08/2019 - 1 - incluido - ImpressÃ£o de nota de ticket fiscal quando mais de uma via so estava cortando na ultima.(cod_242){}[11091]
+
+versao 2019 - v3.0.3 Rev. 11089 03/08/2019
+OBS XDADOSSI
+[HILL         ]P> v3.0.3 - 03/08/2019 - 3 - incluido - Cadastro de Producto incluido acesso fiscal "No Cadas.Prod.Vir S/Saldo:" nÃ£o permite incluir produto virtual sem saldo fiscal. (cod_005,cod_010,xhbs){2074}[11089]
+[HILL         ]P> v3.0.3 - 03/08/2019 - 2 - incluido - revisado impessao de ticket fiscal quanto impressora pra mais de 1 via nÃ£o alterava numeros,(cod_242,cod_749){2073}[11089] 
+[HILL         ]P> v3.0.3 - 03/08/2019 - 1 - incluido - ImpressÃ£o de nota de venda fiscal ticket. incluido 1,2,3 vias (cod_242){2077}[11089]
+
+versao 2019 - v3.0.3 Rev. 11082 30/07/2019
+
+[ELEGANCE     ]P> v3.0.3 - 30/07/2019 - 1 - revisado - Lanzamento/financeiro/caixa operacao 14 incluido nota fiscal e ponto de expedicao incluido mesmo validaï¿½ï¿½o para lancamento/financeiro/Copias de recibos/Fornecedores revisado cabeÃ§alho. (cod_033){2020}[11066]
+
+versao 2019 - v3.0.3 Rev. 11078 25/07/2019
+
+[BLUE SKY     ]M> v3.0.3 - 25/07/2019 - 1 - alterado - Lanzamientos/Compras..."Corregido Compras: impressï¿½o Total IVA  ... "   (cod_276){2016}[11078]
+
+versao 2019 - v3.0.3 Rev. 11077 25/07/2019
+
+[ELEGANCE     ]P> v3.0.3 - 25/07/2019 - 1 - alterado - Lanzamento/financeiro/caixa operacao 14 incluido nota fiscal e ponto de expedicao incluido mesmo validaï¿½ï¿½o para lancamento/financeiro/Copias de recibos/Fornecedores. (cod_033){2020}[11066]
+
+versao 2019 - v3.0.3 Rev. 11068 16/07/2019
+
+[BLUE SKY     ]M> v3.0.3 - 16/07/2019 - 1 - revisado - Lanzamientos/Compras..."Corregido para aceitar Compras: 'Nao Gravado/Gravado'... "   (cod_746){2016}[11068]
+
+versao 2019 - v3.0.3 Rev. 11066 15/07/2019
+
+[ELEGANCE     ]P> v3.0.3 - 15/07/2019 - 1 - alterado - Lanzamento/financeiro/caixa operacao 14 incluido nota fiscal e ponto de expedicao. (cod_033){2020}[11066]
+
+versao 2019 - v3.0.3 Rev. 11064 12/07/2019
+
+[BLUE SKY     ]M> v3.0.3 - 12/07/2019 - 1 - alterado - Lanzamientos/Compras..."Corregido para aceitar Compras: 'Nao Gravado/Gravado'... "   (cod_746){2016}[11064]
+
+versao 2019 - v3.0.3 Rev. 11057 29/06/2019
+
+[LOPPER       ]R> v3.0.3 - 29/06/2019 - 1 - revisado - Lanzamientos/Anular Boletas/Anular Boletas. revisado o desbloqueio. (cod_069){1991}[11057]
+
+versao 2019 - v3.0.3 Rev. 11056 27/06/2019
+
+[LOPPER       ]R> v3.0.3 - 27/06/2019 - 1 - revisado - Herramientas/Desbloqueio. revisado o desbloqueio. (cod_780){1991}[11056]
+[LOPPER       ]R> v3.0.3 - 27/06/2019 - 2 - revisado - Herramientas/Cierre diario. Verificado e corrigido  (cod_038){1991}[11056]
+
+versao 2019 - v3.0.3 Rev. 11054 24/06/2019
+
+[LOPPER       ]R> v3.0.3 - 24/06/2019 - 4 - incluido - Lanzamientos/VendaVirtual. Conforme vai realizando a venda vai bloqueando os produtos. (xhbs,cod_752,cod_780,cod_747,cod_779){1991}[11054]
+[LOPPER       ]R> v3.0.3 - 24/06/2019 - 3 - incluido - Herramientas/Mantenimiento/Desbloqueo Virtual. Modulo de desbloqueo de Produto (xhbs,cod_180,cod_780){1991}[11054]
+[LOPPER       ]R> v3.0.3 - 24/06/2019 - 2 - incluido - Herramientas/Cierre diario. Fazer Desbloqueo   (xhbs,cod_038){1991}[11054]
+[LOPPER       ]R> v3.0.3 - 24/06/2019 - 1 - incluido - Consulta/Saldo Fiscal(SHIFT-F8). F9 mostra qual usuario esta Bloqueando o produto e F5 mostra as Venda Virtual em aberto. (xhbs,cod_747){1991}[11054]
+
+versao 2019 - v3.0.3 Rev. 11053 20/06/2019
+
+[BLUE SKY INTL]M> v3.0.3 - 20/06/2019 - 1 - alterado - Lanzamientos/Financiero/Movimiento de Cajas/... Caja/ "Impressao Ticket Fiscal "... (cod_242){1990}[11053]
+
+versao 2019 - v3.0.3 Rev. 11046 10/06/2019
+
+[LOPPER       ]R> v3.0.3 - 10/06/2019 - 1 - revisado - Registro/Clientes. Quando cadastrado um cliente extrangeiro e coloca ID hifen"-" colocado opcao para nao tirar. (cod_008){1986}[11046]
+
+versao 2019 - v3.0.3 Rev. 11044 07/06/2019
+
+[LOPPER       ]R> v3.0.3 - 07/06/2019 - 1 - incluido - Lanzamientos/Compras. Quando opcao (habilita lopper) estiver marcado ira aparecer timbrado em vez de despacho. (cod_746){1974}[11044]
+[LOPPER       ]R> v3.0.3 - 07/06/2019 - 3 - incluido - Registro/Productos/Mercadoria. Revisado o codigo para aparecer o codigo do produto no canto superior da tela. (cod_005){1982}[11044]
+
+versao 2019 - v3.0.3 Rev. 11042 05/06/2019
+
+[LOPPER       ]R> v3.0.3 - 05/06/2019 - 1 - incluido - Lanzamientos/Ventas/Venda Virtual. Nï¿½o permitir vender saldo negativo. (cod_752){1976}[11042]
+[LOPPER       ]R> v3.0.3 - 05/06/2019 - 2 - incluido - Lanzamientos/Anular Boletas e Financiero/Lanzamento caixa. Quando processar no caixa nao mostrar boletas. (vendas virtual). (cod_069,cod_766){1975}[11042]
+[LOPPER       ]R> v3.0.3 - 05/06/2019 - 3 - incluido - Lanzamientos/Compras. Verificado e corrigo quando escolhe opcao importacao nao mostrar timbrado no cabecario, pois tem que ser preenchido no rodape. (cod_746){1974}[11042]
+
+versao 2019 - v3.0.3 Rev. 11040 05/06/2019
+
+[HILL         ]P> v3.0.3 - 05/06/2019 - 1 - incluido - Caixa Impressï¿½o de nota fiscal Ticket Fiscal. atualizar os dados fiscais.(cod_242){1972}[11040]
+
+versao 2019 - v3.0.3 Rev. 11039 04/06/2019
+
+[ELEG         ]P> v3.0.3 - 04/06/2019 - 2 - incluido - Lancamentos/Financeiro/Caja fechado a versï¿½o do TOTEM processando arquivos JSON.(cod_057)[11039]
+[             ]P> v3.0.3 - 04/06/2019 - 1 - revisado - Revisado alguns codigos TRY com finalizacao END TRY. (cod_038,setkey,errorsys){}{11039}
+
+versao 2019 - v3.0.3 Rev. 11037 03/06/2019
+
+[ELEG         ]P> v3.0.3 - 03/06/2019 - 2 - incluido - Lancamentos/Financeiro/Caja incluido processar nota por Totten Json. e nï¿½o mais XML. (cod_057,httpcln){1957}[11037]
+[             ]P> v3.0.3 - 03/06/2019 - 1 - revisado - Informes/Movimento Diario/Ventas/Ventas quando usuario nï¿½o tem acesso a alguns campos e manda para xls estava congelando.(cod_595,cod_093,cod_057,httpcln){}[11037]
+
+versao 2019 - v3.0.3 Rev. 11036 30/05/2019
+
+[SHOPPING HILL]R> v3.0.3 - 30/05/2019 - 1 - alterado - Informes/Financeiro/Valor de caja/Valor efectivo de caja. Foi verificado e corrigido estava gerando erro. (cod_131){1970}[11036]
+
+versao 2019 - v3.0.3 Rev. 11033 29/05/2019
+
+[LOPPER       ]R> v3.0.3 - 28/05/2019 - 1 - alterado - Lanzamientos/Compras. Foi revisado quando inserir produto o custo do produto e em guarani e converte para dolar. (cod_746){1968}[11033]
+
+versao 2019 - v3.0.3 Rev. 11031 28/05/2019
+
+[LOPPER       ]M> v3.0.3 - 28/05/2019 - 1 - alterado - Lanzamientos/Compras... 'Correcao na impressao o Valor Gravadas'   . (cod_276){1969}[11031]
+
+
+versao 2019 - v3.0.3 Rev. 11028 27/05/2019
+
+[LOPPER       ]R> v3.0.3 - 27/05/2019 - 1 - incluido - Lanzamiento/Anular Boletas/Anular Boletas. Revisado nota operacao -1. (cod_069){1961}[11028]
+[LOPPER       ]R> v3.0.3 - 27/05/2019 - 2 - incluido - Consultas/Saldo Fiscal. Revisado busca. (cod_747){1963}[11028]
+
+versao 2019 - v3.0.3 Rev. 11027 25/05/2019
+
+[LOPPER       ]R> v3.0.3 - 25/05/2019 - 1 - incluido - Lanzamiento/Anular Boletas/Anular Boletas. Adicionado para mostrar e cancelar op -1 venda virtual . (cod_069){1961}[11027]
+
+versao 2019 - v3.0.3 Rev. 11026 24/05/2019
+
+[LOPPER       ]R> v3.0.3 - 24/05/2019 - 1 - incluido - Pedidos/Venta Virtual. Venta virtual foi colocado opciï¿½n para colocar 'CALCULA NOTA %'. (xhbs,cod_010,cod_752){1960}[11026]
+[LOPPER       ]R> v3.0.3 - 24/05/2019 - 2 - incluido - Consultas/Analisis Comparativo/Ventas del dï¿½a por Boletas. Foi colocado para mostrar venta virtual(op -1). (cod_066){1962}[11026]
+[LOPPER       ]R> v3.0.3 - 24/05/2019 - 3 - incluido - Consultas/Saldo Fiscal. Adicionado Pressiona tecla ALT+F8 opcao ordenar por(Codigo,descricao,referencia).  (cod_747){1963}[11026]
+[LOPPER       ]R> v3.0.3 - 24/05/2019 - 4 - incluido - Consultas/Saldo Fiscal. Criado tela na parte superior para aparecer o Stocke Gravado, Stocke Exenta. (xhbs,cod_010,cod_747){1964}[11026]
+
+versao 2019 - v3.0.3 Rev. 11024 24/05/2019
+
+[BLUE SKY     ]M> v3.0.3 - 24/05/2019 - 1 - alterado - Lanzamientos/Financeiro/Movimiento de Cajas.'Impressao de Fiscal Ticket'  .(cod_242){1959}[11024]
+
+versao 2019 - v3.0.3 Rev. 11018 09/05/2019
+
+[ELEGANCIA    ]P> v3.0.3 - 09/05/2019 - 1 - revisado - Fechamento diario. Revisado o saldo por Deposito e validar se nï¿½o tem produto,cliente ou fornecedor com codigo zero.(cod_038){}[1018]
+
+versao 2019 - v3.0.3 Rev. 11015 06/05/2019
+
+[ELEGANCIA    ]R> v3.0.3 - 06/05/2019 - 1 - revisado - Informes/Financiero/Margen de Ganancia/Ganancia Comparacao de Venta Vendedor. Revisado o relatorio nao estava imprimindo correto.(cod_777){1949}[11015]
+
+versao 2019 - v3.0.3 Rev. 11011 25/04/2019
+
+[ELEGANCIA    ]P> v3.0.3 - 25/04/2019 - 1 - incluido - Consulta Pacote. Quando nï¿½o tiver habilitado Ticket por Senha. o TAB serï¿½ para dar baixa no pacote atraves do leitor.(cod_154,cod_157,cod_227){1945}[11011]
+[ELEGANCIA    ]P> v3.0.3 - 25/04/2019 - 1 - incluido - Lancamento/Caixa quando cobrar operacao 1 e tiver discposito para ticket de venda. imprimir tiquet.(cod_057){1945}[11011]
+
+versao 2019 - v3.0.3 Rev. 10962 24/04/2019
+Obs: XDADOS
+
+[ELEGANCIA    ]P> v3.0.3 - 24/04/2019 - 1 - incluido - Incluido dispositivo por caixa para imprimir ticket com codigo de barras na nota quando cobra no caixa.(cod_531,cod_057,xhbs){}
+
+versao 2019 - v3.0.3 Rev. 10962 28/02/2019
+
+[ELEGANCIA    ]P> v3.0.3 - 28/02/2019 - 4 - alterado - Informes/Stocke/Movimento Diario/Ganancia Comparaï¿½ï¿½o de Venda Vendedor e Cliente incluido acessos.(cod_777,cod_778,cod_214,cod_184,xhbs){1893}[10962]
+[ELEGANCIA    ]P> v3.0.3 - 27/02/2019 - 3 - alterado - Informes/Stocke/Movimento diario/Ventas/Ventas por Boleta/ Incluido buscar boleta fiscal da operacao -1 (cod_419){1894}[10961]
+[ELEGANCIA    ]P> v3.0.3 - 26/02/2019 - 2 - alterado - Informes/Clientes/Faturacion cliente ordenado por valor maior para menor.(cod_620){1892}[10958]
+[ELEGANCIA    ]P> v3.0.3 - 26/02/2019 - 1 - incluido - Informes/Fornecedores/Extracto resumido opcao para enviar para xls.(cod_100){1891}[10957]
+
+versao 2019 - v3.0.3 Rev. 10949 20/02/2019
+
+[ELEGANCIA    ]P> v3.0.3 - 08/02/2019 - 1 - revisado - Informes/Clientes/Boletas por cliente.(cod_253,cod_214){}[10949]
+
+versao 2019 - v3.0.3 Rev. 10935 12/02/2019
+
+[ELEGANCIA    ]P> v3.0.3 - 08/02/2019 - 2 - revisado - Informes/Financeiro/Margem de ganancia/Ganancia Comparaï¿½ï¿½o de Venda Vendedor e cliente. alterado formula de calculo(cod_777,cod_778){1860}[10931]
+[ELEGANCIA    ]P> v3.0.3 - 11/02/2019 - 5 - revisado - Informes Acessos revisado acessos.{1857}[10935]
+
+versao 2019 - v3.0.3 Rev. 10934 11/02/2019
+
+XDADOS novos acessos.
+
+[ELEGANCIA    ]P> v3.0.3 - 11/02/2019 - 5 - revisado - Informes Acessos revisado acessos.{1857}[10934]
+[ELEGANCIA    ]P> v3.0.3 - 11/02/2019 - 4 - alterado - Consulta/Shift_F8/F7 separado acesso do shift_f4.(cod_747){1870}[10933]
+[ELEGANCIA    ]P> v3.0.3 - 11/02/2019 - 3 - revisado - Infomes/Clientes/Produtos por clientes Filtro sintetico nï¿½o estava correto. revisado.(cod_126){1861}[10932]
+[ELEGANCIA    ]P> v3.0.3 - 08/02/2019 - 2 - alterado - Informes/Financeiro/Margem de ganancia/Ganancia Comparaï¿½ï¿½o de Venda Vendedor e cliente. alterado formula de calculo(cod_777,cod_778){1860}[10931]
+[ELEGANCIA    ]P> v3.0.3 - 05/02/2019 - 1 - incluido - Infomes/Financeiro/Margem Ganancia/Ranking de Produto incluido filtro grupo por marca.(cod_093){1858}[10930]
+
+versao 2019 - v3.0.3 Rev. 10929 04/02/2019
+
+[ELEGANCIA    ]P> v3.0.3 - 04/02/2019 - 1 - incluido - Informes/Movimento diario/Ventas e Financeiro/Margem de ganancia inclido acessos separados.(cod_086,cod_126,cod_124,cod_184,cod_309,cod_356){1857}[10929]
+
+versao 2019 - v3.0.3 Rev. 10924 31/01/2019
+
+[IMPEX        ]R> v3.0.3 - 31/01/2019 - 1 - revisado - Registro/Categoria e Registro/Marca. Revisado a rotina de deletar (xhbs,cod_036,cod_417){1840}[10924]
+
+versao 2019 - v3.0.3 Rev. 10893 09/01/2019
+
+[NONE         ]P> v3.0.3 - 09/01/2019 - 1 - revisado - Consulta/Gereciar guias. estava com sistem ade cor antigo.(cod_066){}[10893]
+
+versao 2018 - v3.0.3 Rev. 10883 20/12/2018
+
+[ELEGANCIA    ]P> v3.0.3 - 20/12/2018 - 1 - incluido - Informes/Financeiro/Margem de Ganancia/Margen Ganancia Comparacao de Ventas Cliente.(cod_075,cod_184){1754}[10883]
+
+versao 2018 - v3.0.3 Rev. 10863 30/11/2018
+
+[ELEGANCIA    ]P> v3.0.3 - 30/11/2018 - 1 - incluido - Informes/Financeiro/Margem de Ganancia/Margen Ganancia Comparacao de Ventas vendedor. (cod_075,cod_184){1754}[10863]
+[ELEGANCIA    ]P> v3.0.3 - 30/11/2018 - 1 - revisado - Infores/clientes/Faturacion por clientes.(cod_620){1755}[10863]
+
+versao 2018 - v3.0.3 Rev. 10855 26/11/2018
+
+[VICTORIA IMPE]P> v3.0.3 - 26/11/2018 - 3 - revisado - Informes/Stoque/Tempo Stoque. adicionado filtro para ordenar por dias compra/venda.(cod_519){1724}[10855]
+
+versao 2018 - v3.0.3 Rev. 10850 21/11/2018
+
+[VICTORIA IMPE]P> v3.0.3 - 21/11/2018 - 3 - adicionado - Informes/Stoque/Tempo Stoque. adicionado filtro para ordenar por dias compra/venda.(cod_519){1724}[10850]
+[VICTORIA IMPE]P> v3.0.3 - 21/11/2018 - 2 - adicionado - Infomes/Stocke/Cantidad Minima/adiconado filtro.(cod_106){1724}[10850]
+[VICTORIA IMPE]P> v3.0.3 - 21/11/2018 - 1 - adicionado - Consulta/Monitor Stoque Minimo adiconado filtro.(cod_119){1724}[10850]
+
+versao 2018 - v3.0.3 Rev. 10841 10/11/2018
+
+[IMPEX        ]M v3.0.3 - 10/11/2018  - 1 - alterado -  Consulta/Destaca produto de verde para rosa.{}[10841]
+
+versao 2018 - v3.0.3 Rev. 10830 25/10/2018
+[IMPEX        ]M v3.0.3 - 25/10/2018  - 1 - alterado - Consultas/Monitor Stock Minimo.'padrao: Informe/Stock/Cantidad Minima '  .(cod_519){1680}[10830]
+
+versao 2018 - v3.0.3 Rev. 10829 23/10/2018
+[IMPEX        ]M v3.0.3 - 23/10/2018  - 1 - alterado - Consultas/Monitor Stock Minimo.'Correcao F3 '                                         .(cod_519){1680}[10829]
+[IMPEX        ]M v3.0.3 - 23/10/2018  - 1 - alterado - Informes/Stock/Tiempo en Stock. 'adicionar/coluna  (Ult.Dt.Compra/Venda e Nos.Dias) ' .(cod_106){1680}[10829]
+
+versao 2018 - v3.0.3 Rev. 10828 22/10/2018
+[IMPEX        ]M v3.0.3 - 22/10/2018  - 1 - alterado - Consultas/Monitor Stock Minimo.'adicionar filtro de proveedor'       .(cod_519){1680}[10828]
+
+versao 2018 - v3.0.3 Rev. 10813 08/10/2018
+
+[IMPEX        ]M v3.0.3 - 08/10/2018  - 1 - incluido - Informes/Stock/Cantidad minima...'adicionar filtro de proveedor'     .(cod_119){1680}[10813]
+[IMPEX        ]M v3.0.3 - 08/10/2018  - 1 - incluido - Registros/Produtos/Marcas . 'Nao deletar se tiver relacionada no produto'     .(cod_417){1680}[10813]
+[IMPEX        ]M v3.0.3 - 08/10/2018  - 1 - incluido - Registros/Produtos/Categorias. 'Nao deletar se tiver relacionada no produto'  .(cod_036){1680}[10813]
+[IMPEX        ]M v3.0.3 - 08/10/2018  - 1 - incluido - Consultas/Monitor Stock Minimo.'adicionar filtro de proveedor'       .(cod_519){1680}[10813]
+
+versao 2018 - v3.0.3 Rev. 10784 17/09/2018
+
+[IMPEX        ]R v3.0.3 - 17/09/2018  - 1 - revisado - Informes/Stock/Tiempo em Stock. Quando vamos tirar um informe de tiempo en stock esta dando um erro. Esse erro so acontece com a versao ADS10. (cod_106){1667}[10784]
+
+[XDADOS]
+
+[IMPEX        ]P v3.0.3 - 06/09/2018  - 1 - incluido - Campo pedGereEti para ser usado no sistema de impressao de codigo de barras (barrasNovo_015)
+
+versao 2018 - v3.0.3 Rev. 10770 31/08/2018
+
+[ELEGANCIA    ]P v3.0.3 - 22/08/2018  - 1 - revisado - Consulta/Stocke/ENTER/SPACE para visualizar os custos + mascara. acesso ac_con_488.(cod_213,cod_023,xhbs){}[10764]
+
+versao 2018 - v3.0.3 Rev. 10767 24/08/2018
+
+[ELEGANCIA    ]R v3.0.3 - 24/08/2018  - 2 - incluido - Lancamento/Financeiro/caixa/quando imprime nota fiscal. Foi verificado e corrigido quando emite nota fiscal o sistema ficava travado.(cod_749){}[10767]
+
+versao 2018 - v3.0.3 Rev. 10764 22/08/2018
+
+[ELEGANCIA    ]P v3.0.3 - 22/08/2018  - 2 - incluido - Consulta/Stocke/ENTER/SPACE para visualizar os custos + mascara. acesso ac_con_488.(cod_213,cod_023,xhbs){}[10764]
+[ELEGANCIA    ]P v3.0.3 - 22/08/2018  - 1 - incluido - Propriedade do usario. Permitido usar mascaras mesmo quando abajo custo.(cod_228,cod_221,cod_050){1644}[10764]
+
+versao 2018 - v3.0.3 Rev. 10761 20/08/2018
+
+[VICTORIA IMPE]P v3.0.3 - 20/08/2018  - 1 - revisado - Lancamento/Vendas/Revisado quando tem produtos com 1.5 iva(cod_050){1632}[10761]
+
+versao 2018 - v3.0.3 Rev. 10754 13/08/2018
+
+[ELEGANCIA    ]R v3.0.2 - 13/08/2018  - 1 - incluido - Informes/Fiscales/Ventas/Ventas Fiscales. Adicionar um filtro "cliente", se deixar em branco(0) imprime normal se colocar codigo do cliente imprime somente o cliente  .(cod_262){1640}[10754]
+
+versao 2018 - v3.0.3 Rev. 10753 13/08/2018
+
+[VICTORIA     ]P v3.0.2 - 13/08/2018  - 1 - revisado - Lancamento/Financeiro/caixa/quando processa operacao3 estava jogando valor do iva como credito nas devoluï¿½oes com credito de cliente.(cod_057){1632}[10753]
+
+versao 2018 - v3.0.3 Rev. 10744 06/08/2018
+
+[LONGWAY      ]P v3.0.2 - 06/08/2018  - 1 - revisado - Impressï¿½o de Kit na nota fiscal. (cod_343){1604}[10744]
+
+versao 2018 - v3.0.3 Rev. 10736 02/08/2018
+
+[BESS         ]P v3.0.2 - 03/08/2018  - 1 - revisado - Nota fiscal quando imprime nota de dias anterriores estava saindo numero 0000.(cod_330){1601}[10733. (cod_749){1609}[10736]
+
+versao 2018 - v3.0.3 Rev. 10734 02/08/2018
+
+[LONGWAY      ]P v3.0.2 - 02/08/2018  - 1 - revisado - 
+
+versao 2018 - v3.0.3 Rev. 10733 02/08/2018
+
+[LONGWAY      ]P v3.0.2 - 02/08/2018  - 3 - revisado - Revisado error log.{1619,1617,1618}[10733]
+[LONGWAY      ]P v3.0.2 - 02/08/2018  - 2 - revisado - Informes/Financeiro/ Resumem General e Balance financeiro. Incluido opcao Iva. (cod_418,cod_270){1604}[10733]
+[LONGWAY      ]P v3.0.2 - 02/08/2018  - 1 - revisado - Impressï¿½o de Kit na nota fiscal. (cod_343){1604}[10733]
+
+versao 2018 - v3.0.3 Rev. 10725 24/07/2018
+
+[FELA         ]M v3.0.2 - 24/07/2018  - 1 - incluido -  Herramientas/Administrador/Empresas/Ventas.."Venda visualiza o Preco B"  . (xhbs,cod_010,){1585}[10725]
+[FELA         ]M v3.0.2 - 24/07/2018  - 1 - incluido -  Lanzamientos/Ventas/..."visualizar o preco B"                            . (cod_50,){1585}[10725]
+
+
+versao 2018 - v3.0.3 Rev. 10724 24/07/2018
+
+[BESS         ]P v3.0.2 - 24/07/2018  - 1 - revisado - Error Log Bess. (cod_525,cod_330){1614}[10724]
+
+versao 2018 - v3.0.3 Rev. 10717 20/07/2018
+
+[BESS         ]P v3.0.2 - 20/07/2018  - 1 - revisado - Error log Nota fiscal. (cod_749){1609}[10717]
+
+versao 2018 - v3.0.3 Rev. 10716 20/07/2018
+Obs: XDADOS
+
+[BESS         ]P v3.0.2 - 20/07/2018  - 1 - revisado - Revisado alteracoes de mantis {1601} trasido de siga.net para siga.nx. (cod_050,cod_055,cod_057,cod_069,cod_070,cod_221,cod_228,cod_330,cod_525,xhbs){1601}[10716]
+
+versao 2018 - v3.0.3 Rev. 10710 16/07/2018
+
+[ELEGANCIA    ]P v3.0.2 - 16/07/2018  - 1 - revisado - Lancamento/Pedidos Validaï¿½ï¿½o da mascara no custo do produto.(cod_050){}[10710]
+
+versao 2018 - v3.0.3 Rev. 10708 13/07/2018
+
+[             ]P v3.0.2 - 13/07/2018  - 1 - alterado - Consulta/Cliente opcao para mostrar coluna cheque. antes usava select a cada mudanï¿½a no browse agora so no inicio.(cod_18){}[10708]
+
+versao 2018 - v3.0.3 Rev. 10685 04/07/2018
+
+[ByDubai      ]P v3.0.2 - 04/07/2018  - 1 - revisado - Herramientas/Administracion/Configuracion ByDuBai. (cod_010){1570}[10685]
+
+versao 2018 - v3.0.3 Rev. 10671 26/06/2018
+
+[ByDubai      ]P v3.0.2 - 26/06/2018  - 1 - revisado - Herramientas/Administracion/Configuracion ByDuBai. (cod_010){1570}[10671]
+
+versao 2018 - v3.0.3 Rev. 10663 19/06/2018
+
+[VICTORIA     ]P v3.0.3 - 19/06/2018  - 1 - revisado - Lancamentos/ByDubay revisado nï¿½o estava imprimindo nem processando as notas. com F5. (cod_889){1570}[10663]
+
+versao 2018 - v3.0.3 Rev. 10655 13/06/2018
+OBS: XDADOS
+
+[VICTORIA     ]P v3.0.3 - 13/06/2018  - 1 - revisado - Lancamentos/ByDubay revisado F5 confirma lancamentos. (cod_889,xhbs){1567}[10655]
+
+versao 2018 - v3.0.3 Rev. 10654 12/06/2018
+
+[             ]P v3.0.3 - 12/06/2018  - 1 - revisado - Revisado vendas pede gerente com opcao de custo aAdicionaCusto errado correto e nAdicionaCusto.(cod_050){}[10654]
+
+versao 2018 - v3.0.3 Rev. 10648 08/06/2018
+
+[VICTORIA     ]P v3.0.3 - 08/06/2018  - 1 - revisado - Consulta/ByDubay  alterado sql a.produto=b.digito.(cod_889){1558}[10645] 
+
+versao 2018 - v3.0.3 Rev. 10635 30/05/2018
+
+[ELEGANCIA    ]P v3.0.3 - 30/05/2018  - 1 - revisado - Informes/Produtos/Lista produto revisado Error log. {1550}[10635]
+
+versao 2018 - v3.0.3 Rev. 10624 25/05/2018
+
+[ByDubai      ]P v3.0.3 - 25/05/2018  - 1 - revisado - Lancamento ByDuby. erros nos selects. {1547}[10625]
+
+versao 2018 - v3.0.3 Rev. 10621 22/05/2018
+
+[ELEGANCIA    ]P v3.0.2 - 22/05/2018  - 1 - revisado - Consulta/Shift_f4. F4 em cima do produto ele chama xsis105.cfg que e a direï¿½ï¿½o do banco de dados que ele vai ver os custos do outro sistema. (cod_022){1543}[10621]
+
+versao 2018 - v3.0.3 Rev. 10620 22/05/2018
+
+[ELEGANCIA    ]P v3.0.2 - 22/05/2018  - 1 - revisado - Lancamento/Pedidos/error log.(cod_050){1542}[10620] 
+
+
+versao 2018 - v3.0.3 Rev. 10618 21/05/2018
+
+[ELEGANCIA    ]P v3.0.2 - 21/05/2018  - 1 - revisado - Lancamento/Pedidos Validaï¿½ï¿½o da mascara no custo do produto.(cod_050){}[10618]
+
+versao 2018 - v3.0.3 Rev. 10611 21/05/2018
+
+[GERAL        ]P v3.0.2 - 21/05/2018  - 1 - revisado - Validaï¿½ï¿½o do sistema para consulta. Alguma sistuaï¿½ï¿½o ainda desabilitava o cierre diario e o logOn.(cod_015,sistema){}[10611]
+
+versao 2018 - v3.0.3 Rev. 10610 18/05/2018
+XDADOS: ops apagar manualmente o errolog.hbf
+
+[ELEGANCIA    ]P v3.0.2 - 18/05/2018  - 2 - revisado - Quando cria arquivo errolog. nï¿½o estava indo pro dicionario de dados. 
+[ELEGANCIA    ]P v3.0.2 - 18/05/2018  - 1 - revisado - Lancamento/Pedidos Validaï¿½ï¿½o da mascara no custo do produto.(cod_050){}[10607]
+
+versao 2018 - v3.0.3 Rev. 10601 17/05/2018
+
+[GERAL        ]P v3.0.3 - 17/05/2018  - 1 - revisado - 
+
+versao 2018 - v3.0.3 Rev. 10599 16/05/2018
+
+[GERAL        ]P v3.0.2 - 16/05/2018  - 1 - revisado - Consulta/Boleta operacao -7 alterar fornecedor.(cod_075){1534}[10599]
+
+versao 2018 - v3.0.2 Rev. 10584 11/05/2018
+
+[GERAL        ]P v3.0.2 - 11/05/2018  - 1 - revisado - Validaï¿½ï¿½o do sistema para consulta. Alterado regra para pegar tambï¿½m o vencimento do sistema para sistema que ja tenha serial.(cod_015,sistema){}[10584]
+
+versao 2018 - v3.0.2 Rev. 10579 07/05/2018
+
+[ELEGANCIA    ]P v3.0.2 - 07/05/2018  - 1 - revisado - Consuta/Shift+f4 mascara custos revisado quando nï¿½o tiver mascara selecionada.(cod_243){1483}[10579]
+
+versao 2018 - v3.0.2 Rev. 10565 26/04/2018
+XDADOS
+
+[ByDubai      ]P v3.0.2 - 26/04/2018  - 2 - incluido - Herramientas/Administracion/Recalcular digito. recalcula novo campo digito na fil010. (cod_287){1518}[10565]
+
+versao 2018 - v3.0.2 Rev. 10563 26/04/2018
+
+XDADOS
+[ByDubai      ]P v3.0.2 - 26/04/2018  - 2 - incluido - Herramientas/Administracion/Recalcular digito. recalcula novo campo digito na fil010. (cod_287){1518}[10563]
+[ByDubai      ]P v3.0.2 - 26/04/2018  - 2 - incluido - Lancamento/ByDubai incluido novo modulo trazido da agilmaster.(cod_010,cod_212,cod_010,cod_889){1516}[0563]
+
+versao 2018 - v3.0.2 Rev. 10557 23/04/2018
+XDADOS
+
+
+[ByDubai      ]P v3.0.2 - 23/04/2018  - 2 - incluido - Incluido campos na fil120 (Jr) {1515} [10557]
+[ELEGANCIA    ]P v3.0.2 - 23/04/2018  - 1 - alterado - Ferramentas/Autorizaï¿½ï¿½o e Lancamento/Pedidos. Quando marcado mascaras 1 e 2 no sistema. (cod_050,cod_228){1483}[10557]
+
+versao 2018 - v3.0.2 Rev. 10547 12/04/2018
+Obs: XDADOS
+
+[ELEGANCIA    ]P v3.0.2 - 12/04/2018  - 1 - alterado - Ferramentas/Autorizaï¿½ï¿½o. Quando estiver habilitado o modulo "mascara custo 1 e 2". O custo para o gerente na autorizaÃ§Ã£o vai ser o custo do gerente e nao o custo do produto. (cod_228){1483}[10547]
+[VITORIA IMPEX]P v3.0.2 - 12/04/2018  - 1 - incluido - Incluido arquivos para ecomerce. (xhbs,dats){1495}[10547]
+
+versao 2018 - v3.0.2 Rev. 10542 06/04/2018
+
+[JOMO        ]P v3.0.2 - 06/04/2018  - 1 - revisado - Lancammento/Compra Fiscal. No rodape o desconto estava validando pela coluna preï¿½o e nao pela total nota. (cod_746){1492}[10542]
+[            ]P v3.0.2 - 06/04/2018  - 1 - revisado - Lancamento/Financeiro/Caixa operacao 1 e TAB para totem estava valindo o produto virtual.(cod_057){}[10541]
+[ELEGANCIA   ]P v3.0.2 - 06/04/2018  - 1 - revisado - Lancamento/Financeiro/Caixa. Quando processa nota de compra. E atualiza o saldo fiscal. nï¿½o estava tomando em conta saldo negativo com isso o custo fiscal ficaba errado .(cod_057){1479}[10541]
+
+versao 2018 - v3.0.2 Rev. 10537 02/04/2018
+
+[ELEGANCIA   ]P v3.0.2 - 02/04/2018  - 1 - incluido - Vendas e Consulta Custo com mascara incluido regra para para enviar o custo da mascara do  GERENTE quando tiver e opcao de mascara estiver ativada.(cod_350){1483}[10537]
+
+versao 2018 - v3.0.2 Rev. 10531 28/03/2018
+
+[ELEGANCIA   ]P v3.0.2 - 28/03/2018  - 1 - incluido - Vendas e Consulta Custo com mascara incluido regra na empresa para validar novas regras e regra antiga.(cod_023,cod_050){1483][10531]
+
+versao 2018 - v3.0.2 Rev. 10529 28/03/2018
+
+[ELEGANCIA   ]P v3.0.2 - 28/03/2018  - 1 - incluido - Informes/Cadastro de produto, propriedades de usarios e Vendas. Incluido a Mascara de Custo 2. Revisado Pois como ninguem usa como informado foi alterado as mascaras quando nao parcado procentage. nao mais vai ser adicionada ao custo. mais sim sera o custo.{1483}(cod_391,cod_149,cod_023,cod_050)[10529]
+
+versao 2018 - v3.0.2 Rev. 10525 26/03/2018
+Obs: XDADOS
+
+[ELEGANCIA   ]P v3.0.2 - 26/03/2018  - 1 - incluido - Informes/Cadastro de produto, propriedades de usarios e Vendas. Incluido a Mascara de Custo 2,{1483}(cod_005,cod_023,cod_050,cod_149,cod_391)
+
+versao 2018 - v3.0.2 Rev. 10524 26/03/2018
+
+[ELEGANCIA   ]R v3.0.2 - 26/03/2018  - 1 - revisado - Informes/Fiscales/Hechauka/Libro de Invent.(Reg.Tur). Quando gerar o arquivo adicionado nome tipo -exenta, -gravado {1431} (cod_763,cod_774)[10524]
+
+versao 2018 - v3.0.2 Rev. 10520 21/03/2018
+
+[ELEGANCIA   ]P v3.0.2 - 21/03/2018  - 1 - revisado - revisado error LOG. Compra Fiscal. Totalizaï¿½ï¿½o das colunas. (cod_746){1478}[10520]
+[ELEGANCIA   ]P v3.0.2 - 21/03/2018  - 3 - revisado - revisado error LOG. Consulta saldo estoque com Consulta de boletas.(cod_075){1477}[10520]
+[ELEGANCIA   ]P v3.0.2 - 21/03/2018  - 2 - revisado - revisado error LOG. Venda quando valida preï¿½o. (cod_050){1476}[10520]
+[ELEGANCIA   ]P v3.0.2 - 21/03/2018  - 1 - revisado - revisado error LOG. na transferencia.(cod_055){1475}[10520]
+
+versao 2018 - v3.0.2 Rev. 10516 15/03/2018
+
+[ELEGANCIA   ]P v3.0.2 - 15/03/2018  - 1 - revisado - revisado error log.{}[10516]
+
+versao 2018 - v3.0.2 Rev. 10514 14/03/2018
+
+[ELEGANCIA   ]R v3.0.2 - 13/03/2018  - 1 - revisado - Consulta/Registro/Depositos. cancelado a criaï¿½ï¿½o da copia do deposito temporario e abrindo o arquivo padrao.(cod_002){}[10514]
+
+versao 2018 - v3.0.2 Rev. 10511 13/03/2018
+
+[ELEGANCIA   ]P v3.0.2 - 13/03/2018  - 1 - revisado - Varios error Log.{1462,1461,1463,1457}(cod_002,cod_023,cod_022,cod_105)[10511]
+
+versao 2018 - v3.0.2 Rev. 10509 13/03/2018
+
+[ELEGANCIA   ]R v3.0.2 - 13/03/2018  - 1 - revisado - Informes/Fiscales/Hechauka/Libro de Invent.(Reg.Tur). Foi revisado e corrigido{1431} (cod_774)[10509]
+
+versao 2018 - v3.0.2 Rev. 10506 09/03/2018
+
+[ELEGANCIA   ]R v3.0.2 - 09/03/2018  - 1 - revisado - Informes/Fiscales/Hechauka/Libro de Invent.(Reg.Tur). Foi revisado {1431} (cod_763,cod_774)[10507]
+
+versao 2018 - v3.0.2 Rev. 10506 09/03/2018
+
+[ELEGANCIA   ]R v3.0.2 - 09/03/2018  - 1 - revisado - Informes/Fiscales/Hechauka/Libro de Invent.(Reg.Tur). Foi criado um filtro chamado: 'TIPO PRODUTO'(TODOS'padrao',EXENTOS,GRAVADOS).Quando marcado opcao(Inventario Fiscal Mensual) {1431} (cod_763,cod_774)[10506]
+
+versao 2018 - v3.0.2 Rev. 10504 07/03/2018
+
+[ELEGANCIA   ]R v3.0.2 - 07/03/2018  - 1 - revisado - Informes/Fiscales/Hechauka/Libro de Invent.(Reg.Tur). Foi criado um filtro chamado: 'TIPO PRODUTO'(TODOS'padrao',EXENTOS,GRAVADOS) {1431} (cod_763)[10504]
+
+versao 2018 - v3.0.2 Rev. 10497 28/02/2018
+
+[ELEGANCIA   ]P v3.0.2 - 28/02/2018  - 1 - revisado - Revisado erro log.{} (cod_022,cod_050,cod_075,cod_239)[10497]
+
+versao 2017 - v3.0.2 Rev. 10487 20/02/2018
+
+[SIGA.NX     ]R v3.0.2 - 20/02/2018  - 1 - revisado - Verificado e corrigido error bkperrorlog quando utiliza XDADOS. (xhbs){   }[10487]
+
+versao 2017 - v3.0.2 Rev. 10484 19/02/2018
+
+[ELEGANCIA   ]R> 3.0.2  - 19/02/2018  - 1 - incluido - consulta de saldo fiscal SHIFT+F8. Criado uma opï¿½ï¿½o na empresa quando marcado inverta as colunas de custo medio em g$ com a coluna custo medio $(cod_747,xhbs){1408}[10484]
+
+versao 2017 - v3.0.2 Rev. 10475 13/02/2018
+
+[GERAL       ]P> 3.0.2  - 13/02/2018  - 1 - revisado - Consulta/Boletas. Error. ficou teste para errorlog.(cod_075){}[10475]
+
+versao 2017 - v3.0.2 Rev. 10462 06/02/2018
+
+[ELEGANCIA   ]P> 3.0.2  - 06/02/2018  - 1 - revisado - Herramienta/administrador/Error Log del Sistema.(cod_075,cod_287,cod_350,xhbs,errorsys.prg,leiame){1396}[10462]
+
+versao 2017 - v3.0.2 Rev. 10449 29/01/2018
+
+[ELEGANCIA   ]P> 3.0.2  - 29/01/2018  - 1 - revisado - Lancamento/Financeiro/Caixa/Impressï¿½o de boleta fiscal. Habilitado novamente a opcao de {Encambeï¿½ado} lembrar que pra NX haviamos desabilitados..(cod_749,cod_010){1331}[10449]
+
+versao 2017 - v3.0.2 Rev. 10444 26/01/2018
+
+[ELEGANCIA   ]P> 3.0.2  - 26/01/2018  - 4 - revisado - Informes/Fiscales/hechauka/Inventario. estava com bug. pois foi incluido cores no browse.(cod_763){}[10444]
+[ELEGANCIA   ]P> 3.0.2  - 26/01/2018  - 3 - revisado - Informes/Clientes/Extrato de cliente e extrato resumido.  Encontrado logica que nï¿½o estava sendo incluido no relatorio.(cod_070,cod_098){1375}[10444]
+[ELEGANCIA   ]P> 3.0.2  - 24/01/2018  - 2 - alterado - Consulta/Shift+f8 saldo fiscal. Incluida coluna custo medio fiscal em DOLARES. (cod_747){1372}[10441]
+[ELEGANCIA   ]P> 3.0.2  - 24/01/2018  - 1 - alterado - Consulta/Operacao 0 nota fiscal de venta. alterado para mostrar o lucro fiscal e a margem de lucro fiscal.(cod_075){1373}[10440]
+
+versao 2017 - v3.0.2 Rev. 10407 28/12/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 24/11/2017  - 1 - alterado - Informes/Clientes/Produto Cliente,Boleta por cliente/ revisado novo acesso Empresas.(cod_253){1287}[10407}
+
+versao 2017 - v3.0.2 Rev. 10399 18/12/2017
+
+[HP          ]P> 3.0.2  - 18/12/2017  - 1 - revisado - Lancamento/Financeiro/Caixa/F3/F8 impressao de nota fiscal incluido campo XDOLAR e XGUARANI. para marcar se nota foi impressa dolar ou guarani.(cod_340,cod_343,cod_749){1332}[10399]
+
+versao 2017 - v3.0.2 Rev. 10367 29/11/2017
+
+[GERAL       ]P> 3.0.2  - 05/12/2017  - 1 - revisado - Shift+f4 em cima de qualquer relatorio. Tela Vermelha.(cod_015){}[10378]
+
+versao 2017 - v3.0.2 Rev. 10367 29/11/2017
+
+[TOTEM       ]P> 3.0.2  - 29/11/2017  - 1 - revisado - Lancamento/Financeiro/Caixa/Bloqueado para que cliente juridico unipersonal nï¿½o seja feito totem.(cod_057){}[10367]
+
+versao 2017 - v3.0.2 Rev. 10359 25/11/2017
+
+[IMPEX       ]P> 3.0.2  - 25/11/2017  - 1 - revisado - Informes/Lancamento/Analisis Comparativa En la Ventas del dia por boletas.(cod_066){1263}[10359]
+
+versao 2017 - v3.0.2 Rev. 10358 24/11/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 24/11/2017  - 1 - alterado - Informes/Clientes/Produto Cliente,Boleta por cliente/Mov.Diario,Ventas.Separado Acessos. (cod_253,cod_126,cod_214,xhbs,cod_093){1287}[10358]
+
+versao 2017 - v3.0.2 Rev. 10354 22/11/2017
+
+[TOTEM       ]P> 3.0.2  - 17/11/2017  - 1 - revisado - Lancamento/Financeiro/Caixa/Revisado Jr. Revisou totem e log ssh.(cod_057){}[10354]
+
+versao 2017 - v3.0.2 Rev. 10348 17/11/2017
+
+[TOTEM       ]P> 3.0.2  - 17/11/2017  - 1 - revisado - Lancamento/Financeiro/Caixa/Revisado Jr. Revisou totem e log ssh.(cod_057){}[10348]
+
+versao 2017 - v3.0.2 Rev. 10337 14/11/2017
+
+[TOTEM       ]P> 3.0.2  - 15/11/2017  - 1 - revisado - Lancamento/Financeiro/Caixa/Revisado calculo do iva quando tras nota do Totem.(cod_057){}[10337]
+
+versao 2017 - v3.0.2 Rev. 10331 14/11/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 14/11/2017  - 1 - incluido - Informes/Fiscales/Inventario Mensual incluido campo Tipo CobraIva="S" gravado senao exenta(cod_774){1248}[10331]
+
+versao 2017 - v3.0.2 Rev. 10330 13/11/2017
+
+[HTTP LOG    ]P> 3.0.2  - 08/11/2017  - 1 - revisado - Ferramenta/Configuracao/Empresa opcao venta. Quando cobrar nota no caixa. enviar log para via http:(cod_057){}[10330]
+
+versao 2017 - v3.0.2 Rev. 10327 13/11/2017
+
+[GERAL       ]R> 3.0.2  - 13/11/2017 - 1 - revisado -  Problemas com Casas decimais em conta de Clientes e forncedores.(cod_057){1204}[10327]
+
+versao 2017 - v3.0.2 Rev. 10314 08/11/2017
+OBS: XDADOS
+
+[HTTP LOG    ]P> 3.0.2  - 08/11/2017  - 1 - incluido - Ferramenta/Configuracao/Empresa opcao venta. Quando cobrar nota no caixa. enviar log para via http:(cod_057,cod_010,xhbs){}[10314]
+
+
+versao 2017 - v3.0.2 Rev. 10286 31/10/2017
+
+OBS: XDADOS
+[ELEGANCIA   ]P> 3.0.2  - 31/10/2017  - 1 - alterado - Lancamento/Presupuesto alterado para que possa mesclar produtos tipo X e produto nï¿½o X. marcar opcao na opcao de venda. [Presup. Mescla Produto con X] (cod_050,cod_124,cod_010,xhbs){1220}[10286]
+
+versao 2017 - v3.0.2 Rev. 10272 26/10/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 26/10/2017  - 1 - revisado -  Informes/Fiscales/Hechauka/Revisado saldo anterior mensa. (cod_774){1086}[10272]
+
+versao 2017 - v3.0.2 Rev. 10267 24/10/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 24/10/2017  - 1 - revisado -  Informes/Fiscales/Hechauka/Inventario revisado SQLS e incluido ponto de expedicao na validacao da compra. (cod_774){1086}[10267]
+
+versao 2017 - v3.0.2 Rev. 10261 20/10/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 17/10/2017  - 1 - revisado -  Informes/Fiscales/Hechauka/Inventario revisado SQLS devolucao de compra. (cod_774){1086}[10261]
+
+versao 2017 - v3.0.2 Rev. 10250 17/10/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 17/10/2017  - 1 - revisado -  Informes/Fiscales/Hechauka/Inventario revisado SQLs. (cod_774){1086}[10250]
+
+versao 2017 - v3.0.2 Rev. 10249 16/10/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 16/10/2017  - 1 - revisado -  Informes/Fiscales/Hechauka/Inventario revisado SQLs. (cod_774){1086}[10249]
+
+versao 2017 - v3.0.2 Rev. 10247 13/10/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 13/10/2017  - 1 - revisado -  Informes/Fiscales/Hechauka/Inventario, opcao em configuracoes fiscais opcao "Inventario Fiscal Mensual".  para que o inventario possa ser Mensual ou semestral.(cod_763,cod_774,cod_010){1086}[10247]
+
+versao 2017 - v3.0.2 Rev. 10245 10/10/2017
+
+[KINGDON     ]P> 3.0.2  - 10/10/2017  - 1 - revisado -  Impressao de nota fiscal venda virtual pegar data da compra. ao inves de data da venda. (cod_749){1193}[10245]
+
+versao 2017 - v3.0.2 Rev. 10240 07/10/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 07/10/2017  - 4 - revisado -  Informes/Fiscales/Ventas/Ventas Fiscales. quando incluido dependendo do filtro nï¿½o incluia os custos fiscais. (cod_262){1174}[10240]
+
+versao 2017 - v3.0.2 Rev. 10236 05/10/2017
+
+OBS: XDADOS
+
+[ELEGANCIA   ]P> 3.0.2  - 05/10/2017  - 6 - incluido -  Consulta/Shift_f8 incluido coluna custo medio.(cod_747){1181}[10235]
+[ELEGANCIA   ]P> 3.0.2  - 05/10/2017  - 6 - incluido -  Lancamento/Caixa/shift_F3,F8 para imprimir venda virtual -1. opcao para validar se nota tem quantidade.(xhbs,cod_010,cod_766){1182}[10234]
+[ELEGANCIA   ]P> 3.0.2  - 05/10/2017  - 5 - revisado -  Lancamento/Financeiro/Cajas Registradas/Validaï¿½ï¿½o quando digita sequencia fiscal -1,-8(cod_310){1171}[10231]
+[ELEGANCIA   ]P> 3.0.2  - 04/10/2017  - 4 - revisado -  Informes/Fiscales/Ventas/Ventas Fiscales. quando incluido custofiscal estava estourando o custo medido fiscal.(cod_262){1174}{10229}
+[ELEGANCIA   ]P> 3.0.2  - 04/10/2017  - 3 - revisado -  Informes/Fiscales/Compras fiscales Incluido Timbrado.(cod_263){1167}[10228]
+[ELEGANCIA   ]P> 3.0.2  - 04/10/2017  - 2 - revisado -  Consulta Boleta/Operacao Zero. incluido operacao 7 e -7 para consultar.(cod_075){1167}[10228]
+[ELEGANCIA   ]P> 3.0.2  - 04/10/2017  - 1 - revisado -  Lancamneto/Compra/Compra Fiscal e Compra Timbrado alterado timbrado do rodape para o cabeï¿½aho.(cod_743,cod_746,cod_750){1167}[10228]
+
+versao 2017 - v3.0.2 Rev. 10219 28/09/2017
+
+[XXXXXXXX    ]P> 3.0.2  - 28/09/2017  - 1 - revisado - Informes/Exportar ibarra. Corrigidos campos.(cod_773){1133}[10219]
+
+versao 2017 - v3.0.2 Rev. 10218 28/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 28/09/2017  - 1 - revisado - Informes/Fiscal/Vendass/Ventas fiscales. quando incluir lucro fiscal estoura campo aumentado para de 10 para 17(cod_262){1174}[10218]
+
+versao 2017 - v3.0.2 Rev. 10206 25/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 23/09/2017  - 1 - incluido - Cadastro de Produto preï¿½os para o Totem revisado Mensagem do totem.(cod_005){1162}[10206]
+
+versao 2017 - v3.0.2 Rev. 10204 23/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 23/09/2017  - 2 - revidado - Lancamento/Fiscais/Resumen de movimento(Iva) Decreto 6649 nao separava iva 1.5 do gravado padrao.(cod_767){1164}[10204]
+[ELEGANCIA   ]P> 3.0.2  - 23/09/2017  - 1 - incluido - Cadastro de Produto preï¿½os para o Totem.(cod_005){1162}[10203]
+
+versao 2017 - v3.0.2 Rev. 10200 18/09/2017
+
+[ATLANTI     ]P> 3.0.2  - 02/09/2017  - 2 - revidado - Lancamento/Venta/Venta Virtual incluido F3. (cod_725){1020}[10200]
+[ELEGANCIA   ]P> 3.0.2  - 01/09/2017  - 1 - revidado - Informes/Fiscal/Compras Fiscales. Calcular o Iva 1.5 decreto  (cod_263){1151}[10200]
+
+versao 2017 - v3.0.2 Rev. 10189 18/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 01/09/2017  - 1 - revidado - Informes/Fiscal/Movimento produso fiscais.SQL estava com codigo da linguagem. (cod_755){1136}[10189]
+
+versao 2017 - v3.0.2 Rev. 10188 16/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 13/09/2017  - 3 - includio - Informes/Fiscales/Ventas. incluido filtro incluir lucro no relatorio.(cod_262){1085}[10188]
+[ELEGANCIA   ]P> 3.0.2  - 13/09/2017  - 2 - revisado - Separar negativo da margem de ganancia.(cod_093}{1139}[10188]
+[ELEGANCIA   ]P> 3.0.2  - 13/09/2017  - 1 - revisado - Sistema fiscal revisado, Devolucao atualizar saldo fiscal quando imprime nota fiscal e nao no caixa.{1136}[10188]
+
+versao 2017 - v3.0.2 Rev. 10176 13/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 13/09/2017  - 1 - revisado - Informes/Movi.diario/Ventas/Ventas. revisada filtro Lucro Negativo para que separa as margem negativa e totalize.(cod_095){1139}[10176]
+
+versao 2017 - v3.0.2 Rev. 10168 12/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 12/09/2017  - 1 - revisado -  Informes/Exportar data do filtro estava pegando operacao -1 .(cod_773){1133}[10168]
+
+versao 2017 - v3.0.2 Rev. 10165 11/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 11/09/2017  - 1 - revisado -  Informes/Exportar data do filtro estava pegando p.data quando que para operacao -1 deve ser datacompra.(cod_773){1133}[10165]
+
+versao 2017 - v3.0.2 Rev. 10163 11/09/2017
+
+[ELEGANCIA   ]P> 3.0.2  - 11/09/2017  - 1 - revisado -  Informes/Exportar Dados/ Ruc cliente estava com apenas 1 caracter. (cod_773){1133}[10163]
+
+versao 2017 - v3.0.2 Rev. 10162 09/09/2017
+
+Obs: XDADOS
+
+[ELEGANCIA   ]P> 3.0.2  - 09/09/2017  - 3 - alterado - Consulta/Saldo estoque E por Deposito. alterado para pegar 3 cores. "Promocao,Destaproduto,BlackFriday" (cod_022){1139}[10161]
+[ELEGANCIA   ]P> 3.0.2  - 09/09/2017  - 2 - incluido - Cadastro de Produto incluido campo para destar a linha na consulta de cliente e mais um campo para BlackFriday. (cod_019,cod_022,xhbs,cod_005){1139}[10161]
+[ELEGANCIA   ]P> 3.0.2  - 09/09/2017  - 1 - incluido - Infoserve/Exportar/Dados fiscales.(cod_773,opcoes,sistema,xhbs){1133}[10158]
+
+versao 2017 - v3.0.2 Rev. 10147 30/08/2017
+
+[GERAL       ]P> 3.0.2  - 30/08/2017  - 1 - revisado - Lancamento/Financeiro/Caixa foi encontrado um BUG ainda nï¿½o percebido pelos clientes quando faz a transferencia de moedas "Robert" achou enquanto trabalhava em outro erro.(cod_057){}[10147]
+
+versao 2017 - v3.0.2 Rev. 10126 16/08/2017
+
+[GERAL       ]P> 3.0.2  - 16/08/2017  - 1 - revisado - Lancamento/Pedidos cancelado F3 no cabeï¿½alho "alterar nota de venda". Pois na Nx e Nave usa o sistema de grupo de deposito ainda tem sistema de decreto 6649 que tambem deve ser revisto com essa funcionalide funcionar. (cod_050){}[10126]
+
+versao 2017 - v3.0.2 Rev. 10111 07/08/2017
+
+[GERAL       ]P> 3.0.2  - 07/08/2017  - 1 - revisado - Ferramentas/Admini./Registro de caixa. quando sai da rotina nï¿½o e nï¿½o ter permissoes linux para ver a pastar do sistema. apaga todos  os caixas.(cod_310){919}[10111]
+
+versao 2017 - v3.0.2 Rev. 10090 20/07/2017
+
+[DECRETO     ]P> 3.0.2  - 20/07/2017  - 1 - revisado - Informes/Fiscales/Hechauka. Livro de Compra e Venta. Incluido o Iva 1.5 do decreto 6649.(cod_756,cod_762){}[10090]
+									  ]
+versao 2017 - v3.0.2 Rev. 10068 28/06/2017
+
+[GERAL       ]P> 3.0.2  - 28/06/2017  - 2 - revisado - Lancamento/Compras F3 na compra nï¿½o estava permitindo editar operacao e nota para poder optar entre operacao 21  e 7 .(cod_746,cod_047){}[10068]
+[DECRETO     ]P> 3.0.2  - 28/06/2017  - 1 - revisado - Informes/Fiscales/Ventas Fiscales e resumem de iva. totalizar ja convertido para moeda de impressï¿½o.(cod_262,cod_428){}[10066]
+
+versao 2017 - v3.0.2 Rev. 10035 14/06/2017
+
+[BESS        ]P> 3.0.2  - 14/06/2017  - 1 - revisado - Lancamento/Pedidos/Venta e venta virtual (cod_749){}[10035]
+
+versao 2017 - v3.0.2 Rev. 10033 13/06/2017
+
+[BESS        ]P> 3.0.2  - 13/06/2017  - 1 - revisado - Lancamento/Compras quando traz uma solicitacao de compra esta com erro no numero de elemento.(cod_746){}[10033]
+
+versao 2017 - v3.0.2 Rev. 10029 07/06/2017
+
+[GERAL       ]P> 3.0.2  - 12/06/2017  - 2 - revisado - Lancamento/Financeiro/Caixa/Alt_f3/F8 Imprimir nota fiscal da venda virtual(-1) esta com desvios da nota fiscal padrao.(cod_050,cod_749,cod_766){}[10029]
+[DECRETO     ]P> 3.0.2  - 08/06/2017  - 1 - revisado - Lancamento/Compras/ F3 incluido decreto e rodape da compra. Despesas a Vista sobreponto.(cod_047,cod_082,cod_726){960}[10018]
+
+versao 2017 - v3.0.2 Rev. 10009 07/06/2017
+
+[IMPEX     ]P> - 07/06/2017 - 1 - revisado - Lancamento/Compra quando usa F3 para trazer nota da solicitacao de compra ou alterar nota quando nï¿½o fiscal. implementado decreto 6649.(cod_047,cod_082,cod_746){987}[10009]
+
+versao 2017 - v3.0.2 Rev. 10001 05/06/2017
+
+[GERAL  ]P> - 05/05/2017 - 1 - revisado - Informes/Fiscales/Resumo de Iva. quando manda imprimir em guarani esta estourando tamanho do campo arquivo temporario.(cod_767){980}[10003]
+
+versao 2017 - v3.0.2 Rev. 10001 05/06/2017
+
+[DECRETO]P> - 05/06/2017 - 1 - revisado - enviar versï¿½o para ftp.
+
+versao 2017 - v3.0.2 Rev. 9984 29/05/2017
+
+[DECRETO]P> - 29/05/2017 - 1 - revisado - Informes/Fiscales/Devolucao de compra.  incluido decreto 6649 (cod_365){}[9984]
+
+versao 2017 - v3.0.2 Rev. 9983 27/05/2017
+
+[DECRETO]P> - 27/05/2017 - 1 - revisado - Infomes/Fiscales/revisado decreto 6649 iva. (cod_428,cod_350,cod_341,cod_263,cod_262){}[9983]
+
+versao 2017 - v3.0.2 Rev. 9972 20/05/2017
+
+[BESS AUDIO ]R> - 20/05/2017 - 1 - revisado - Lancamento/Pedidos/Pedido 3(venta sin cantidad). Imprimir la sigla SC no cabecario quando pedido 3. (cod_242){953}[9972]
+
+versao 2017 - v3.0.2 Rev. 9969 18/05/2017
+
+[FISCAL     ]P> - 10/05/2017 - 1 - revisado - Lancamento/Pedidos/F3 importar nota de outro pedido. (cod_050){}[9969]
+
+versao 2017 - v3.0.2 Rev. 9959 10/05/2017
+
+[FISCAL     ]M> - 10/05/2017 - 1 - alterado - Correcao Itens na Configuracao, Paulo->Correcao Declaracao Constante       . (cod_214,087,124 ){ }[9959]
+[NX         ]M> - 10/05/2017 - 1 - alterado - Correcao Itens na Configuracao, Paulo->Correcao Declaracao Constante       . (cod_214,087,124 ){ }[9959]
+
+versao 2017 - v3.0.2 Rev. 9956 09/05/2017
+
+[FISCAL     ]M> - 09/05/2017 - 1 - alterado - Lanzamientos/Financiero/Copias y Recibos/Copia Comprov Proveedores   ...corregido a campo da configuracao      . (cod_229){ 910 }[9956]
+[NX         ]M> - 09/05/2017 - 1 - alterado - Lanzamientos/Financiero/Copias y Recibos/Copia Comprov Proveedores   ...corregido a campo da configuracao      . (cod_229){ 910 }[9956]
+
+versao 2017 - v3.0.2 Rev. 9955 09/05/2017
+
+[FISCAL     ]M> - 09/05/2017 - 1 - incluido - Registros/Productos/Mercaderia   ...Criado Campo Dt_Promo fil010                    . (cod_005,xhbs){ 937 }[9955]
+[FISCAL     ]M> - 09/05/2017 - 1 - incluido - Informes/Stock/Lista de Precios  ...colocado no filtro quando opcao promocao ='S'   . (cod_081,xhbs){ 937 }[9955]
+
+versao 2017 - v3.0.2 Rev. 9952 08/05/2017
+
+[DECRETO   ]P> 3.0.2  - 08/05/2017  - 2 - incluido -  Lancamento/Devoluï¿½ï¿½o de vendas. Incluido decreto 6649 para que devoluï¿½ï¿½o com digitaï¿½ï¿½o da nota de venda. grave dados do dereto e imprima confirme.(cod_087,cod_345){}[9952]
+[DECRETO   ]P> 3.0.2  - 08/05/2017  - 1 - alterado -  Lancamento/Vendas. incluido o decreto 6649 no F3 importaï¿½ï¿½o de notas. (cod_050){}[9952]
+
+
+versao 2017 - v3.0.1 Rev. 9950 08/05/2017
+
+[FISCAL     ]M> - 08/05/2017 - 1 - incluido - Herramientas/Administrador/Usuarios ...Criado acessos para relatorios    . (cod_214,cod_214,xhbs){ 993 }[9950]
+
+versao 2017 - v3.0.1 Rev. 9946 05/05/2017
+
+[BESS AUDIO ]P> - 05/05/2017 - 1 - revisado - Lancamento/Compras/Solicitud de compra. Al insertar un producto en la solicitud venga el ultimo costo de esa producto. (cod_768){916}[9946]
+[BESS AUDIO ]P> - 05/05/2017 - 1 - revisado - Lancamento/Pedidos 3 venta sin cantidad). En la impresiï¿½n de las notas pedidos 3 imprima la sigla SC - No cabeï¿½alho da nota de venda quando se imprimi a nota. (cod_402,cod_274){916}[9946]
+
+versao 2017 - v3.0.1 Rev. 9940 25/04/2017
+
+[GERAL      ]P> - 02/05/2017 - 1 - revisado - Lancamento/Compras na versï¿½o fiscal. Nï¿½o cobrar iva decreto de compra nï¿½o fiscal. (cod_746){}[9940]
+
+versao 2017 - v3.0.1 Rev. 9931 25/04/2017
+
+[GERAL      ]P> - 25/04/2017 - 1 - revisado - Incluido decreto na compra fiscal e compra fiscal virtual.(cod_047,cod_746,cod_750,cod_751){}[9931]
+
+versao 2017 - v3.0.1 Rev. 9923 24/04/2017
+
+[VICTORIA   ]P> - 05/04/2017 - 1 - revisado - Quando imprime nota fiscal decreto e com desconto. nota fiscal nï¿½o estava pegando valor com desconto.(cod_343){}[9923]
+
+versao 2017 - v3.0.1 Rev. 9919 21/04/2017
+
+[GERAL      ]P> - 05/04/2017 - 1 - revisado - Todas as rotinas que vao usar decreto execto compras quando sistema fiscal estivier habilitado.(cod_005,cod_008,cod_047,cod_050,cod_124,cod_242,cod_255,cod_274,cod_276,cod_343,cod_350,cod_525,cod_726,cod_746){}[9919]
+
+versao 2017 - v3.0.1 Rev. 9875 05/04/2017
+
+[GERAL      ]P> - 05/04/2017 - 1 - revisado - Impressao de boleta fiscal com Kit e produtos com  no sistema fiscal nï¿½o bate dizimas. (cod_050,cod_343,cod_749){}[9875]
+
+
+versao 2017 - v3.0.1 Rev. 9872 05/04/2017
+
+[GERAL      ]P> - 05/04/2017 - 1 - revisado - Lancamento/Pedidos quando faz venda com Kit gera ERROR e quando vende produto com CODIGOVIRTUAL nï¿½o estava gravando o iva. (cod_050){}[9872]
+
+versao 2017 - v3.0.1 Rev. 9867 04/04/2017
+
+[GERAL      ]P> - 03/04/2017 - 1 - incluido - Lancamento/Venda/Vendas fiscais incluido decreto 6649.(cod_752){}[9867]
+
+versao 2017 - v3.0.1 Rev. 9865 04/04/2017
+
+[GERAL      ]P> - 03/04/2017 - 1 - revisado - Impressï¿½o boleta lega quando compilado nx. para fiscal.(cod_749){}[9864]
+
+versao 2017 - v3.0.1 Rev. 9851 02/04/2017
+
+OBS:XDADOS
+
+[GERAL      ]P> - 01/04/2017 - 1 - revisado - Incluido decreto 6649. (cod_005,cod_008,cod_023,cod_050,cod_124,cod_343,xhbs,sistema){898}[9828]
+
+versao 2017 - v3.0.1 Rev. 9787 13/03/2017
+
+[LBYCHARME  ]P> - 13/03/2017 - 1 - revisado - Informes/Fiscales/Hechauka/Livro Inventario. produto estava duplicando codigos. (cod_763){}[9787]
+
+versao 2017 - v3.0.1 Rev. 9766 21/02/2017
+
+[LBYCHARME  ]P> - 21/02/2017 - 1 - revisado - Consulta/Shif_F4/F6 ordernar por data de chegadam, porï¿½m ordem Descendente. (cod_252){}[9766]
+
+versao 2017 - v3.0.1 Rev. 9754 13/02/2017
+
+[LBYCHARME  ]P> - 13/02/2017 - 1 - revisado - Consulta/Shif_F4/F6 ordernar por data de chegada e quando spaï¿½o na nota visualizar a nota.(cod_252){823}[9754]
+
+versao 2017 - v3.0.1 Rev. 9752 13/02/2017
+
+[BESS       ]P> - 13/02/2017 - 1 - revisado - Consulta/Shift+f5 revisado para atualizar o saldo dos depositos conforme navega nos na lista de produtos.(cod_022,cod_019){805}[9752]
+
+versao 2017 - v3.0.1 Rev. 9748 09/02/2017
+
+[FISCAL     ]R> 3.0.1 - 07/02/2017 - 1 - revisado - Recibo Fiscal PDF. A data(mï¿½s) sai em portugues  e quando escolhe a moeda em guarani sai com casa decimal (cod_349){822}[9748]
+
+versao 2017 - v3.0.1 Rev. 9743 07/02/2017
+
+[FISCAL     ]R> 3.0.1 - 07/02/2017 - 1 - revisado - Foi recompilado e enviado versao fiscal junior fez uma alteracao. (cod_768){}[9743]
+
+versao 2017 - v3.0.1 Rev. 9730 26/01/2017
+
+[FISCAL     ]P> 3.0.1 - 26/01/2017 - 1 - revisado - Informes/Fiscales/Hechauka/Inventario/F5. quando nï¿½o tiver o diretorio de livros criar pelo sistema. (cod_763){}[9730]
+
+versao 2017 - v3.0.1 Rev. 9725 24/01/2017
+
+[BESS       ]P> 3.0.1 - 24/01/2017 - 4 - alterado - Lancamento/Financeiro/Caixa. quando recebe de cliente e imprime recibo fiscal. incluido variavel cSiglaRecibo. Assim como recibo e configuravel pode-se alterar possicao de campos dentro do recibo dependendo da moeda. (cod_340,cod_349){793}[9725]
+[BESS       ]P> 3.0.1 - 24/01/2017 - 3 - alterado - Quando loga no sistema, voltado acesso por usuario para ver produtos que estï¿½o com saldo zerado.(sistema){793} [9724]
+[BESS       ]P> 3.0.1 - 24/01/2017 - 2 - alterado - Consulta Shift+f5. alterado para mostrar tambï¿½m os preï¿½ï¿½s de venda assimo como na versï¿½o cde. (cod_022){793}[9723]
+[BESS       ]P> 3.0.1 - 23/01/2017 - 1 - revisado - Lancamento/Caixa/Operacao 14 alguns recibos estavam chamando funï¿½ï¿½o de estenso generica e nï¿½o a que traz o texto em espanhol. (cod_031,cod_033,cod_034,cod_297,cod_375){793} [9721]
+
+versao 2017 - v3.0.1 Rev. 9712 19/01/2017
+
+[FISCAL     ]P> 3.0.1 - 19/01/2017 - 1 - revisado - Lancamento/Financeiros/Copia de recibos/Recibos Virtuales. Navegaï¿½ï¿½o no gride estava desfocando quando valores em branco..(cod_770){}[9712]
+
+versao 2017 - v3.0.1 Rev. 9710 19/01/2017
+
+[FISCAL     ]P> 3.0.1 - 19/01/2017 - 1 - revisado - Lancamento/Financeiros/Copia de recibos/Recibos Virtuales. alterado para sincronizar os recibos com itensnota da configuracao do recibo fiscal.(cod_770){}[9710]
+
+
+versao 2017 - v3.0.1 Rev. 9708 18/01/2017
+
+[FISCAL     ]P> 3.0.1 - 18/01/2017 - 1 - revisado - Lancamento/Financeiros/Copia de recibos/Recibos Virtuales. alterado para sincronizar os recibos com itensnota da configuracao do recibo fiscal.(cod_770){}[9708]
+
+versao 2017 - v3.0.1 Rev. 9688 13/01/2017
+
+[FISCAL     ]P> 3.0.1 - 09/01/2017 - 1 - revisado - Informes/Fiscales/Recibos Fiscales Virtual. Valores estavam duplicando quando nota com Kit. (cod_770){789}[9688]
+
+versao 2017 - v3.0.1 Rev. 9674 09/01/2017
+
+[FISCAL     ]P> 3.0.1 - 09/01/2017 - 1 - revisado - Informes/Fiscales/Recibos Fiscales Virtual. Relatorio dos recibos emitidos. Ficou BUG quando deixa codigo do cliente zerado. (cod_772){727[9674]
+
+versao 2017 - v3.0.1 Rev. 9667 03/01/2017
+
+[FISCAL     ]P> 3.0.1 - 04/01/2017 - 1 - alterado - Lancamento/Financeiro/lanzamento de caixa.  Validaï¿½ï¿½o para nï¿½o permitir digitar valor negativo na entrada de moedas. (cod_057){692}[9667]
+
+versao 2017 - v3.0.1 Rev. 9666 03/01/2017
+incluido recibo fiscal virtual. Lancamento/Recibo Fiscal/RElï¿½torio
+
+XDADOS
+[FISCAL     ]P> 3.0.1 - 03/01/2017 - 2 - incluido - Informes/Fiscales/Recibos Fiscales Virtual. relatorio dos recimos emitidos. (cod_772){727}[9666]
+[FISCAL     ]P> 3.0.1 - 03/01/2017 - 1 - incluido - Lancamento/financeiro/Copia de Recibos/Recibos Fiscal Virtual(cod_770,cod_772,xhbs){727}[9666]
+
+versao 2016 - v3.0.1 Rev. 9645 13/12/2016
+
+[SIGANX     ]P> 3.0.1 - 13/12/2016 - 1 - alterado - Alterado tamanho da janela quando compilado monousuario windows.(sistema){477}[9645]
+
+versao 2016 - v3.0.1 Rev. 9638 06/12/2016
+
+[FISCAL     ]P> 3.0.1 - 05/12/2016 - 1 - alterado - Lancamento/Compras (FISCAL) alterado para que o cambio de faturacion caso seja zero pegar o cambio do dia. e travar para que ele nunca passe como zero. (cod_746){708}[9638]
+versao 2016 - v3.0.1 Rev. 9634 06/12/2016
+
+[BESS       ]P> 3.0.1 - 05/12/2016 - 2 - revisado - Lancamento/Caixa/Impressao de Recibo Fiscal. Foi trazido a versao de CDE pois tem muitas correï¿½ï¿½es.(cod_349){703}[9634]
+[FISCAL     ]P> 3.0.1 - 05/12/2016 - 1 - revisado - Lancamento/Financeiro/Lancamento de Caixa/revisado entrada de dinherio operacao 13 quando saldo anterior esta negativo para todas a moedas cadastrada.(cod_057){706}[9634]
+
+versao 2016 - v3.0.1 Rev. 9630 02/12/2016
+
+[BESS      ]P> 3.0.1 - 02/12/2016 - 1 - revisado - Lancamento/Financeiro/Comission vendedor. (cod_616){702}[9630]
+
+versao 2016 - v3.0.1 Rev. 9614 25/11/2016
+
+[BESS      ]P> 3.0.1 - 25/11/2016 - 1 - revisado - Lancamento/Caixa/operacao 13 quando saldo do caixa negativo. nao estava grando consolidado.(cod_057){}[9614]
+
+versao 2016 - v3.0.1 Rev. 9612 24/11/2016
+
+[BESS      ]P> 3.0.1 - 24/11/2016 - 1 - revisado - Lancamento/Financeiro/Copia de boletas fiscales. quando operacao 1 deixar igual operacao 8 para opcao de escolha da data da nota fiscal. Fecha de dia(datasistema), Fecha cuota fil630 vencimento, fecha del sistema (fil080->data).(cod_330,cod_343,cod_749){675}[9612]
+
+versao 2016 - v3.0.1 Rev. 9609 23/11/2016
+
+Obs: XDADOS
+
+[BESS      ]P> 3.0.1 - 15/11/2016 - 1 - revisado - Lancamento/Compras/Solicitud de Compra. Quando for version fiscal informar se produto gravado o exenta. Quando importar compra trazer essa informaï¿½ï¿½o.(cod_769,cod_768,cod_746){667}[9609]
+
+versao 2016 - v3.0.1 Rev. 9605 22/11/2016
+
+[BESS      ]P> 3.0.1 - 15/11/2016 - 1 - revisado - Lancamento/Pedidos 3 sin qtde. quando pede autorizaï¿½ï¿½o nï¿½o estava indo o preco_c. (){}[9605]
+
+versao 2016 - v3.0.1 Rev. 9600 21/11/2016
+
+[BESS      ]P> 3.0.1 - 15/11/2016 - 1 - revisado - Lancamento/Garantia/Entrada de Series. revisado para que quando digitar ja o primeiro item desï¿½a pra proxima linha. (cod_356){666}[9600]
+
+versao 2016 - v3.0.1 Rev. 9582 15/11/2016
+
+[BESS      ]P> 3.0.1 - 15/11/2016 - 1 - revisado - Informes/Fiscales/Saldo de produto fiscal. revisado totalizaï¿½ï¿½o.(cod_754){653}[9582]
+
+versao 2016 - v3.0.1 Rev. 9575 11/11/2016
+
+[FISCAL    ]P> 3.0.1 - 11/11/2016 - 1 - revisado - Lancamento/Caixa/Operacao71 quando imprime recibos sem digitar valor junto com a operacao nï¿½o imprime recibo corretamento. (cod_057){623}[9575]
+
+versao 2016 - v3.0.1 Rev. 9572 10/11/2016
+
+[FISCAL    ]P> 3.0.1 - 03/11/2016 - 4 - incluido - Informes/Stocke/Lista de preï¿½o incluido opcao pra imprimir no relatorio a quantidade por caixa. (cod_081){448}[9572]
+[FISCAL    ]P> 3.0.1 - 03/11/2016 - 3 - incluido - Informes/Stocke/Lista de Precios incluido opcao para ordernar relatorio por descricao grupo ou marca. {448}[9571]
+[FISCAL    ]P> 3.0.1 - 03/11/2016 - 2 - incluido - Lancamento/Pedidos/Incluido desconto padrao por cliente. (cod_008,cod_050,xhbs){448}[9571]
+[FISCAL    ]P> 3.0.1 - 03/11/2016 - 1 - incluido - Lancamento/Compras Fiscales/ Incluido opcao para poder digitar o frete6 em Valores e nï¿½o porcentagem.(cod_746){448}[9569]
+
+versao 2016 - v3.0.1 Rev. 9568 08/11/2016
+
+[FISCAL    ]P> 3.0.1 - 03/11/2016 - 3 - revisado - Informes/Fiscales/Saldo de Produtos Fiscales totalizados colunas de entrada saida e saldo. (cod_754){611}[9568]
+[FISCAL    ]P> 3.0.1 - 03/11/2016 - 2 - alterado - Informes/Fiscales/Saldo de Produtos Fiscales. Alterado para pegar dados da fil232 nova desvinculado da fil230 quando data do relatorio diferente da data do sistema.(cod_038,cod_754,cod_763,xhbs){558}[9567]
+[BESS AUDIO]P> 3.0.1 - 03/11/2016 - 1 - revisado - Lancamento/Garantia Saida de garantia(cod_357){621}[9567]
+
+versao 2016 - v3.0.1 Rev. 9559 03/11/2016
+
+[BESS AUDIO]P> 3.0.1 - 03/11/2016 - 2 - revisado - Lancamento/Financeiro/Planilha de sueldos. incluido Obs (cod_297,xhbs){609}[9559]
+[BESS AUDIO]P> 3.0.1 - 02/11/2016 - 1 - revisado - Lancamento/Devolucao de compra. Travado para nao digitar boleta de credito em devolucao sem nota. (cod_123){}[9559]
+
+versao 2016 - v3.0.1 Rev. 9552 28/10/2016
+
+[FISCAL   ]P> 3.0.1 - 27/10/2016 - 1 - revisado - Informes/Informes/Fiscales/Hechauka/Inventario. revisado Saldo Inicial e produtos sem movimentcao mais com saldo inicial..(cod_763){588}[9552]
+
+versao 2016 - v3.0.1 Rev. 9549 27/10/2016
+
+[FISCAL   ]P> 3.0.1 - 27/10/2016 - 1 - revisado - Informes/Informes/Fiscales/Hechauka/Inventario. revisado Venta de produtos com codigo de produto virtual.(cod_763){588}[9549]
+
+versao 2016 - v3.0.1 Rev. 9545 26/10/2016
+
+[FISCAL   ]P> 3.0.1 - 26/10/2016 - 1 - revisado - Informes/Fiscales/Hechauka/Inventario. revisado data inicio e fim.(cod_763){}[9545]
+
+versao 2016 - v3.0.1 Rev. 9537 21/10/2016
+
+[VICTORIA ]P> 3.0.1 - 21/10/2016 - 1 - revisado - Informe/Financeiro/Balance Financeiro/Quando empresa 0 nï¿½o estava pegados dados correto do nome dos caixas.(cod_418){556}[9537]
+
+versao 2016 - v3.0.1 Rev. 9532 21/10/2016
+
+[FISCAL   ]P> 3.0.1 - 21/10/2016 - 1 - revisado - Lancamento/Financeiro/Caixa. Impressao de boleta fiscal ticket 40 colunas. Nome cliente e endereï¿½o nï¿½o estava imprimindo.(cod_242){557}[9532]
+
+versao 2016 - v3.0.1 Rev. 9527 17/10/2016
+
+[FISCAL   ]P> 3.0.1 - 17/10/2016 - 1 - revisado - Consulta/Shift+F4. parametro para pintar browse estava como matriz. (cod_022){542}[9527]
+
+versao 2016 - v3.0.1 Rev. 9522 13/10/2016
+
+[FISCAL   ]P> 3.0.1 - 13/10/2016 - 3 - revisado - Informes/Fiscales/Hechauka - Estava com BUG que abortava o sistema assim como muito lento pra gerar o relatorio.(cod_763){514}[9522]
+[FISCAL   ]P> 3.0.1 - 11/10/2016 - 3 - incluido - Informes/Fiscales/Saldo Productos Fiscales incluido filtro por data.{515}(cod_038,cod_754,xhbs,leiame)[9517]
+[FISCAL   ]P> 3.0.1 - 10/10/2016 - 2 - revisado - Informes/Fiscales/Movimento de produtos fiscales.(cod_755){516}[9516]
+[FISCAL   ]P> 3.0.1 - 10/10/2016 - 1 - incluido - Lancamento/Financeiro/Resgistro de caixa. adicionado acessor para nao mostrar saldo de saida. (cod_310,cod_212,xhbs){513}[9514]
+
+versao 2016 - v3.0.1 Rev. 9511 08/10/2016
+
+[IMPEX    ]R> 3.0.1 - 08/10/2016 - 1 - incluido - Adicionar ticket fiscal (fecha inicio e fecha final)(FETIMBIN01,FETIMBRA01) do timbrado, para que fique igual a versao de CDE. Informaï¿½aoes do campo "Ramo Actividad" exibir a em mais de 1 linha.(cod_010,cod_242,cod_310,cod_340,cod_343,cod_525,xhbs){504}[9511]
+
+versao 2016 - v3.0.1 Rev. 9508 05/10/2016
+
+[FISCAL   ]P> 3.0.1 - 06/10/2016 - 1 - incluido - Ferramentas/Fechamento diario Quando faz copia do saldo de estoque para fil230 incluido os campos de entrada e saida fiscal da fil010.(cod_038,xhbs){503}[9508]
+
+versao 2016 - v3.0.1 Rev. 9502 05/10/2016
+
+[GERAL        ]R> 3.0.1 - 05/10/2016 - 1 - revisado - Enviar versao.{} [9502]
+
+
+versao 2016 - v3.0.1 Rev. 9500 04/10/2016
+
+[IMPEX    ]R> 3.0.1 - 04/10/2016 - 1 - revisado - Ticket Fiscal. Aumentar o campo (Ramo Actividad) na configuraï¿½ao de empresa no fil050, para imprimir as informaï¿½oes da empresa no Ticket Fiscal de 40 columnas.(cod_010,xhbs){495}[9500]
+
+versao 2016 - v3.0.1 Rev. 9492 30/09/2016
+
+[GERAL    ]P> 3.0.1 - 27/09/2016 - 3 - revisado - Sistema geral SERIAL. (sistema){}[9492]
+
+versao 2016 - v3.0.1 Rev. 9479 27/09/2016
+
+[GERAL    ]P> 3.0.1 - 27/09/2016 - 3 - revisado - Registros/Produtos/Grupos quando deleta uma classificaï¿½ï¿½o quando vai validar se a classificacao esta atribuida a algum produto. da Paulo..(cod_003){490}[9479]
+[FISCAL   ]P> 3.0.1 - 26/09/2016 - 2 - incluido - Informes/Fiscales/Saldo Produto Fiscales. incluido filtro para enviar relatorio para XLS. (cod_754){488}[9478]
+[ELEGANCIA]P> 3.0.1 - 26/09/2016 - 1 - revisado - Informes/Fiscales/Ventas fiscale e Compras fiscales. quando manda para xls nao estava enviando ultimo registro. (cod_262,cod_263){487}[9477]
+
+versao 2016 - v3.0.1 Rev. 9471 23/09/2016
+
+[TAIGA    ]P> 3.0.1 - 23/09/2016 - 1 - revisado - Revisado quando se faz XDADOS em arquivos com campo memos.. voltado pro original. pois parecer ser problema com compilado.(xbhs,dats){473}[9471]
+
+versao 2016 - v3.0.1 Rev. 9459 19/09/2016
+
+[TAIGA    ]P> 3.0.1 - 02/09/2016 - 1 - revisado - Lancamento/Pedidos. Quando pede tipo de venda  sin ou con Iva. Estava dando pau no final da venda.(cod_050){467}[9459]
+
+versao 2016 - v3.0.1 Rev. 9457 16/09/2016
+
+[GERAL    ]P> 3.0.1 - 01/09/2016 - 1 - revisado - Ferramentas/Fechamento/Quando feito fechamento diario de varios dias e esse ultrapassa a data de vencimento do sistema. ao inves de entrar na consulta pede serila.(sistema){458}[9457]
+
+versao 2016 - v3.0.1 Rev. 9456 16/09/2016
+
+[GERAL    ]P> 3.0.1 - 01/09/2016 - 1 - revisado - Enviar Versao monousuario da Nx.
+
+versao 2016 - v3.0.1 Rev. 9447 13/09/2016
+
+[GERAL    ]P> 3.0.1 - 01/09/2016 - 1 - incluido - Lancamento/Caixa. alteraï¿½ï¿½o do Jr.
+
+versao 2016 - v3.0.1 Rev. 9413 01/09/2016
+
+[FISCAL  ]P> 3.0.1 - 01/09/2016 - 1 - incluido - Lancamento/Caixa. quando cancela uma transferencia de caixa para banco estaba com BUG.(cod_057){}[9413]
+
+versao 2016 - v3.0.1 Rev. 9412 01/09/2016
+
+XDADOS
+
+[FISCAL  ]P> 3.0.1 - 01/09/2016 - 2 - incluido - Cadastro/Banco/Conta Corrente/Campo para informar o grupo de moedas que podem transferir para o banco. (cod_542){369}[9412]
+[FISCAL  ]P> 3.0.1 - 01/09/2016 - 1 - revisado - Lancamento/Financeiro/caixa. quando faz F9 transferencia entre caixa e banco.(cod_057){369}[9412]
+
+versao 2016 - v3.0.1 Rev. 9404 29/08/2016
+
+[FISCAL  ]P> 3.0.1 - 29/08/2016 - 1 - revisado - Informes/Financeiro/Resumen movimento de Iva. (cod_767){435}[9404]
+
+versao 2016 - v3.0.1 Rev. 9403 26/08/2016
+
+[FISCAL  ]P> 3.0.1 - 26/08/2016 - 1 - revisado - Lancamento/operacao13 com cheque travado quando cliente estiver som credito ou saldo zerado.(cod_057){386}[9403]
+
+versao 2016 - v3.0.1 Rev. 9402 26/08/2016
+
+[FISCAL  ]P> 3.0.1 - 26/08/2016 - 1 - revisado - Informes/Financeiros/Valor de Caja. Devolucao de compra estava pegando valor com frete (preï¿½o) e nao o valor devolvido(preco fob). (cod_131){433}[9402]
+
+versao 2016 - v3.0.1 Rev. 9399 25/08/2016
+
+Obs: XDADOS
+
+[FISCAL  ]P> 3.0.1 - 25/08/2016 - 5 - revisado - Informes/Fiscales/Resumen Movimentos Iva .. Alterado forma de pegar cambio. agora fil080.combfatura (cod_767){432}[9398]
+[FISCAL  ]P> 3.0.1 - 25/08/2016 - 4 - incluido - Impressao de nota de venda lancamento/Consultas. quando usuario estiver marcado com a opcao [Imprimi Nota Venda s/ Precio](cod_213,cod_059,cod_749){420}[9397]
+[FISCAL  ]P> 3.0.1 - 25/08/2016 - 3 - incluido - Informes/Fiscales/Ventas incluido opcao [Separa Venta Virtual] (cod_262){430}[9391]
+[FISCAL  ]P> 3.0.1 - 23/08/2016 - 2 - incluido - Lancamento/Cancela nota Fiscal/Mudar fecha da nota criada para cancelar o numero fiscal. para a data da nota cancelada e nao a data do sistema.(cod_069){429}[9386]
+[FISCAL  ]P> 3.0.1 - 23/08/2016 - 1 - incluido - Lancamento/Devolucao de compra virtual incluido campo data devolucao da compra. (cod_764,cod_765){419}[9382]
+
+versao 2016 - v3.0.1 Rev. 9381 17/08/2016
+
+[FISCAL  ]P> 3.0.1 - 23/08/2016 - 2 - revisado - Informes/Fiscales/Resumem de  Movimentacao. Corrido os valores invertidos e incluido opcao de imprimir na segunda moeda.(cod_262){427}[9381]
+[FISCAL  ]P> 3.0.1 - 22/08/2016 - 1 - revisado - Lancamento/Pedidos/Pedidos Virtual. estava com F8 que funciona no pedidos normal. sem implementar. (cod_752){428}[9381]
+
+
+versao 2016 - v3.0.1 Rev. 9377 17/08/2016
+
+[FISCAL  ]P> 3.0.1 - 17/08/2016 - 1 - revisado - Informes/Fiscales/Hechauka. Revisado relatorio de inventario BUG. na opcao pra varias empresas.(cod_763){411}[9377]
+[FISCAL  ]P> 3.0.1 - 17/08/2016 - 1 - revisado - Informes/Fiscales/Compras fiscales. Incluido filtro por provedor e opcao para incluir condicao de pagto.(cod_263){412}[9377]
+
+versao 2016 - v3.0.1 Rev. 9373 15/08/2016
+
+[FISCAL  ]P> 3.0.1 - 15/08/2016 - 2 - revisado - Revisado quando faz XDICT e TINDEXA erro ao abrir o arquivo.(dats){}[9373]
+
+versao 2016 - v3.0.1 Rev. 9369 12/08/2016
+
+[FISCAL  ]P> 3.0.1 - 12/08/2016 - 2 - alterado - Consulta/Cliente/Quando tecla enter para ver detalhe da conta. alterado visualizaï¿½ï¿½o onde foi jogado os cheques para o final do relatorio se separado das contas padrao(cod_018){351}[9369]
+[FISCAL  ]P> 3.0.1 - 12/08/2016 - 1 - alterado - Consulta/Cliente incluido coluna para avisar que conta tem cheque. (cod_018){351}[9369]
+
+versao 2016 - v3.0.1 Rev. 9366 11/08/2016
+
+[FISCAL  ]P> 3.0.1 - 10/08/2016 - 1 - revisado - Analizado Pedidos Virtual. Alguma sequencia esta zerando o codigo do cliente.Travado para nao imprimir nota fiscal com cliente e condicao de pagamento vazio e incluido log.(cod_752,cod_057){}[9366]
+
+versao 2016 - v3.0.1 Rev. 9364 10/08/2016
+
+[FISCAL  ]P> 3.0.1 - 10/08/2016 - 1 - incluido - Informes/Stocke/Movi. Diario/Ventas/Ventas por Boletas.(cod_419){401}[9364]
+[FISCAL  ]P> 3.0.1 - 10/08/2016 - 1 - revisado - Informes/Fiscales/Ventas. Quando 2 kits na mesma nota fiscal estava totalizando itens do kit e cabeï¿½alho do kit. (cod_262){407}[9361]
+
+versao 2016 - v3.0.1 Rev. 9338 29/07/2016
+
+[GERAL   ]P> 3.0.1 - 29/07/2016 - 1 - revisado - Registro/Produtos/Composto. Quando fizer Kit e incluir produto tipo x mudar o produto composto pra X.(cod_029)(cod026){383}[9338]
+[GERAL   ]P> 3.0.1 - 29/07/2016 - 1 - revisado - Lancamento/Peidodos.Pedidos revisado quando inclui Kit para turista. onde pode vender tipo X e nï¿½o X porem nao imprime nota fiscal. Ja para paraguayo nao pode vender. (cod_050){383}[9338]
+
+versao 2016 - v3.0.1 Rev. 9329 26/07/2016
+
+[FISCAL  ]P> 3.0.1 - 26/07/2016 - 1 - revisado - Lancamento/Pedidos revisado quando inclui Kit para turista. onde pode vender tipo X e nï¿½o X porem nao imprime nota fiscal. Ja para paraguayo nao pode vender. (cod_050){}[9329]
+
+versao 2016 - v3.0.1 Rev. 9319 22/07/2016
+
+[GERAL   ]P> 3.0.1 - 22/07/2016 - 3 - revisado - Informes/Clientes/Boletas por cliente esta totalizando descontando do frete2 o desconto mais o frete2 ja e com desconto.(cod_253){
+
+versao 2016 - v3.0.1 Rev. 9316 21/07/2016
+
+[FISCAL  ]P> 3.0.1 - 21/07/2016 - 3 - revisado - Lancamento/Financeiro/ALT_F3,f8 estava perdendo sequencia quando antes dessa operacao era feito uma transferencia de moedas entre caixa.(cod_057){356}[9316]
+[FISCAL  ]P> 3.0.1 - 21/07/2016 - 2 - revisado - Infomes/Fiscales/Compras - nï¿½o estava validando opcao de condiï¿½ï¿½o de pagto para mostrar ou nao no relatorio.(cod_263){358}[9315]
+[FISCAL  ]P> 3.0.1 - 21/07/2016 - 1 - revisado - Infomes/Fiscales/Ventas - revisado venda com Kit estava talizando cabeï¿½alho e itens do kit. (cod_428,cod_262)[9314]
+
+versao 2016 - v3.0.1 Rev. 9311 20/07/2016
+
+[FISCAL  ]P> 3.0.1 - 18/07/2016 - 1 - incluido - Infomes/Fiscales/Resumo Fiscal iva(cod_767){335}[9311]
+[GERAL   ]P> 3.0.1 - 18/07/2016 - 1 - alterado - Lancamento/Financeiro/Caixa. alterado no caixa quando fecha uma valor e valida o consolidado quando < 0.. e busca um cambio pergar cambio Medio  ao inves do ultimo cambio.(cod_057){}[9311]
+
+
+versao 2016 - v3.0.1 Rev. 9307 18/07/2016
+
+[FISCAL  ]P> 3.0.1 - 18/07/2016 - 2 - revisado - Lancamento/Cancelacion/Cancelar boleta fiscal.(cod_069){339}[9307]
+[FISCAL  ]P> 3.0.1 - 18/07/2016 - 1 - incluido - Infomes/Fiscales/Resumen de Movimentos(iva). (cod_767){335}[9307]
+
+versao 2016 - v3.0.1 Rev. 9304 15/07/2016
+
+[GERAL   ]R> 3.0.1 - 13/07/2016 - 6 - revisado - Informes/Financiero/Valor de Caja/Valor total de las cajas. Quando Habilitado 7 moeda ao imprimir em video no imprime o valor consolidado. Foi diminuido a mascara total(cod_308){279}[9299]
+[FISCAL  ]P> 3.0.1 - 11/07/2016 - 5 - revisado - Lancamento/Financiero/Caixa. quando reimprime boleta fiscal nï¿½o estava gravando ponto de expedicao na nota cancelada.(cod_057){339}[9296]
+[FISCAL  ]P> 3.0.1 - 11/07/2016 - 4 - revisado - Lancamento/Pedidos. revisado logica para validaï¿½ï¿½o dos kits. (cod_50){}[9296]
+[FISCAL  ]P> 3.0.1 - 11/07/2016 - 3 - revisado - Infomes de ventas fiscales. revisado filtro razaoS.(cod_262) {334}[9293]
+[FISCAL  ]P> 3.0.1 - 11/07/2016 - 2 - revisado - Lancamento/Finaceiro/Caixa. quando envia copia para pacote enviar com nota sem preco(cod_057){333}[9293]
+[FISCAL  ]P> 3.0.1 - 11/07/2016 - 1 - revisado - Lancamento/Compras fiscais  com produto X. revisado validacao.(cod_746){343}[9293]
+
+versao 2016 - v3.0.1 Rev. 9279 04/07/2016
+
+[GERAL   ]P> 3.0.1 - 04/07/2016 - 1 - revisado - Lancamento/Pedidos/Pedidos virtales. Error quando usa cliente TURISTA-(cod_752){}[9279]
+
+versao 2016 - v3.0.1 Rev. 9278 04/07/2016
+
+[GERAL   ]P> 3.0.1 - 04/07/2016 - 1 - alterado - Lancamento/Pedidos/Pedidos virtales. Error quando usa cliente TURISTA-(cod_752){}[9278]
+
+versao 2016 - v3.0.1 Rev. 9273 02/07/2016
+
+[GERAL   ]P> 3.0.1 - 02/07/2016 - 1 - alterado - Lancamento/Caixa/ALT+F3/F8. Revisado sequencia da nota fiscal quando por caixxa. pegar do caixa. (cod_749){}[9273]
+
+versao 2016 - v3.0.1 Rev. 9272 01/07/2016
+
+[GERAL   ]P> 3.0.1 - 01/07/2016 - 1 - alterado - Lancamentos/Compras/Compras virtuales. travado para nao comprar produto tipo X. E na compra padrao quando Iva E ou G. travado para nao comprar tipo X (cod_750,cod_746){319}[9272]
+
+versao 2016 - v3.0.1 Rev. 9262 24/06/2016
+
+[GERAL   ]P> 3.0.1 - 20/06/2016 - 2 - alterado - Informes/Fiscales/Ventas/Informes de Venta. incluido opcao para nome do clientes. Sistema.(logica do sistema),RazaoS - rasao social, Nome pega clientes->nome.(cod_262){311}[9262]
+[GERAL   ]P> 3.0.1 - 20/06/2016 - 1 - revisado - Lancamento/Pedidos/Pedido virtual nï¿½o estava gravando documento do cliente. (cod_732){312}[9262]
+
+versao 2016 - v3.0.1 Rev. 9242 20/06/2016
+
+[SATELITE]M> 3.0.1 - 20/06/2016 - 2 - alterado - Informe/RMA/RMA Resumido/ ->opcao de Enviar para XLS no relatorio de RMA .(cod_315){0266}[9242]
+
+versao 2016 - v3.0.1 Rev. 9239 20/06/2016
+
+[GERAL   ]P> 3.0.1 - 16/06/2016 - 2 - alterado - Sistema/Login. Quando tiver ocorrencia 6000 tambem deixar entrar apenas com menus consulta e informes.(sistema){}[9239]
+[GERAL   ]P> 3.0.1 - 16/06/2016 - 2 - alterado - Lancamento/Financeiro/Caixa/Alt+f3(notas fiscais virtuais nao impresso nota fiscal). liberado para abrir mesmo quando opcao de imprimir pelo cx nao esteja habilitado.(cod_057){}[9239]
+
+versao 2016 - v3.0.1 Rev. 9235 16/06/2016
+
+[GERAL   ]P> 3.0.1 - 16/06/2016 - 2 - alterado - Sistema Logon. Quando logar no sistema e tiver vencido o Serial. o sistema vai liberar os menus de consulta e informes ao invez de dar mensagem e sair. (sistema.prg){}[9235]
+
+versao 2016 - v3.0.1 Rev. 9234 16/06/2016
+
+[FISCAL  ]P> 3.0.1 - 16/06/2016 - 2 - incluido - Lancamento/Pedidos/Pedidos Virtual. revisado na venda virtual estava pegando cambio do peso ao inves do cambio em guarani..(cod_752){}[9234]
+
+versao 2016 - v3.0.1 Rev. 9232 15/06/2016
+
+Obs: XDADOS
+
+[FISCAL  ]P> 3.0.1 - 15/06/2016 - 5 - alterado - Registro/Cadastro de cliente. Travado para quando nome cliente for TURISTA ou PARAGUAYO nï¿½o aceite razaoS. (cod_008){}[9232]
+[FISCAL  ]P> 3.0.1 - 15/06/2016 - 4 - incluido - Lancamento/Financeiro/Lancamento de caixas/ Alt+f3 para trazer as notas virtual do dia. e F8 para imprimir ou reimprimir a boleta fiscal virtual (cod_057){300}[9232]
+[FISCAL  ]P> 3.0.1 - 15/06/2016 - 3 - incluido - Ferramentas/Administrador/Empresas/Definiciones fiscal - incluido opcao para poder optar entre imprimir a nota fiscal no pedido ou no caixa.(cod_010,xhbs){300}[9232]
+[FISCAL  ]P> 3.0.1 - 15/06/2016 - 2 - incluido - Lancamento/Pedidos/Pedidos Virtual. opcao para nao imprimir nota fiscal.(cod_752){300}[9232]
+[FISCAL  ]P> 3.0.1 - 08/06/2016 - 1 - alterado - Lancamento/Anula Boleta/Anula boleta fiscal. Retirado trava onde so permitia cancelar nota fiscal do dia. (cod_069){299}[9228]
+
+versao 2016 - v3.0.1 Rev. 9227 11/06/2016
+
+[FISCAL  ]P> 3.0.1 - 08/06/2016 - 1 - incluido - Registro/Produto/Config Produto/Codigo Virtual. quando incluir produto virtual validar se saldo fiscal e zero e se produto nï¿½o esta relacionado a um produto nao fiscal"Cancelado essa alteracao" (cod_005){}[9227]
+
+versao 2016 - v3.0.1 Rev. 9226 09/06/2016
+
+[FISCAL  ]P> 3.0.1 - 09/06/2016 - 4 - alterado - Lancamento/Caixa/F3/F8 impressï¿½o nota fiscal- mudar paramentros apra pegar razao social sempre que tiver independente de turista,paraguayo ou cliente comum.(cod_749){296}[9226]
+[FISCAL  ]P> 3.0.1 - 09/06/2016 - 3 - alterado - Consulta/Shift+F4/Alt+F7/ Incluido codigo do produto virtual.(cod_022){295}[9225]
+[FISCAL  ]M> 3.0.1 - 09/06/2016 - 2 - alterado - logoff do usuario e logo login... Quando troca de usuario atualiza o arquivo fil410, com novo usuario.... (cod_317,011 ){231}[9224]
+[FISCAL  ]P> 3.0.1 - 08/06/2016 - 1 - incluido - Registro/Produto/Config Produto/Codigo Virtual. quando incluir produto virtual validar se saldo fiscal e zero e se produto nï¿½o esta relacionado a um produto nao fiscal (cod_005){290}[9223]
+
+versao 2016 - v3.0.1 Rev. 9222 07/06/2016
+
+[FISCAL  ]P> 3.0.1 - 07/06/2016 - 2 - revisado - Lancamento/Cancelar boleta/Fiscal tambï¿½m deve validar sometente subitem e nao o "Q"(cod_069){}[9222]
+
+versao 2016 - v3.0.1 Rev. 9221 07/06/2016
+
+[FISCAL  ]P> 3.0.1 - 07/06/2016 - 2 - revisado - Ferramenta/Configuracoes fiscales/ Kit. travado para so usar [Encabez+item e solo item](cod_010){}[9221]
+[FISCAL  ]P> 3.0.1 - 07/06/2016 - 2 - revisado - Lancamento/Caixa/F3/F8 impressao boleta legal. mudado formula para totalizar subitem e nao o "Q" (cod_749){}[9221]
+
+versao 2016 - v3.0.1 Rev. 9219 07/06/2016
+
+[FISCAL  ]P> 3.0.1 - 07/06/2016 - 2 - revisado - Informes/Fiscales/Ventas/Ventas fiscales. Impressao do nome do cliente e ruc. (cod_272}{)[9219]
+
+versao 2016 - v3.0.1 Rev. 9218 06/06/2016
+
+[FISCAL  ]P> 3.0.1 - 06/06/2016 - 2 - revisado - Quando Imprime nota fiscal pela venda virtual estava pegando caixa para nota fiscal virtual da devoluï¿½cao virtual e nï¿½o da venta virtual(cod_752){}[9218]
+[FISCAL  ]P> 3.0.1 - 06/06/2016 - 2 - revisado - Lancamento/Caixa/F3/F8 impressï¿½o de nota fiscal com Kit mais itens, onde a totalizaï¿½ï¿½o sera nos itens e nao no cabeï¿½alho do kit.(cod_749){}[9218]
+[FISCAL  ]P> 3.0.1 - 06/06/2016 - 2 - revisado - Informes/Fiscales/Ventas/Ventas fiscales. Impressao do nome do cliente e ruc. (cod_272}{289)[9218]
+
+versao 2016 - v3.0.1 Rev. 9211 02/06/2016
+
+[FISCAL  ]P> 3.0.1 - 02/06/2016 - 2 - incluido - Incluido validaï¿½ï¿½o no sistema para interromper processo enquanto imprime. Para evitar que mensagem do sistema seja impresso na nota.(impress,sistema){}[9211]
+[FISCAL  ]P> 3.0.1 - 02/06/2016 - 1 - revisado - Lancamento/Financeiro/Caixa/F3/F8 imprimir nota fiscal. Nï¿½o estava validado quando item era kit.(cod_057){287}[9211]
+
+versao 2016 - v3.0.1 Rev. 9210 31/05/2016
+
+[FISCAL  ]P> 3.0.1 - 31/05/2016 - 1 - revisado - incluido mensagem para evitar imprimir mensagem na nota fiscal.(cod_057)
+
+versao 2016 - v3.0.1 Rev. 9206 31/05/2016
+
+[FISCAL  ]P> 3.0.1 - 31/05/2016 - 1 - revisado - Lancamento/Ventas/Venda Virtual incluido Aviso que o produto vai ficar negativo.(cod_752){}[9206]
+
+versao 2016 - v3.0.1 Rev. 9205 31/05/2016
+
+[FISCAL  ]P> 3.0.1 - 31/05/2016 - 1 - revisado - Informes/Fiscales/Venta/Informes de Venta. Revisado tratamento da venda virtual.(cod_262){269}[9205
+[FISCAL  ]P> 3.0.1 - 31/05/2016 - 1 - revisado - Consulta/Boletas/Operacao 0, Incluido operacao -1 para consulta de boleta fiscal.(cod_075){260}[9205]
+[FISCAL  ]P> 3.0.1 - 30/05/2016 - 1 - revisado - Lancamento/Devolucao/Compra Virtual. (cod_764,cod_765){273}[9203]
+
+versao 2016 - v3.0.1 Rev. 9197 27/05/2016
+
+[FISCAL  ]P> 3.0.1 - 27/05/2016 - 1 - revisado - Informes/Compras/Compras Fiscales. Incluido a operacao -7 na ora de pegar os dados das compras.(cod_263){270}[9197]
+[FISCAL  ]P> 3.0.1 - 27/05/2016 - 1 - revisado - Informes/Ventas/Ventas Fiscales I. Incluido a operacao -1 na ora de pegar os dados de vendas.(cod_262){269}[9196]
+
+versao 2016 - v3.0.1 Rev. 9185 23/05/2016
+
+[FISCAL  ]P> 3.0.1 - 12/05/2016 - 1 - revisado - Lancamento/Pedidos quando finaliza pedidos e produto esta relacionado a um produto fiscal. Quando Iva nï¿½o esta observando se cliente e isento iva.. (cod_050){}[9185]
+
+versao 2016 - v3.0.1 Rev. 9171 16/05/2016
+
+[FISCAL  ]P> 3.0.1 - 12/05/2016 - 1 - revisado - Lancamento/AnulaBoletas fiscais - revisado pois quando tinha mais de 1 registro esta repetindo processo pra todos os itens. (cod_069){}[9171]
+
+
+versao 2016 - v3.0.1 Rev. 9170 12/05/2016
+
+[FISCAL  ]P> 3.0.1 - 12/05/2016 - 4 - incluido - Lancamento/Compras incluido Validacao para poder pegar o numero da nota de compra virtual automaticamente de forma sequencial(padrao) ou que o usuario digite e valide.(cod_750){248}{9170}
+[FISCAL  ]P> 3.0.1 - 12/05/2016 - 3 - incluido - Lancamento/Compras/Saldo Inicial Validado se produto ja nao existem com saldo fiscal e  travado para nï¿½o lanï¿½ar saldo inicial (cod_757){251}[9169]
+[FISCAL  ]P> 3.0.1 - 12/05/2016 - 2 - incluido - Lancamento/Ventas y Compras/Ventas Virutal e Compras Virtuales. Condiciones de Pago. Efeito apenas para relatorio nï¿½o influencia em contas etc.(cod_750,cod_752){254}[9168]
+[FISCAL  ]P> 3.0.1 - 12/05/2016 - 1 - incluido - Lancamento/Anular Boletas/Boletas fiscais. Incluido cancelamento para nota fiscal da operacao 1,-1,-7 onde apenas cancela os dados fiscais nï¿½o alterando o saldo de estoque. (cod_069){253}[9168]
+
+versao 2016 - v3.0.1 Rev. 9161 06/05/2016
+
+[FISCAL  ]P> 3.0.1 - 07/05/2016 - 3 - incluido - Lancamento/Compras/Compras virtuais totalizando errado. (cod_750){245)[9161]
+[FISCAL  ]P> 3.0.1 - 07/05/2016 - 2 - incluido - Consulta/Compras fiscais virtual adicionados colunas na nota de compra virtual em Guarani(cod_751,cod_750){247}[9161]
+[FISCAL  ]M> 3.0.1 - 06/05/2016 - 1 - incluido - Consulta de saldo fiscal(SHIFT+F8)...  exibe no F7, compras virtuais feitas operacao -7 (cod_747,042)[9160]
+
+versao 2016 - v3.0.1 Rev. 9157 06/05/2016
+
+[FISCAL  ]P> 3.0.1 - 05/05/2016 - 3 - incluido - Consulta/Boleta/Habilitar as consulta oPERACAO 7 Estava validando operacao -1 (cod_075)[9158]
+
+versao 2016 - v3.0.1 Rev. 9157 06/05/2016
+
+[FISCAL  ]P> 3.0.1 - 05/05/2016 - 3 - incluido - Consulta/Boleta/Habilitar as consultas para operaï¿½ï¿½es (-1,-8,-7)(cod_075){}[9157]
+[FISCAL  ]P> 3.0.1 - 05/05/2016 - 2 - incluido - Lancamento/Vendas/Vendas virtual incluido data da Venda no rodape. (cod_750){}[9154]
+[FISCAL  ]P> 3.0.1 - 05/05/2016 - 1 - incluido - Lancamento/Compras/Compra Virtual incluido data da compra no cabeï¿½alho.(cod_750){243}[9153]
+
+versao 2016 - v3.0.1 Rev. 9145 05/05/2016
+
+[FISCAL   ]P> 3.0.1 - 26/04/2016 - 1 - revisado - Impressï¿½o da nota fiscal quando marcado solo item do kit. estava totalizando correto. tambem na consulta. (cod_343,cod_075){229}[9145]
+
+versao 2016 - v3.0.1 Rev. 9129 19/04/2016
+
+[FISCAL   ]R> 3.0.1 - 15/04/2016 - 1 - revisado -
+
+versao 2016 - v3.0.1 Rev. 9129 19/04/2016
+
+[FISCAL   ]R> 3.0.1 - 15/04/2016 - 1 - revisado - cadastro de produto.[9129]
+
+versao 2016 - v3.0.1 Rev. 9122 15/04/2016
+
+[FISCAL   ]R> 3.0.1 - 15/04/2016 - 1 - alterado - Informes/Stock/Movimento diario/Ventas/Ventas. Separando os produtos que tiveram prejuizo do que deram lucro, os produtos que ficaram com o lucro negativo no final do relatorio e os que deram lucro na parte de cima. (cod_093){0028}[9122]
+
+versao 2016 - v3.0.1 Rev. 9103 04/04/2016
+
+[VITORIA  ]P> 3.0.1 - 04/04/2016 - 1 - revisado - Informes/Financeiro/Margem de ganancia/Por Produto/ Na devoluï¿½ï¿½o nï¿½o estava filtrando marca corretamente. (cod_093){216}[9103]
+
+versao 2016 - v3.0.1 Rev. 9101 02/04/2016
+
+[VITORIA  ]P> 3.0.1 - 02/04/2016 - 1 - revisado - Lancamento/Pedidos revisado quando pega dados do cadastro do cliente.(cod_050){}[9101]
+
+versao 2016 - v3.0.1 Rev. 9095 24/03/2016
+
+[VITORIA  ]P> 3.0.1 - 30/03/2016 - 1 - revisado - Lancamento/Financeiro/Banco/Cheque transito e pagamento a proveedores con cheque. Revisado pois quando selecionado moeda diferente da moeda padrao nao estava consolidado valores. (cod_430){208}[9095]
+
+versao 2016 - v3.0.1 Rev. 9085 24/03/2016
+
+[GERAL    ]M> 3.0.1 - 24/03/2016 - 1 - revisado - Lancamento/Pedidos Impressao de pedidos. quando cadastrado um cliente paraguayo no sistema nï¿½o esta pegando documento do cadastro para fil080.(cod_050){210}[9088]
+
+versao 2016 - v3.0.1 Rev. 9085 22/03/2016
+
+[GERAL    ]M> 3.0.1 - 22/03/2016 - 1 - revisado - Lancamento/Financeiro/Banco/Lancamento banco/Operacao 7 transferencias para caixa.(cod_550){184}[9084]
+
+versao 2016 - v3.0.1 Rev. 9076 17/03/2016
+
+[GERAL    ]M> 3.0.1 - 17/03/2016 - 1 - revisado - Informes/Clientes/Produtos por clientes.. Filtro: Ordernador|'VENDEDOR'| 'Solo Bonificacion'.         (cod_126){163}[9076]
+[SPALTEC  ]M> 3.0.1 - 17/03/2016 - 1 - revisado - informes/Stock/Movimiento Diario/Compras/Costo-Proveedor.. incluido  ordenar por: FECHA Y DESCRIPCION.(cod_758){180}[9076]
+
+
+versao 2016 - v3.0.1 Rev. 9068 11/03/2016
+
+[GERAL    ]P> 3.0.1 - 11/03/2016 - 1 - incluido - Casdastro de produtos revisado cadastro de produto virtual.(cod_005){157}[9068]
+
+versao 2016 - v3.0.1 Rev. 9066 11/03/2016
+[GERAL    ]M> 3.0.1 - 11/03/2016 - 1 - incluido - informes/Financeiros/margem de ganancia/Margem de ganancia por produto, Adicionado campo novo chamado Categoria. (cod_093){185}[9066]
+
+versao 2016 - v3.0.1 Rev. 9065 07/03/2016
+[GERAL    ]M> 3.0.1 - 11/03/2016 - 1 - alterado - Informes/Clientes/Produtos por clientes -> corregido o agrupamento, com a informarcao do produto (cod_126){163}[9065]
+
+[GERAL    ]P> 3.0.1 - 07/03/2016 - 1 - revisado - Desconto da nota Tanto no caixa(alt+f7) queando na consulta. alterado campo autdesc com usuario que deu desconto(cod_234){172}[9053].
+
+versao 2016 - v3.0.1 Rev. 9045 02/03/2016
+
+[CINEPRO  ]M> 3.0.1 - 02/03/2016 - 1 - revisado - stock (Shift F4). corregido campo de pesquisa codigo... Ejemplo de Descripciï¿½n: (PJ EPSON 3020) al digitar "3020" no encuentra el mencionado producto del sistema   (cod_022){124}[9044]
+[GERAL    ]P> 3.0.1 - 02/03/2016 - 1 - revisado - Lancamento/Pedidos Quando incluir um produto no pedido e este produto tiver codigo de produto virtual. Pegar o Iva do produto Virtual para valor de Iva do Pedido ser Igual valor de Iva da Nota fiscal(cod_050){155}[9043]
+[SPALTEC  ]M> 3.0.1 - 02/03/2016 - 1 - revisado - Informes/Stock/Movimiento Diario/Compras/CostoProveedores. corregido relatorio de registro conforme o grupo informado..  (cod_758){151}[9041]
+[VICTORIA ]P> 3.0.1 - 01/03/2016 - 1 - alterado - Ferramenta/Administrador/Definicion Fiscal. Impression de Kits. incluido mais opcao so itens do quit.(cod_010,cod_749,cod_343){138}[9040]
+[GERAL    ]P> 3.0.1 - 01/03/2016 - 1 - alterado - Informes/Stock/Lista de Stocke. adicionado opcao para filtrar os produto Bonificado.(cod_071){144}[9038]
+[GERAL    ]P> 3.0.1 - 01/03/2016 - 1 - revisado - Registro/Produto bloquear para nï¿½o incluir tipo X em produto com codigo virtual ou saldo fiscal.(cod_005){128}[9038]
+[GERAL    ]P> 3.0.1 - 01/03/2016 - 1 - revisado - Registro/produtos/Mercadoria/Conf. Produ/Producto virtual Revisado quando produto nï¿½o tem codigo e tinha saldo virtual nï¿½o passava para proxima tela.(cod_005){157}[9038]
+
+versao 2016 - v3.0.1 Rev. 9030 25/02/2016
+
+versao 2016 - v3.0.1 Rev. 9030 25/02/2016 Registro/Produtos/Mercadoria/Config Prod. Cantidad Minima por deposito ativado.(cod_005){139}[9030]
+
+versao 2016 - v3.0.1 Rev. 9020 17/02/2016
+
+[VIC.IMPEX]R> 3.0.1 - 17/02/2016 - 1 - revisado - Lancamento/Pedidos. Foi corrigido quando feito uma venda turista e paraguayo ao gravar ao fil780 gerava erro (cod_050){127}[9020]
+
+versao 2016 - v3.0.1 Rev. 9015 10/02/2016
+
+[SPALTEC  ]R> 3.0.1 - 10/02/2016 - 1 - revisado - Informes/Stock/Movimento Diario/Compras/Costo Proveedor. Error campo errado Descricao ao inves de descrprod na fil090.(cod_758){103}[9015]
+
+versao 2016 - v3.0.1 Rev. 9011 09/02/2016
+
+[LBY      ]P> 3.0.1 - 09/02/2016 - 2 - revisado - Lancamentos/Compras/Saldo Inicial fiscal. Travado para que nï¿½o seja diigitano nem produtodo X nem produto virtual (cod_757){126}[9011]
+
+versao 2016 - v3.0.1 Rev. 9010 08/02/2016
+
+[LBY      ]P> 3.0.1 - 08/02/2016 - 2 - revisado - Cadastro/produto. Estava validando produto com digito mais estava vindo sem digito.(cod_005){}[9010]
+
+versao 2016 - v3.0.1 Rev. 9009 08/02/2016
+
+[LBY      ]P> 3.0.1 - 08/02/2016 - 2 - revisado - Lancamento/Pedidos/Pedidos Virtual.. Travado para nï¿½o deixar passar o cliente em branco (cod_748){117}[9008]
+[LBY      ]P> 3.0.1 - 08/02/2016 - 1 - revisado - Lancamento/Caixa Impressï¿½o de nota fiscal quando atualiza o saldo fiscal de uma nota com produto status "" nï¿½o estava grando os dados fiscal na fil090(cod_748){117}[9008]
+
+versao 2016 - v3.0.1 Rev. 9005 05/02/2016
+
+[LBY      ]P> 3.0.1 - 05/02/2016 - 4 - revisado - Lancamento/Financeiro/F8 imprimir nota fiscal de venda e devolucao de venda . Pegando codigo errado quando produto fiscal.(cod_749,cod_757,cod_760,cod_005){115}[9007]
+[LBY      ]P> 3.0.1 - 05/02/2016 - 3 - revisado - Lancamento/Anula boletas/Cancelar apenas anula boletas fiscal.(cod_069){106}[9003]
+[LBY      ]P> 3.0.1 - 05/02/2016 - 1 - revisado - Cadastro/Produto/Travado para que produto que seja fiscal nï¿½o seja insertado como virtual.(cod_050){113}[9003]
+
+versao 2016 - v3.0.1 Rev. 8999 04/02/2016
+
+[LBY      ]P> 3.0.1 - 04/02/2016 - 3 - revisado - Lancamento/Pedidos de transferencia e Processar transferencia. Nï¿½o estaba bloqueando e nao estava atualizando o log_bloq F9 no shift+f4.(cod_055,cod_354){112}[8999]
+[LBY      ]P> 3.0.1 - 04/02/2016 - 2 - revisado - Ferramentas/Autorizacao/a validaï¿½ï¿½o para ver se o arquivo existe esta validando fisico. mudado para validar pelo banco mesma formula da versao da nava(cod_255){}[8996]
+[IMPEX    ]R> 3.0.1 - 02/02/2016 - 1 - incluido - Lancamento/Financeiro/Emision de Boleta Fiscal. Para operacao 8 foi adicionado a opcao(FECHA DEL SISTEMA) para devolucao de venda fiscal possa imprimir na data atual do sistema. (cod_330,cod_345){0000086}[8992]
+
+versao 2016 - v3.0.1 Rev. 8989 01/02/2016
+
+[LBY      ]P> 3.0.1 - 01/02/2016 - 1 - revisado - Lancamento/Compra/Incluir Invoice na compra padrï¿½o nï¿½o so na compra de importacao.(cod_746){}[8989]
+
+versao 2016 - v3.0.1 Rev. 8986 30/01/2016
+
+[NAVE SHOP]P> 3.0.1 - 30/01/2016 - 1 - revisado - Lancamento/Pedidos. F2 no produto para mostrar o preï¿½o nï¿½o foi colocado o acesso para visulisar o preï¿½o com isso usuarios nï¿½o autorizado poderim ver (cod_050){78}[8986]
+[SPALTEC  ]P> 3.0.1 - 30/01/2016 - 1 - revisado - Informes/Stock/Movimento Diario/Compras/Costo Proveedor. Error campo errado Produtos ao inves de produto na fil090.(cod_758){103}[8985]
+[SPALTEC  ]P> 3.0.1 - 29/01/2016 - 1 - revisado - Consulta/Saldo Estoque e Deposito. Incluido validaï¿½ï¿½o de produto em promoï¿½ï¿½o para pintar produto em promocao(cod_0022){82}[8984]
+
+versao 2016 - v3.0.1 Rev. 8980 29/01/2016
+
+[LBYA     ]P> 3.0.1 - 29/01/2016 - 1 - revisado - Cadastro/Produto quando for deletar o produto validar se existe dados fiscais caso haja nï¿½o permitir deletar produto.(cod_005){94}[8980]
+
+versao 2016 - v3.0.1 Rev. 8978 29/01/2016
+XDADOS
+[LBYA     ]P> 3.0.1 - 29/01/2016 - 1 - revisado - Lancamento/Anula Boleta Fiscais separado os acessos do anula boleta principal. (cod_069,cod_212,xhbs){106}[8978]
+
+versao 2016 - v3.0.1 Rev. 8976 28/01/2016
+XDADOS
+
+[LBYA     ]P> 3.0.1 - 26/01/2016 - 1 - incluido - Lancamento/Caixa. Processar venda,devolucao de venda e cancelar venda. (cod_057).[8976]
+[LBYA     ]P> 3.0.1 - 26/01/2016 - 1 - incluido - Lancamento/Venda/Compra/Devolucao de venda e de compra. Validaï¿½ï¿½o para pegar codigo do produto fiscal(cod_087,cod_050)[8976]
+[LBYA     ]P> 3.0.1 - 26/01/2016 - 1 - incluido - Cadastro de Produto/ Incluido Produto Virtual.(cod_005,xhbs)
+
+versao 2016 - v3.0.1 Rev. 8972 26/01/2016
+
+[LBYA     ]P> 3.0.1 - 26/01/2016 - 1 - revisado - Lancamento/Compras/Saldo Inicial alterar o ultimo custo quando processar saldo inicial.(cod_757){91}[8972]
+[LBYA     ]P> 3.0.1 - 26/01/2016 - 1 - revisado - Lancamento/Compras Virtual. Bug quando primeiro item era Gravado.(cod_750)[8972]
+
+
+versao 2016 - v3.0.1 Rev. 8971 25/01/2016
+
+[LBYA     ]P> 3.0.1 - 25/01/2016 - 1 - revisado - Lancamento/Pedidos/Quando pedido cliente no final da nota estava pasando cliente em branco. Atualizar tabela 2 e tabela 4 tambem no saldo inicial fiscal e compra virtual.(cod_050,cod_750,cod_757){90}[8971]
+
+versao 2016 - v3.0.1 Rev. 8969 25/01/2016
+
+[LBYA     ]P> 3.0.1 - 25/01/2016 - 1 - revisado - Lancamento/Pedidos revisado  ficou BUG quando processa nota de compra.(cod_057)[8969]
+
+versao 2016 - v3.0.1 Rev. 8968 25/01/2016
+
+[LBYA     ]P> 3.0.1 - 25/01/2016 - 1 - revisado - Lancamento/Pedidos revisado  ficou BUG quando fechar nota da versao 8967.(cod_050)[8968]
+
+versao 2016 - v3.0.1 Rev. 8967 22/01/2016
+OBS:[XDADOS]
+
+[LBYA     ]P> 3.0.1 - 22/01/2016 - 1 - revisado - Lancamento/Pedidos revisado cadastro de clientes turista paraguayo na fil780.(cod_050){85}[8967]
+
+versao 2016 - v3.0.1 Rev. 8965 22/01/2016
+
+[LBYA     ]P> 3.0.1 - 22/01/2016 - 1 - revisado - Lancamento/Compras/Saldo Inicial Virtual revisado tressa passos inclusï¿½o,alteraï¿½ï¿½o e processo.(cod_757)[8965]
+
+versao 2016 - v3.0.1 Rev. 8963 21/01/2016
+
+[LBYA     ]P> 3.0.1 - 20/01/2016 - 1 - revisado -  Lancamento/Caixa/Processar compra no caixa/Nota de venda(cod_057){81,80}[8963]
+
+versao 2016 - v3.0.1 Rev. 8959 19/01/2016
+
+[LBYA     ]J> 3.0.1 - 20/01/2016 - 1 - revisado -  Informes/hechauka/Livro de compra comentado bloco para poder ser compilado ADS 7. rever depois isso.(cod_746)[8959]
+[LBYA     ]J> 3.0.1 - 20/01/2016 - 1 - incluido -  Lancamento/Nota de venda nao estava calculando Iva em determinada situaï¿½ï¿½o.(cod_050)[8959]
+
+versao 2016 - v3.0.1 Rev. 8956 19/01/2016
+
+[LBYA     ]P> 3.0.1 - 19/01/2016 - 1 - incluido - Lancamento/Compras/Compra fiscal e virtual. incluido campo  notafiscal. (cod_750,cod_746){0000072}[8956]
+[LBYA     ]P> 3.0.1 - 18/01/2016 - 1 - alterado - Lancamento/Financeiro/Caixa quando processar compra e for um compra fiscal. Serï¿½ atualizado a tabela2(taxado) igual a tabela 1 e tabela 4 igual a tabela 3.(cod_057){0000073}[8953]
+
+versao 2016 - v3.0.1 Rev. 8954 16/01/2016
+
+[LBYA     ]P> 3.0.1 - 14/01/2016 - 1 - incluido - Lancamento/Ventas/Ventas Virtual. alterado dispositivo para pegar de configuracao cadastro lancamento/financeiro/Cajas registrado.(cod_761,cod_749,cod_330,cod_330,cod_310,cod_221){0000060}[8954]
+
+versao 2016 - v3.0.1 Rev. 8952 14/01/2016
+
+[LBYA     ]P> 3.0.1 - 14/01/2016 - 1 - incluido - Lancamento/Devoluciones/Venta Virtual lembrar que como e virtual altera apenas os valores fiscais.(cod_760,cod_761,sistema,opcoes){0000059}[8952]
+
+versao 2016 - v3.0.1 Rev. 8951 13/01/2016
+
+[SPALTEC  ]R> 3.0.1 - 13/01/2016 - 2 - incluido - Lancamento/Compras/Compras.Al terminar una nota de compra .. el sistema pregunta si tiene gastos adicionales?? (Esta opciï¿½n funciona en la versiï¿½n de CDE)(cod_010,cod047,xhbs){0000066}[8951]
+[SPALTEC  ]R> 3.0.1 - 13/01/2016 - 1 - revisado - Lancamento/Devolucao/Devolucao Venda/Al momento de eliminar un producto de la nota de devoluciï¿½n da un error y cierra la ventana. (cod_087){0000064}[8951]
+
+versao 2016 - v3.0.1 Rev. 8949 12/01/2016
+
+[LBYA     ]P> 3.0.1 - 12/01/2016 - 1 - alterado - Lancamento/Ventas/Ventas Virtuales (cod_752){0000058})[8949]
+
+versao 2016 - v3.0.1 Rev. 8948 12/01/2016
+
+[LBYA     ]P> 3.0.1 - 12/01/2016 - 1 - alterado - Herramientas/Administrador incluido dispositivos Virtuales para venda e devolucao de venda virtual (cod_287,cod_759,xhbs{0000058})[8948]
+
+versao 2016 - v3.0.1 Rev. 8946 11/01/2016
+
+[SPALTEC  ]P> 3.0.1 - 11/01/2016 - 1 - alterado - Lancamento/Vendas quando tras ultimo preï¿½o do cliente alterado forma de buscar ultimo preï¿½o pois estava muito lento.(cod_050)[8946]
+
+versao 2016 - v3.0.1 Rev. 8945 11/01/2016
+
+[LBYA     ]P> 3.0.1 - 11/01/2016 - 1 - alterado - Lacamento/Venda Virtual separado sequencia para boleta Venda,Compra(sequencia),Devolucao de compra e Devolucao de venda virtual,devolucao de comrpa e venda a serem feitas.(cod_752,cod_750,xhbs){0000057}[8944]
+
+versao 2016 - v3.0.1 Rev. 8939 08/01/2016
+
+[SPALTEC  ]R> 3.0.1 - 08/01/2016 - 1 - incluido - Lanzamientos/Financiero/Movimiento de Cajas/Lanzamiento de Caja/F3 cuando dar espacio y consultar la nota, operaciï¿½n (1,3,5,6,7,8,10).(cod_057){0000034}[8939]
+[SPALTEC  ]R> 3.0.1 - 08/01/2016 - 1 - incluido - Informes/Stock/Movimiento Diario/Compras/ <Costo/Proveedores>.(cod_225,cod_758){0000034}[8939]
+
+versao 2015 - v3.0.1 Rev. 8936 07/01/2016
+
+[GERAL    ]P> 3.0.1 - 07/01/2016 - 1 - revisado - Lancamento/Pedidos quando pede desconto nï¿½o estava gravando certo o nome do gerente que deu o desconto.(cod_050){0000026}[8937]
+
+versao 2015 - v3.0.1 Rev. 8936 07/01/2016
+
+[LBYA     ]P> 3.0.1 - 07/01/2016 - 1 - revisado - residado Lacamento/Caixa quando processar venda,compra devolucao de venda/campra e cancelar nocaixa essas operacoes.atualizar o saldo fiscal (cod_057){0000041}[8936]
+[LBYA     ]P> 3.0.1 - 07/01/2016 - 1 - revisado - residado Lancamento/Devolucao compra e venda para pegar o custo fiscal da devolucao e da venda. (cod_087,cod_123){0000042}[8936]
+[LBYA     ]P> 3.0.1 - 07/01/2016 - 1 - revisado - revisado impressao de nota fiscal para cliente paraguayo e produtos nï¿½o fiscal (cod_749){0000052}[8935]
+
+versao 2015 - v3.0.1 Rev. 8932 05/01/2016
+
+[LBYA     ]P> 3.0.1 - 05/01/2016 - 1 - revisado - Lancamento/Caixa/Cobrar nota de venta. Atualizar saldo fiscal como tinha 2 modelos de atualizaï¿½ï¿½o e impressao so atualizava dados fiscais para produto fiscal (modelo1 quando nï¿½o imprimia na nota fiscal os produtos nao fiscais)(cod_748){0000048}[8930]
+[LBYA     ]P> 3.0.1 - 04/01/2016 - 1 - revisado - Ferramenta/Cierre Diario/Anular boletas pendentes quando cadastrado mais de 9 boletas.{0000047}(cod_385)[8930]
+[LBYA     ]P> 3.0.1 - 04/01/2016 - 1 - revisado - Lancamento venta quando altera para pegar IVA tabela 3 e 4. nao pegava iva correto quando cliente exento iva e produto cobraIva = S.(cod_050){0000049}[8930]
+
+versao 2015 - v3.0.1 Rev. 8929 04/01/2016
+
+
+[LBYA     ]P> 3.0.1 - 04/01/2016 - 1 - revisado - Impressao de Boleta legal. atualizaï¿½ï¿½o de dos fiscais da boleta. cancelado porcetagem de acrescimo no iva quanto for cliente turista.(cod_748){0000045}}[8929]
+
+versao 2015 - v3.0.1 Rev. 8925 30/12/2015
+
+[FELA     ]P> 3.0.1 - 30/12/2015 - 1 - revisado - Enviar p/ Ftp. alteracao jr.[8925]
+
+versao 2015 - v3.0.1 Rev. 8922 30/12/2015
+
+[LBYA     ]P> 3.0.1 - 30/12/2015 - 1 - revisado - Rotinas fiscais para poder comprar continuar com aversao fiscal alfa embutida nesta versao. compilaï¿½ï¿½o NFISCAL (cod_005,cod_050,cod_080,cod_746,cod_750,cod_003){0000033}[8922]
+
+versao 2015 - v3.0.1 Rev. 8918 28/12/2015
+
+[FELA     ]P> 3.0.1 - 28/12/2015 - 1 - revisado - Enviar p/ Ftp. alteracao jr. (cod_038)[8918]
+
+versao 2015 - v3.0.1 Rev. 8913 23/12/2015
+
+[SPALTEK  ]P> 3.0.1 - 23/12/2015 - 2 - revisado - Lacamento/Pedidos quando pede autorizaï¿½ï¿½o de gerente nï¿½o estava gravando corretamente o campo AUTDESC.(cod_050)[8913]
+[FELA     ]P> 3.0.1 - 21/12/2015 - 1 - revisado - Lancamento/Pedidos quando imprime nota de venda 40 colunas na coluna desconto nao estava fechando o colchetes.(cod_672)[8907]
+
+versao 2015 - v3.0.1 Rev. 8904 21/12/2015
+
+[GERAL    ]P> 3.0.1 - 21/12/2015 - 2 - revisado - Recompilado novo compilador.[8904]
+
+versao 2015 - v3.0.1 Rev. 8863 03/12/2015
+Obs.: Obrigatorio XDADOS
+[IMPEX   ]R> 3.0.1 - 03/12/2015 - 2 - revisado - Registros/Produtos/Marcas - F3. Foi corrigido ao digitar a porcentagem negativo gerava erro.(cod_036,xhbs)[8863]
+[IMPEX   ]R> 3.0.1 - 03/12/2015 - 1 - revisado - Informes/RMA Completo. Foi corrigido ao Gerar o relatorio estava dando erro.(cod_393)[8863]
+
+versao 2015 - v3.0.1 Rev. 8831 20/11/2015
+
+[FELA    ]P> 3.0.1 - 20/11/2015 - 1 - revisado - Lancamento/Anula Boletas/ Nï¿½o havia sito ativado bloco para quando tiver marcado o pede deposito.(cod_069)[8831]
+
+versao 2015 - v3.0.1 Rev. 8828 19/11/2015
+
+[FELA    ]R> 3.0.1 - 19/11/2015 - 1 - revisado - Lancamento/Vendas/Pedidos. Ao Realizar uma venda quando chegava no campo vendedor e colocando o vendedor abre a janela vendedor(cod_672)[8828]
+
+versao 2015 - v3.0.1 Rev. 8786 04/11/2015
+
+[FISCAL  ]R> 3.0.1 - 27/10/2015 - 1 - incluido - Infomes/Fiscales/Hechauka/Livro de compra 211(cod_756,cod_019,cod_294)[8786]
+
+versao 2015 - v3.0.1 Rev. 8779 27/10/2015
+
+[FELA    ]R> 3.0.1 - 27/10/2015 - 1 - revisado - Lancamento/Vendas - Foi alterado as coluna da informaï¿½ï¿½es ticket(40 col)na venda para cant, precio, desconto % e precio c/desconto.(cod_242)[8779]
+
+versao 2015 - v3.0.1 Rev. 8775 21/10/2015
+
+[SATELITE]P> 3.0.1 - 16/10/2015 - 2 - revisado - Lancamento/Vendas - Com Pede deposito ativado. Foi revisado logica pois nï¿½o havia sido previsto o uso dessa funcionalidade nesta versao.(cod_050,cod_022)[8775]
+[GERAL   ]R> 3.0.1 - 19/10/2015 - 1 - revisado - Lancamento/Financeiro/Planilla de Sueldos. Quando cancelado uma lanzamento da folha de pagamento, ao fazer o cierre soma os lancamento cancelado. Criando o valor do debito de saldo anterior errado. (cod_297)[8771]
+
+versao 2015 - v3.0.1 Rev. 8766 16/10/2015
+
+[GERAL   ]R> 3.0.1 - 16/10/2015 - 2 - revisado - Lancamento/Financeiro/Movimento de caixa/F3(consulta lancamento) - F2 cancelacao. Quando cancela uma nota de venda com guia, foi criado uma variavel interno quando sair credito nao aparecera a mensagem de confirmaï¿½ï¿½o.(cod_057,cod_032)[8765]
+[GERAL   ]R> 3.0.1 - 26/09/2015 - 1 - revisado - Lancamento/Financeiro/Copias e Recibo/Copia Recibo Fiscal Cliente. Foi corrigido ao emitir um impresso em guarani e a moeda padrao e guarani com a configuracao(cambio p/ recibo fiscal-de la nota) era impresso errado .(cod_349)[8730]
+
+versao 2015 - v3.0.1 Rev. 8728 25/09/2015
+
+[FISCAL  ]R> 3.0.1 - 25/09/2015 - 1 - revisado - Revisado alteracoes com devolucao e impressao de boleta fiscal de devolucacao no caixa.(cod_057)[8728]
+
+versao 2015 - v3.0.1 Rev. 8718 22/09/2015
+
+[GERAL   ]P> 3.0.1 - 22/09/2015 - 1 - incluido - Informes/Financeiro/Ingressos y Gastos. includo campo caixa.(cod_128)[8718]
+
+versao 2015 - v3.0.1 Rev. 8715 21/09/2015
+
+[GERAL   ]P> 3.0.1 - 31/08/2015 - 1 - revisado - Ajuste de saida erro ao digitar o deposito.(cod_436)[8715]
+
+
+versao 2015 - v3.0.1 Rev. 8711 18/09/2015
+
+[FISCAL  ]R> 3.0.1 - 31/08/2015 - 1 - incluido - Emissï¿½o de nota boleta legal sistema fiscal. Incluido configuraï¿½ï¿½o para pegar o modo de atualizaï¿½ï¿½o de saldo fiscal. [CONFIG.FISCAL/Atualiza Saldo Fiscal].(cod_748)[8711]
+[FISCAL  ]R> 3.0.1 - 31/08/2015 - 1 - revisado - Registro/Produtos/Mercaderias/Calcular iva quando for produto->cobraiva vazio.(cod_023) [8711]
+[MARURI  ]R> 3.0.1 - 14/09/2015 - 1 - revisado - Lanzamientos/Presupuestos. Foi corrigido, ao inserindo um produto kit no lanzamento retornava erro.[8691]
+
+versao 2015 - v3.0.1 Rev. 8691 12/09/2015
+
+[FOX     ]R> 3.0.1 - 12/09/2015 - 1 - revisado - Recompilado estava sendo impresso 2 nota de venda.[8691]
+
+versao 2015 - v3.0.1 Rev. 8681 31/08/2015
+
+[FISCAL  ]R> 3.0.1 - 31/08/2015 - 1 - revisado - Pacote de atualizaï¿½ï¿½es COMPRAS. da versao Fiscal.(cod_746)[8681]
+
+versao 2015 - v3.0.1 Rev. 8672 31/08/2015
+
+[FISCAL  ]R> 3.0.1 - 31/08/2015 - 1 - revisado - Pacote de atualizaï¿½ï¿½es da versao Fiscal.(cod_069,cod_746,cod_263,cod_047)[8672]
+[FOX     ]R> 3.0.1 - 31/08/2015 - 1 - revisado - Informes/Financiero/Valor de Caja/Valor Total de las Cajas. Foi corrigido ao tirar o relatorio os valor consolidario (a soma de todos os caixas) imprimi errado.(cod_308)[8644].
+
+versao 2015 - v3.0.1 Rev. 8667 28/08/2015
+
+[FOX     ]J> 3.0.1 - 28/08/2015 - 1 - alterado - Lanzamiento/Ventas/Presupuesto. Se modifico para que imprima en el presupueto el nombre del cliente ingresado cuando es TURISTA.(cod_057, cod_059,cod_113)[8668]
+                                      alterado - Lanzamiento/Financiero/Movimiento de Caja/Transferencia. Se modifico que cuando el usuario no este habilitado para realizar la
+                                                 transferencia en la Caja destino solicite autorizacion a usuario Gerente.
+                                      alterado - Lanzamiento/Venta/Pedido. Se modifico la impresion de la nota para que imprima el descuento y el total menos el descuento, cuando
+                                                 es nota de venta Resumida.
+                                      alterado - Lanzamiento/Financiero/Movimiento de Caja/Transferencia. Se modifico que por la tranferencia no multiplique por la cotizacion de
+                                                 moneda en que se efectua la transferencia al imprimir el Recibo.
+
+versao 2015 - v3.0.1 Rev. 8667 27/08/2015
+
+[FISCAL  ]P> 3.0.1 - 27/08/2015 - 1 - revisado - Lancamento/Cancelamento de boletas/Compras. (cid069)[8667]
+[FISCAL  ]P> 3.0.1 - 27/08/2015 - 1 - revisado - Lancamento/Compras/ Retirado campo Despesa al contado, nï¿½o calcular custo fiscal pra produto normal, produto normal nao chegava ate o custo.(cod_746)[8665]
+[FISCAL  ]P> 3.0.1 - 27/08/2015 - 1 - revisado - Lancamento/Compras/ Revisado logica para o bloq_compra.(cod_746)[8664]
+
+versao 2015 - v3.0.1 Rev. 8653 20/08/2015
+
+[FISCAL  ]P> 3.0.1 - 18/08/2015 - 1 - revisado - Cadastro de Produtos, desabilitada a opcao defualt [Registro Producto con IVA] Pois grava "N" ou "S" no cobra iva pois tambem passa a ser usado o " " vazio nessa versao fiscal.(cod_005)[
+
+versao 2015 - v3.0.1 Rev. 8650 18/08/2015
+
+[FOX     ]P> 3.0.1 - 18/08/2015 - 1 - alterado - Lancamento/Financeiro/Movimento Caja/F9 transferencia entre moedas Antes nï¿½o transferia entre as moedas. Agora esta oK. No entanto a Moeda padrao ainda deve ser DOLAR.(cod_057)
+
+versao 2015 - v3.0.1 Rev. 8648 11/08/2015
+
+[FOX     ]P> 3.0.1 - 11/08/2015 - 1 - alterado - Lancamento/Caixa/F9 transferencia entre moedas. Incluido a moeda peso.(cod_057)[8648]
+
+versao 2015 - v3.0.1 Rev. 8644 10/08/2015
+
+[FOX     ]J> 3.0.1 - 10/08/2015 - 1 - alterado - Informes/Financiero/Valor de Caja/Auditoria de Cajas. Se modifico el tipo de dato en la validacion de la consulta sql debido a que para ADS 10 maneja el tipo de dato duoble, para los numericos con deciminal.(cod_723)[8644].
+
+versao 2015 - v3.0.1 Rev. 8600 16/07/2015
+
+[GERAL   ]P>  3.0.1 - 10/07/2015 - 1 - revisado - Lancamento/Vendas. Quando marcado opcao Ventas por comission e comission por guia. Esta totalizando mesmo que nï¿½o tenha digitado o codigo do Guia/Agente.(cod_050,cod_243,cod_744)[8600]
+
+versao 2015 - v3.0.1 Rev. 8573 10/07/2015
+
+[FISCAL  ]P>  3.0.1 - 10/07/2015 - 1 - incluido - Definiï¿½ao de impressao dos livros fiscais hechauca 211 compra.(cod_756)[8573]
+
+[IMPEX   ]P>  3.0.1 - 09/07/2015 - 1 - alterado - Informes/Financiero/Margen de Ganancia/Ranking VENTAS/Por Vendedor. Foi corrigido ao gerar os valores do relatorio ficava errado.(cod_093)[8569]
+
+versao 2015 - v3.0.1 Rev. 8564 07/07/2015
+
+[GRAL    ]J>  3.0.1 - 07/07/2015 - 1 - alterado - Registros/Productos/Mercaderias. Se modifico cuando se de de alta producto y este activado el premiso "No Modica Grupo de Producto", le permita al usuario ingresar el grupo y trabe cuando se modifica.(cod_005)[8564]
+                                       alterado - Registros/Productos/Grupos. Se modifico para establecer reglas de integridad, no permite eliminar grupos que tenga productos relacionados, y tampoco cabecera de grupo que tengan grupos relacionas.(cod_003)[8564]
+
+versao 2015 - v3.0.1 Rev. 8546 01/07/2015
+
+[VICIMPEX]J> 3.0.1 - 01/07/2015 - 1 - alterado - Productos/Marcas. Se modifico F3 en Marca./3dpara que pueda almacenar el porcentage de aumento, para que traiga en la siguiente modificacion.(cod_036)[8546]
+
+versao 2015 - v3.0.1 Rev. 8537 30/06/2015
+
+[MDL     ]J> 3.0.1  - 30/06/2015 - 3 - alterado - Registro/Producto/Precio de Venta. Se corrigio error generado al modificar precio.(cod_023)[8537]
+[OSNI    ]J> 3.0.1  - 25/06/2015 - 2 - alterado - Herramientas/Administrador/Usuario/Propiedades. Se agrage Item para ingresar Maximo Precio con relacion al CostoCif, Asi como tambien la validacion a la hora de modificar Precio Producto.(cod_221,cod_023,xhbs)[8519]
+[FISCAL  ]P> 3.0.1  - 25/06/2015 - 1 - incluido - Informes/Fiscales/Movimento Analitico produto fiscal.(cod_755,cod_752,xbhs,sistema)
+
+versao 2015 - v3.0.1 Rev. 8511 25/06/2015
+
+[WOLNEY ]J> 3.0.1 - 24/06/2015 - 1 - alterado - Lanzamientos/Presupuesto. Se modifico para que pueda ser efectuado en Presupuesto por Referencia con Producto cero.(cod_537)[8508]
+                                              - Lanzamientos/Presupuesto. Se modifico para que respete parametrizacion por Empresa Imprime Marca/Forne Nta.Vta. si no esta chequeado no imprime la marca (cod_538)[8508]
+[VICIMPEX]R> 3.0.1 - 24/06/2015 - 3 - revisado - Lanzamientos/Financiero/Movimiento de Cajas/Lanzamiento de Caja/. Quando imprimir nota fiscal 1ï¿½-campo(razao social) caso tenha escrito somente(turista ou paraguayo) para nao imprimir em branco 2-campo(nome) foi colocado a mesma validacao do anterior caso ocorra para nao impimir em brancos entao 3-campo(fil080).  (cod_343).[8506]
+[FISCAL  ]P> 3.0.1 - 23/06/2015 - 2 - incluido - Informes/Fiscales incluido menu hechauka, ainda pacote de atualizaï¿½ï¿½es pra sistema Fiscal.
+[ALBORADA]J> 3.0.1 - 23/06/2015 - 1 - alterado - Informes/Stock/Movimiento Diario/Ventas/Ventas Promocion. Se corrigio Error que generaba al seleccionar el filtro Marca (cod_661)[8504]
+                                                Informes/Financiero/Margen de Ganancia-Ranking Ventas-Por Vendedor. Se modifico para que excluya las devoluciones a la Marca seleccionada en el Filtro (cod_093)[8504]
+
+
+[SPLATEC ]J> 3.0.1 - 15/06/2015 - 1 - alterado - Registros/Produtos/Grupos. Se modifico para que cuando el cambio EXIBECUSTO este vacio exiba el los costos del producto por shift F4. ( cod_023)  [8489]
+[FISCAL  ]R> 3.0.1 - 17/06/2015 - 1 - revisado - Pacote de alteraï¿½oes para versao fiscal. (cod_750,cod_751)
+
+versao 2015 - v3.0.1 Rev. 8484 17/06/2015
+
+[VICIMPEX]R> 3.0.1 - 17/06/2015 - 1 - revisado - Lanzamientos/Financiero/Movimiento de Cajas/Lanzamiento de Caja/. Quando imprimir nota fiscal 1ï¿½-campo(razao social) caso tenha escrito somente(turista ou paraguayo) para nao imprimir em branco 2-campo(nome) foi colocado a mesma validacao do anterior caso ocorra para nao impimir em brancos entao 3-campo(nome fil080).  (cod_343).[8484]
+
+versao 2015 - v3.0.1 Rev. 8482 16/06/2015
+
+[VICIMPEX]J> 3.0.1 - 16/06/2015 - 6 - alterado - Lanzamiento/Vendas/Pedidos1. Foi adicionada a validacao para nao permitir vender produto tipo "X" para clientes paraguayo.(cod_050)[8482]
+[CASA BO ]J> 3.0.1 - 16/06/2015 - 5 - alterado - Financiero/Lanzamiento/Movimiento de Caja. Se agrego verificacion para que no permita procesar Notas Fiscales con Cliente cero "0".(cod_057)[8481]
+[SPLATEC ]J> 3.0.1 - 16/06/2015 - 4 - alterado - Registros/Produtos/Grupos. Se agrego campo EXIBECUSTO, con valor "S" o "N" para que exiba o no custofob, custocif, mediofob, mediocir en Consuolta->Saldo de Stoque . (cod_003, xhbs, cod_023)  [8480]
+[GERAL   ]R> 3.0.1 - 16/06/2015 - 3 - alterado - Informes/Financiero/Resumen General. Foi verificado calcular somente caixa, fornecedor e cliente pertencente a empresa selecionada (caso a empresa for 0 p/ todas empresa e caixas). (cod_270)  [8477]
+[GERAL   ]R> 3.0.1 - 16/06/2015 - 2 - alterado - Informes/Financiero/Ingresos y Gastos. Foi adicionado um filtro empresa, quando selecionar empresa pega somente caixa da empresa selecionada (caso a empresa for 0 p/ todas empresa e caixas). (cod_128)  [8477]
+[FISCALP ]P> 3.0.1 - 12/06/2015 - 1 - revisado - Pacote de alteraï¿½ï¿½es e inclusï¿½o para o sistema fiscal. Completado a parte de compra.[8471]
+
+versao 2015 - v3.0.1 Rev. 8470 12/06/2015
+
+[NX      ]R> 3.0.1 - 12/06/2015 - 1 - revisado - Lanzamiento/Financiero/Emision de Boleta Fiscal. Se modificado quando o cliente tipo 1 imprimir (razao social do cadastro do cliente) caso nao existe razao social imprimir (nome do cliente cadastro do cliente) caso nao existe imprime (nome cliente da venda).(Cod_343) [8470]
+
+versao 2015 - v3.0.1 Rev. 8462 11/06/2015
+
+[MDL     ]J> 3.0.1 - 11/06/2015 - 8 - alterado - Lanzamiento/Financiero/Emision de Boleta Fiscal. Se modifico para que pueda ser emitida la Boleta Fiscal en Dolar o Guarani como esta por lanzamiento de Caja (Cod_330) [8458]
+[VICIMPEX]J> 3.0.1 - 10/06/2015 - 7 - alterado - Lanzamiento/Financiero/Movimiento de Caja + F3 + F8. Se modico que cuando este activado "Activa Descripcion Fiscal" en la Devolucion Fiscal imprima la Descripcion Fiscal del producto (cod_345)[8451]
+[VICIMPEX]R> 3.0.1 - 10/06/2015 - 6 - revisado - Lanzamientos/Financiero/Movimiento de Cajas/Lanzamiento de Caja/F9 caixa. Quando seleciona conta corrente ao imprimir o recibo nao informava a moeda do banco retornava erro. (cod_057,cod_113).[8450]
+[FISCAL  ]P> 3.0.1 - 07/06/2015 - 5 - alterado - Pacote de alteraï¿½ï¿½es e inclusï¿½o para o sistema fiscal. Completado a parte de compra.(cod_057,cod_123,cod_746,xhbs)[8448]
+[MDL     ]J> 3.0.1 - 09/06/2015 - 4 - alterado - Lanzamiento/Financiero/Movimiento de Caja. Se modifico el proceso de generacion de Recibo para que pueda imprimirse recibo en Dolar con Cotizacion de la La Nota en caso que se seleccione y cuando la moneda padron sea Gs. (cod_349)[8447]
+[MDL     ]R> 3.0.1 - 09/06/2015 - 3 - revisado - Lanzamento/Compra. E foi separado os acesso(Compra,Pre-Compra,Solicitud de  compra, Gasto, Processa Pre-Compra) (cod_212,cod_402,cod_744,xhbs,sistema) [8446]
+[MDL     ]R> 3.0.1 - 09/06/2015 - 2 - revisado - Lanzamento/Venda. Foi corrigido Pedido3 ao deletar produto retornava erro. Pedido4 ao inserir produto retornava ero de variavel. Foi corrigido escrito BY DUBAI. E foi separado os acesso(Pedido1,Pedido2,Pedido3,Pedido4 e presupuesto)(cod_212,cod_402,cod_744,xhbs,sistema)[8446] (XHBS 8444)
+[FISCAL  ]P> 3.0.1 - 07/06/2015 - 1 - alterado - Pacote de alteraï¿½ï¿½es e inclusï¿½o para o sistema fiscal.
+
+versao 2015 - v3.0.1 Rev. 8438 08/06/2015
+
+[MDL     ]R> 3.0.1 - 05/06/2015 - 2 - revisado - Herrmientas/Administrador/Empresas/Dipositivo. Ao trocar o dispositivo retornava erro.(faltava adicionar a definicao do teclado em inkey.ch) [8438]
+[VICIMPEX]R> 3.0.1 - 05/06/2015 - 1 - revisado - Lanzamientos/Financiero/Movimiento de Cajas/Lanzamiento de Caja/F3 F8. Estava imprimindo nota fiscal do pedido tipo X (cod_057).[8438]
+
+versao 2015 - v3.0.1 Rev. 8437 08/06/2015
+
+[VICIMPEX]J> 3.0.1 - 08/06/2015 - 1 - alterado - ShifT+F6. Se modico para solucionar error en busqueda.(cod_110)[8437]
+Obs: XDADOS
+
+[FISCAL  ]P> 3.0.1 - 07/06/2015 - 2 - alterado - Pacote de alteraï¿½ï¿½es e inclusï¿½o para o sistema fiscal.
+[FLAYTEC ]J> 3.0.1 - 01/06/2015 - 1 - alterado - Herramientas/Administracion/Usuario/Registro. Se agrego permiso para bloquear modificacion de Descripcion Fiscal en Producto.(cod_211, sis005, xhbs)[8434]
+                                                  Stock/Movimiento Diario/Modificaciones/Descripcion. Se agrego el filtro por Descripcion o Descripcion Fiscal, asi como tambien se agrego que al modificar en el producto la descripcion fiscal guarde la descripcion fiscal antigua y nueva (cod_005, cod_524, xhbs)[8434]
+
+versao 2015 - v3.0.1 Rev. 8429 05/06/2015
+
+[VIC.IMPEX]R> 3.0.1 - 05/06/2015 - 4 - revisado - Lanzamientos/Financiero/Movimiento de Cajas/Lanzamiento de Caja/. Ao lanzar operacao 103 debito provedor retornava erro foi aumentado a casa decimal para 3 digito (xhbs).[8429]
+[VIC.IMPEX]R> 3.0.1 - 05/06/2015 - 3 - revisado - Lanzamientos/Financiero/Movimiento de Cajas/Lanzamiento de Caja/impresao fiscal.Quando faz uma venda tipo turista ao imprimir a nota fiscal o nome do cliente nao imprimia do pedido pegava do cadastro de cliente.(cod_343)[8429]
+[NX FISCAL]P> 3.0.1 - 30/05/2015 - 2 - incluido - Incluido campo bloq_cmpr na fil010/ e mais acertos da comrpa.(cod_746)[8422]
+[NX FISCAL]P> 3.0.1 - 30/05/2015 - 1 - alterado - Incluido novos campos para versao fiscal. (xhbs,sistema,cod_746)[8418]
+
+versao 2015 - v3.0.1 Rev. 8416 30/05/2015
+
+[GRAL     ]J> 3.0.1 - 30/05/2015 - 1 - alterado - Informes/Financiero/Margen de Ganancia. Se agrego el filtro y el proceso para que excluya o agrege la devolucion en el reporte.(cod_093)[8416]
+
+versao 2015 - v3.0.1 Rev. 8413 29/05/2015
+
+[ELEGANCIA]P> 3.0.1 - 29/05/2015 - 1 - incluido - Lancamento/Clientes/Produtos por Cliente - incluido validaï¿½ï¿½o na opcao Bonifica. "Solo Bonificacion".(cod_126)[8413]
+
+versao 2015 - v3.0.1 Rev. 8404 27/05/2015
+
+[GERAL    ]P> 3.0.1 - 27/05/2015 - 3 - revisado - Ferramenta/Fechamento diario. Havia divergencia na validacao do serial comparado com validaï¿½ï¿½o executada na sistema.prg(cod_038)[8404]
+[GERAL    ]P> 3.0.1 - 25/05/2015 - 2 - revisado - Lanzamiento/Movimento de caixa. Quando lanï¿½a um 13. E recebe com cheque ja cadastrado. em outra moeda. Jogava o valor da moeda. e nao da moeda padrao.(cod_057)[8402]
+[GERAL    ]P> 3.0.1 - 23/05/2015 - 1 - revisado - Lanzamiento/Movimento de Caixa. Quando a lanï¿½a um 13. e recebe em cheque. em moeda diferente da moeda padrao. Foi incluido uma valiï¿½ï¿½o que estava matando o valor convertido do cheque.(cod_057)[8402]
+
+versao 2015 - v3.0.1 Rev. 8394 - 22/05/2015
+[MDL      ]R> v3.0.1 - 22/05/2015 - 1 - revisado - Lanï¿½amento/Venda/Pedidos1. Ao realizar uma venda deixando o codigo do cliente 0  e colocando o nome do cliente ao pressionar a tecla ENTER zerava o campo e mostrava (Venta al Contado). (cod_050)[8394]
+
+[BYDUBAY  ]P> v3.0.1 - 15/05/2015 - Enviar Versao para ftp. alteracoes Jr.[8382]
+[BYDUBAY  ]P> v3.0.1 - 30/04/2015 - Enviar Versao para ftp.[8341]
+[BYDUBAY  ]P> v3.0.1 - 17/04/2015 - Feito as primeira alteracoes para sitema DByDubai.
